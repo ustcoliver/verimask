@@ -1,0 +1,182 @@
+[
+  {
+    "scheme": "FairSwap",
+    "N": 20,
+    "kind": "measured",
+    "gas_values": [
+      20221060,
+      20221076,
+      20221088
+    ]
+  },
+  {
+    "scheme": "FairSwap",
+    "N": 40,
+    "kind": "measured",
+    "gas_values": [
+      40442212,
+      40442212,
+      40442164
+    ]
+  },
+  {
+    "scheme": "FairSwap",
+    "N": 60,
+    "kind": "measured",
+    "gas_values": [
+      60663348,
+      60663264,
+      60663140
+    ]
+  },
+  {
+    "scheme": "FairSwap",
+    "N": 80,
+    "kind": "measured",
+    "gas_values": [
+      80884384,
+      80884384,
+      80884272
+    ]
+  },
+  {
+    "scheme": "FairSwap",
+    "N": 100,
+    "kind": "measured",
+    "gas_values": [
+      101105392,
+      101105512,
+      101105416
+    ]
+  },
+  {
+    "scheme": "OptiSwap",
+    "N": 20,
+    "kind": "measured",
+    "gas_values": [
+      13545452,
+      13545440,
+      13545440
+    ]
+  },
+  {
+    "scheme": "OptiSwap",
+    "N": 40,
+    "kind": "measured",
+    "gas_values": [
+      27090880,
+      27090856,
+      27090952
+    ]
+  },
+  {
+    "scheme": "OptiSwap",
+    "N": 60,
+    "kind": "measured",
+    "gas_values": [
+      40636356,
+      40636476,
+      40636268
+    ]
+  },
+  {
+    "scheme": "OptiSwap",
+    "N": 80,
+    "kind": "measured",
+    "gas_values": [
+      54181820,
+      54181808,
+      54181852
+    ]
+  },
+  {
+    "scheme": "OptiSwap",
+    "N": 100,
+    "kind": "measured",
+    "gas_values": [
+      67727260,
+      67727284,
+      67727104
+    ]
+  },
+  {
+    "scheme": "Our scheme",
+    "N": 20,
+    "kind": "measured",
+    "gas_values": [
+      1183052,
+      1185852,
+      1185828
+    ]
+  },
+  {
+    "scheme": "Our scheme",
+    "N": 40,
+    "kind": "measured",
+    "gas_values": [
+      1239702,
+      1239702,
+      1239726
+    ]
+  },
+  {
+    "scheme": "Our scheme",
+    "N": 60,
+    "kind": "measured",
+    "gas_values": [
+      1293549,
+      1293585,
+      1293573
+    ]
+  },
+  {
+    "scheme": "Our scheme",
+    "N": 80,
+    "kind": "measured",
+    "gas_values": [
+      1347381,
+      1347393,
+      1347476
+    ]
+  },
+  {
+    "scheme": "Our scheme",
+    "N": 100,
+    "kind": "measured",
+    "gas_values": [
+      1401377,
+      1401365,
+      1401341
+    ]
+  },
+  {
+    "scheme": "zkMarket",
+    "N": 20,
+    "kind": "literature_estimate",
+    "per_round_gas": 3375665
+  },
+  {
+    "scheme": "zkMarket",
+    "N": 40,
+    "kind": "literature_estimate",
+    "per_round_gas": 3375665
+  },
+  {
+    "scheme": "zkMarket",
+    "N": 60,
+    "kind": "literature_estimate",
+    "per_round_gas": 3375665
+  },
+  {
+    "scheme": "zkMarket",
+    "N": 80,
+    "kind": "literature_estimate",
+    "per_round_gas": 3375665
+  },
+  {
+    "scheme": "zkMarket",
+    "N": 100,
+    "kind": "literature_estimate",
+    "per_round_gas": 3375665
+  }
+]

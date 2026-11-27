@@ -1,0 +1,58 @@
+[
+  {
+    "backend": "groth16",
+    "circuit": "ch1",
+    "trial": 3,
+    "public_inputs": 5,
+    "total": 274988,
+    "pairing": 181000,
+    "scalar_mul": 30000,
+    "storage": 0,
+    "other": 63988,
+    "calldata_sha256": "e17c425b371176fe90d0c1d1963e92fbf3195f04af37409abb2a5c5d81b2f905",
+    "transaction_hash": "0x8603d56c94fb3bbe4696088a9b66faaf1d0fdf20ca5d48bc21a8c5a073424818",
+    "original_transaction_hash": "0x8603d56c94fb3bbe4696088a9b66faaf1d0fdf20ca5d48bc21a8c5a073424818"
+  },
+  {
+    "backend": "groth16",
+    "circuit": "ro",
+    "trial": 2,
+    "public_inputs": 8,
+    "total": 303909,
+    "pairing": 181000,
+    "scalar_mul": 48000,
+    "storage": 0,
+    "other": 74909,
+    "calldata_sha256": "912a73104e14e93826b4c5f777300a60408f0d5d3c1572422b64cd45e68a40d0",
+    "transaction_hash": "0xe5652bb4c3017c2229aa12ee7d9e202571efdc69fa527b0d8515f77e7a1aa52b",
+    "original_transaction_hash": "0xe5652bb4c3017c2229aa12ee7d9e202571efdc69fa527b0d8515f77e7a1aa52b"
+  },
+  {
+    "backend": "plonk",
+    "circuit": "ch1",
+    "trial": 1,
+    "public_inputs": 5,
+    "total": 318916,
+    "pairing": 113000,
+    "scalar_mul": 114000,
+    "storage": 0,
+    "other": 91916,
+    "calldata_sha256": "667bdca58c5ba1e411de08c066d55192ff955b4197d282f76d681368d1ec3a9d",
+    "transaction_hash": "0xa9dd576cc3cd79e8e94faf78ce5b83979f39eac3da05e4320d6d206109374044",
+    "original_transaction_hash": null
+  },
+  {
+    "backend": "plonk",
+    "circuit": "ro",
+    "trial": 2,
+    "public_inputs": 8,
+    "total": 323153,
+    "pairing": 113000,
+    "scalar_mul": 114000,
+    "storage": 0,
+    "other": 96153,
+    "calldata_sha256": "0c8d9ba65e7e2e6f25c356a2531fc565f88bab8569db85cb134d0652b8ab44f5",
+    "transaction_hash": "0x52ebfd452349e65b703d1f2f0dc9815609e5c6741e764f3b2319911b5c2ff3b6",
+    "original_transaction_hash": null
+  }
+]

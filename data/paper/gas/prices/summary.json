@@ -1,0 +1,20 @@
+{
+  "window_start_utc": "2026-07-01",
+  "window_end_utc_inclusive": "2026-10-31",
+  "days": 123,
+  "usd_per_eth": "2672.60",
+  "ethereum": {
+    "exact_median_gwei": "0.186846423",
+    "reference_gwei": "0.1868",
+    "p10_gwei": "0.0973",
+    "p90_gwei": "0.6846"
+  },
+  "zksync": {
+    "exact_median_gwei": "0.045250000",
+    "reference_gwei": "0.04525",
+    "p10_gwei": "0.04525",
+    "p90_gwei": "0.04525"
+  },
+  "zksync_blocks": 1708272,
+  "zksync_transactions": 1981088
+}

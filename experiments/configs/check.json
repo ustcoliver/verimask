@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "gas": {
+    "algorithms": ["sha256", "keccak256"],
+    "normal_rounds": [1, 3],
+    "repeats": 2
+  },
+  "performance": {
+    "record_sizes": [4, 8],
+    "field_counts": [3, 6],
+    "field_records": 4,
+    "repeats": 2
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "foundry": {
+    "url": "https://github.com/foundry-rs/foundry/releases/download/v1.8.5/foundry_v1.8.5_linux_amd64.tar.gz",
+    "sha256": "6c66ffcc55fa4249197721baa3098bc208014ea1d8aa04b2ed50ac6bccffb226"
+  },
+  "solc": {
+    "url": "https://raw.githubusercontent.com/ethereum/solc-bin/gh-pages/linux-amd64/solc-linux-amd64-v0.8.28+commit.7893614a",
+    "sha256": "9a0fb7e0db2c0641dbae1c5cc645dc686820c83af516226abb1c0a2f76636f25"
+  },
+  "zksolc": {
+    "url": "https://github.com/matter-labs/era-compiler-solidity/releases/download/1.5.11/zksolc-linux-amd64-gnu-v1.5.11",
+    "sha256": "caa2bad9ebbc7ad4b876ff794e91cff1902ff2db01198c7df87fde36b4ea834d"
+  },
+  "solc-zksync": {
+    "url": "https://github.com/matter-labs/era-solidity/releases/download/0.8.28-1.0.2/solc-linux-amd64-0.8.28-1.0.2",
+    "sha256": "2b611f666099ed075eda6c7053e4901d0a70c63658a973fba7659a524f5ffe4d"
+  },
+  "solc-legacy": {
+    "url": "https://raw.githubusercontent.com/ethereum/solc-bin/gh-pages/linux-amd64/solc-linux-amd64-v0.4.26+commit.4563c3fc",
+    "sha256": "5d577b3f7918dd735ab157e2f37a21d06c90469f13868359874f15184f2fa4d0"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "files": {
+    "ch/samples.csv": {
+      "bytes": 19125,
+      "sha256": "e94a6f3ccf279d434753f2d82beb7c6bdcc656a167e2569dcc925fcb392b3ad2"
+    },
+    "ch/summary.json": {
+      "bytes": 9713,
+      "sha256": "9bb135ef3507340fd85ec9fdd8ac3be4e557fc5215bbec5efc5836de70bd2bc1"
+    },
+    "fields/field-summary.json": {
+      "bytes": 93607,
+      "sha256": "78025efa9b0d92482453c8dd1450246317526b0aae4f762e6236c902e21c1496"
+    },
+    "gas/operation-receipts.json": {
+      "bytes": 42235,
+      "sha256": "bde82e929d87d72cd12795e34cfeb2c1d1013f61f1db75d1de2adf328a09655c"
+    },
+    "gas/operations.json": {
+      "bytes": 5314,
+      "sha256": "7bc19378fd7b6b0023b394ecda65f38f016e2996326997b3dee8ac3bd98d31c5"
+    },
+    "gas/prices/coinbase-closes.json": {
+      "bytes": 2178,
+      "sha256": "6666674a0d7cbd54762aed55599c3962b3861c18e86d91eaf7ce573388866ad5"
+    },
+    "gas/prices/ethereum-daily-median.json": {
+      "bytes": 8498,
+      "sha256": "ca6f5eae597ce17e88985d9f184dfe5ac04b6de61217161cebd0d2b08b081da5"
+    },
+    "gas/prices/summary.json": {
+      "bytes": 477,
+      "sha256": "41bac8ecf498dceb859c64d69f41529df7293929ff825465a7d46f1b02320b33"
+    },
+    "gas/prices/zksync-daily-median.csv": {
+      "bytes": 6357,
+      "sha256": "5f0a4c7f2c261748892f116684ef246e6da1d5ebdb73c47168c70e4572a80916"
+    },
+    "gas/replay/ethereum-long-settlement.json": {
+      "bytes": 46062,
+      "sha256": "09654751b4476e80cfcbca5e99be5a965884447a6afa724a90df02ea1b417d1f"
+    },
+    "gas/replay/ethereum-protocol.json": {
+      "bytes": 855436,
+      "sha256": "87c91443dd861965e4815bcfc9a9fdaa3b9bb462ad636d423322861cbcefbb4c"
+    },
+    "gas/replay/ethereum-verifier-deployments.json": {
+      "bytes": 20036,
+      "sha256": "ba1e9d66ac18dcc3aa0c612dfac5238b30d6a7a135d7e16df229ad671906c0fd"
+    },
+    "gas/replay/figure9-ours.json": {
+      "bytes": 120225,
+      "sha256": "597435b617b7e010155fb6bb90c39fcd594b8a7b8ef5b81a6d447093f0b90f3f"
+    },
+    "gas/replay/plonk-verification.json": {
+      "bytes": 32189,
+      "sha256": "ab1325ab8d36f5cb82ff92cc0968681976fd7180e5ee9fccdea51ec717eb9d4f"
+    },
+    "gas/replay/sepolia-receipts.json": {
+      "bytes": 493541,
+      "sha256": "6cfe227a3cffa1b9af7eace43d2046d931a90f8d956b41be8ce67ca30fe7c709"
+    },
+    "gas/settlement-samples.json": {
+      "bytes": 31164,
+      "sha256": "a1498001f57eafaeb540d958b2489b42cde557290a89a31c5883d4751aba4950"
+    },
+    "gas/settlement-transactions.json": {
+      "bytes": 72705,
+      "sha256": "d4c60c5f0595934bfbff9476306811596b0648d63b8f5724e3b1a8805e348054"
+    },
+    "gas/verification-columns.json": {
+      "bytes": 1835,
+      "sha256": "534332196fe33f77d4a7e792c244f714fc461a61f45890247b67aa078aad5eff"
+    },
+    "gas/verification-samples.json": {
+      "bytes": 5499,
+      "sha256": "baf4fed4431c37b32c7168a6d81c3329cb935445c6d680842d795de6a9f11101"
+    },
+    "provenance.json": {
+      "bytes": 3679,
+      "sha256": "91d2ae5db772fe71ee5934993a209fb9788a081ec244aa096bf3357e20dc8f69"
+    },
+    "records-100k/measurements.json": {
+      "bytes": 24380,
+      "sha256": "08c895684431f6c76f2433b046e5537ea9c7f7a81100139fb5cc731381162521"
+    },
+    "records-100k/provenance.json": {
+      "bytes": 7073,
+      "sha256": "ea0fae773f5866abd1325ae62dddb337e92c8f0bcf08934bd4898665339491d3"
+    },
+    "records-100k/summary.json": {
+      "bytes": 2625,
+      "sha256": "a6aa391d881c86a1884001d3e213f35cf32376d1b9bf8e31672ee9116d3280d6"
+    },
+    "records/scaling-summary.json": {
+      "bytes": 85587,
+      "sha256": "bbab016300244ef147c075e8d0c5350d43c3600e8374fd6137aa6b7df0455c13"
+    },
+    "ro/samples.csv": {
+      "bytes": 37559,
+      "sha256": "55ab0be16f73f68a6c4c75d86e6d0b30492dbb634f126dada1d1138c1af90f6a"
+    },
+    "ro/summary.json": {
+      "bytes": 18940,
+      "sha256": "3f08a6858d5e512ae0ef01b69d5465b144ff4c644c3b567babc0c879796c9e7f"
+    },
+    "settlement/baselines.csv": {
+      "bytes": 6875,
+      "sha256": "61806a70d32d26fab410b358f748133a573f5ac6448ee4c748279dd15f7e2ce8"
+    },
+    "settlement/measurements.json": {
+      "bytes": 19701,
+      "sha256": "63c31291a59c8189014ba16b71b6d687f178c5285d04a1c24717b019dc0fbc08"
+    },
+    "settlement/plot-data-measured.json": {
+      "bytes": 2902,
+      "sha256": "77c085169bff69262e40f6eac9bdff2a7209972681144850a09f9410e1953e6d"
+    },
+    "settlement/plot-data.json": {
+      "bytes": 2922,
+      "sha256": "b515f97c0594642dd0839aad0affc9caf5806445c63470ad04ad505108a87060"
+    },
+    "settlement/zkmarket-provenance.json": {
+      "bytes": 1580,
+      "sha256": "70a9569fd2509c568def80d6c30f8e53883dc7f734ee2a11b32de5350d2294c9"
+    },
+    "settlement/zkmarket-receipts.json": {
+      "bytes": 1512507,
+      "sha256": "e2bb0b6ba722bcd96c4197661ca6b08708d007321a715a9d667ff8af3f5fd781"
+    }
+  }
+}

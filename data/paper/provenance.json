@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "manuscript_sha256": "3c1aec191f84c435632e701a8e2179f7368a91e50d588cd2684505a16b672543",
+  "export_date": "2026-11-27",
+  "transformations": [
+    "Retain all adopted measurements and repeats.",
+    "Omit machine-local paths, private environment metadata and unused historical modes.",
+    "No measured numerical value is changed."
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "sha256": "fe4406d9ed9bdccd17ca694754c76707736de524cb7d118b0c2278f0760c5e97",
+      "bytes": 13658
+    },
+    {
+      "id": 2,
+      "sha256": "b28a71adb9536e438add1a997891c630f63a3ecd31a38e6eddd98bf5c06b4e15",
+      "bytes": 45415
+    },
+    {
+      "id": 3,
+      "sha256": "a772c8abd97e62ca34b4e857d6e89c92243a2b9ec177983ec41ff93f0c8c7e40",
+      "bytes": 45417
+    },
+    {
+      "id": 4,
+      "sha256": "72250d3b3a00fd0e26170a7f91de9e14a87f522a4676c2097c39a28aba46fa6a",
+      "bytes": 45412
+    },
+    {
+      "id": 5,
+      "sha256": "463c46f6f627e136583428fe28f3d08a0cf4074264edd7cef6c26d568b635f45",
+      "bytes": 22885
+    },
+    {
+      "id": 6,
+      "sha256": "b1e29481b86bf178f799f691cdff0eb02c9372d8f013732b01bb6ca3295d3527",
+      "bytes": 90330
+    },
+    {
+      "id": 7,
+      "sha256": "28b3167a9c0fa69a86c19fe6e15bc0db6a9958d8599003f8c9849824941a638d",
+      "bytes": 90327
+    },
+    {
+      "id": 8,
+      "sha256": "771b360caab5abb1fa0161cf64a1023f7697be409eb1e3cdd880763dff90797c",
+      "bytes": 90325
+    },
+    {
+      "id": 9,
+      "sha256": "91107a9c6043158ab36fc5d7208fc898ed20a0b4bae054b40fbdf597d24b9bbc",
+      "bytes": 93690
+    },
+    {
+      "id": 10,
+      "sha256": "ebc330b110f49bd1be956288b1d6e02fb9341c911e7d0f3ee3430eb71f68e0f8",
+      "bytes": 96238
+    },
+    {
+      "id": 11,
+      "sha256": "c108ca403fac499100b86196a053843a386808baa3f5f9a0211692cb68e55133",
+      "bytes": 7181
+    },
+    {
+      "id": 12,
+      "sha256": "faff16250d7a8efdf25f6e479fb41957eb2b278ddc0cba74218b131acce0a915",
+      "bytes": 3574
+    },
+    {
+      "id": 13,
+      "sha256": "8a773bc6387806c61f6966f32e69c9b18dcc5a0a1dc942029e3177e394293e14",
+      "bytes": 36848
+    },
+    {
+      "id": 14,
+      "sha256": "2ee9972e6d04025f685ccc972ae05378d812b2446e430b2913fa41c65392da74",
+      "bytes": 967823
+    },
+    {
+      "id": 15,
+      "sha256": "56d862602bfc37817946f540ccb353b5405ba62e7d7288b3ea6ba029d328787c",
+      "bytes": 7130
+    },
+    {
+      "id": 16,
+      "sha256": "cc40ddc26bc6d32de06f0b34d036c326b7799e02198a56bdbb00b021a74be7dd",
+      "bytes": 2380
+    },
+    {
+      "id": 17,
+      "sha256": "6d3489da3b9afc05d1895d4fcd784b19920945142d224be2838c9f2451357a60",
+      "bytes": 22405
+    },
+    {
+      "id": 18,
+      "sha256": "878d184b595421bf556108e926a5d647d2237d7d360292553ed4d773736c6e76",
+      "bytes": 76589
+    }
+  ],
+  "normal_settlement_scope": "Six measured transactions per normally completed session; reusable deployment and registration excluded.",
+  "zkmarket_estimate": {
+    "per_round_gas": 3375665,
+    "kind": "literature estimate",
+    "components": [
+      1996915,
+      1378750
+    ]
+  },
+  "reference_prices": {
+    "window": "2026-07-01..2026-10-31",
+    "ethereum_gwei": "0.1868",
+    "zksync_gwei": "0.04525",
+    "usd_per_eth": "2672.60"
+  },
+  "onchain_deployment_scope": "Six cold-start (known_code_marker_before == 0) Chain 300 contract deployments totaling 19,155,335 Gas: Verifier (0x49854a44...) and SharedVC (0xd3f5011e...) from the latest 2026-11-27 run, combined with the byte-identical 2026-11-27 prior deployments of PoseidonHasher (0x48bc556d...) and RoundVerifier (0x958ff4ab...) and 2026-11-24 initial deployments of Groth16Verifier (0x1ab2a5bf...) and DataContract (0xd8ca311c...)."
+}

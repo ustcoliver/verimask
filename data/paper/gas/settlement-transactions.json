@@ -1,0 +1,2018 @@
+[
+  {
+    "network": "ethereum",
+    "rounds": 3,
+    "repeat": 1,
+    "label": "n3-r1/normal record payment",
+    "transaction_hash": "0xbae7f1d232212b820402cf475dce5a87a550705258f85e72af42bd636474d65e",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xa426",
+      "transactionHash": "0xbae7f1d232212b820402cf475dce5a87a550705258f85e72af42bd636474d65e",
+      "blockHash": "0xd07be3c1101801b3a59cb793ce5bc7a5c720fcbc36cc3dc0bf0d6cb729c3014c",
+      "effectiveGasPrice": "0x3db05be3"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 3,
+    "repeat": 1,
+    "label": "n3-r1/normal start close",
+    "transaction_hash": "0x4f2ca00ad9ea6d94c866c1a55ad5713d3ad9b78c639e58211ebcb88b9cbe9cc8",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2f4",
+      "transactionHash": "0x4f2ca00ad9ea6d94c866c1a55ad5713d3ad9b78c639e58211ebcb88b9cbe9cc8",
+      "blockHash": "0xfb781b37308de4f72eb9ed4c2e623657f0214553d37392d18c77de267db141a2",
+      "effectiveGasPrice": "0x3d6dd97c"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 3,
+    "repeat": 1,
+    "label": "n3-r1/normal finish close",
+    "transaction_hash": "0x46757b213db8b252282d4f71226cf11054466dc82ee02283c9edeb40c945ff52",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x10074",
+      "transactionHash": "0x46757b213db8b252282d4f71226cf11054466dc82ee02283c9edeb40c945ff52",
+      "blockHash": "0x0d02b47ce7213528ee7f03f91628256573bef11783e413581340b643c717787e",
+      "effectiveGasPrice": "0x3c7f2cd9"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 3,
+    "repeat": 1,
+    "label": "n3-r1/normal withdraw owner",
+    "transaction_hash": "0x9ae3748add221149bbcb7e45ba005850698b8018c629ba8e19ead4a73ca1be67",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0x9ae3748add221149bbcb7e45ba005850698b8018c629ba8e19ead4a73ca1be67",
+      "blockHash": "0xc683bf0211652638a40e15561556817d7afbef05b185bb9bc9b165ce946c08d9",
+      "effectiveGasPrice": "0x3c62c07b"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 3,
+    "repeat": 2,
+    "label": "n3-r2/normal record payment",
+    "transaction_hash": "0x0856a643a797e3161de6fa2623611a3515ae30d03d48a9be284fb2f73e8458c8",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xa43e",
+      "transactionHash": "0x0856a643a797e3161de6fa2623611a3515ae30d03d48a9be284fb2f73e8458c8",
+      "blockHash": "0xc47821d592920d34ab6280410cd02ba0b823d5289200980294b1ace051ec82b4",
+      "effectiveGasPrice": "0x3b9d07d6"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 3,
+    "repeat": 2,
+    "label": "n3-r2/normal start close",
+    "transaction_hash": "0x39550e96e32ba30c1f2ae54327cafe060b5c5cdd4b7b786198db54c4edb9cba4",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2f4",
+      "transactionHash": "0x39550e96e32ba30c1f2ae54327cafe060b5c5cdd4b7b786198db54c4edb9cba4",
+      "blockHash": "0x58382e826b9a364005aecce526e9db8582d51a762a35909088caa320b7f1657b",
+      "effectiveGasPrice": "0x3b9cc04f"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 3,
+    "repeat": 2,
+    "label": "n3-r2/normal finish close",
+    "transaction_hash": "0xf7c58472fc2a47c8d160f3edd7f244c87c8abb0f943578a63c7a77ea67cd1cb4",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x10074",
+      "transactionHash": "0xf7c58472fc2a47c8d160f3edd7f244c87c8abb0f943578a63c7a77ea67cd1cb4",
+      "blockHash": "0xf79c0ffd0d3243a32605c46bc6211f542631ccfc71e7656dc8471a955eb6d088",
+      "effectiveGasPrice": "0x3b9bbfa1"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 3,
+    "repeat": 2,
+    "label": "n3-r2/normal withdraw owner",
+    "transaction_hash": "0x3646a02c8a5643312f0c85fa58ec28334783e0d9a02f1e4051993931c092b382",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0x3646a02c8a5643312f0c85fa58ec28334783e0d9a02f1e4051993931c092b382",
+      "blockHash": "0x2e087018ec03496d894fe84707a50ff059af9b63e3d8af1d4d52913e602f3d8c",
+      "effectiveGasPrice": "0x3b9ba110"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 3,
+    "repeat": 3,
+    "label": "n3-r3/normal record payment",
+    "transaction_hash": "0x21d1ffb2a9fa3b5cdc98bf8b461020815012c53d45933ceff2ba44f6faeb9e9f",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xa432",
+      "transactionHash": "0x21d1ffb2a9fa3b5cdc98bf8b461020815012c53d45933ceff2ba44f6faeb9e9f",
+      "blockHash": "0x7a854dc4cb139224a5fae3356dc1d62a3e7e618b9fbdca5a9251a4782865d89c",
+      "effectiveGasPrice": "0x3b9acc6e"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 3,
+    "repeat": 3,
+    "label": "n3-r3/normal start close",
+    "transaction_hash": "0x1b396a6d652075a856b3b2eb3f73fd9e5210c9f213e8dc959fbaa257494b7f05",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2e8",
+      "transactionHash": "0x1b396a6d652075a856b3b2eb3f73fd9e5210c9f213e8dc959fbaa257494b7f05",
+      "blockHash": "0xc2fac8d623fabbbad2b053b0a25db04ce22f2d6b5a1a3035bc72befb6a5ca4b9",
+      "effectiveGasPrice": "0x3b9acc21"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 3,
+    "repeat": 3,
+    "label": "n3-r3/normal finish close",
+    "transaction_hash": "0x862bbf00eb688ff6e2108246304b2608b79bcf233938629d73b66a9b91187625",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x10068",
+      "transactionHash": "0x862bbf00eb688ff6e2108246304b2608b79bcf233938629d73b66a9b91187625",
+      "blockHash": "0x41fa2398064911e9112d1d7425624c56b82024072c690853e492d9adce7156af",
+      "effectiveGasPrice": "0x3b9acb0c"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 3,
+    "repeat": 3,
+    "label": "n3-r3/normal withdraw owner",
+    "transaction_hash": "0xcf103c7c5f8b7928a83c5a8d450d74b85190f5cd6eadccbad0127e8694acabdb",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0xcf103c7c5f8b7928a83c5a8d450d74b85190f5cd6eadccbad0127e8694acabdb",
+      "blockHash": "0xa2145c5eb52677611563c08e1d03b6e06c3ab52c514b127ac3ae92b1886ca12e",
+      "effectiveGasPrice": "0x3b9acaeb"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 20,
+    "repeat": 1,
+    "label": "n20-r1/normal record payment",
+    "transaction_hash": "0x52f6e19c115965ffdeb6a1ec493a8782352bb8a9f29cc6c5df0ffae02c8f44aa",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xab5f",
+      "transactionHash": "0x52f6e19c115965ffdeb6a1ec493a8782352bb8a9f29cc6c5df0ffae02c8f44aa",
+      "blockHash": "0x297bfbed136b9fb266f67bc07a78cf4726842dfe5f5204a9c17d0b1f1e1d115a",
+      "effectiveGasPrice": "0x48b807b0"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 20,
+    "repeat": 1,
+    "label": "n20-r1/normal start close",
+    "transaction_hash": "0x6f4e3821c45a788e125452f465086c34d515449ac30b73beb68628e4d89da122",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2f4",
+      "transactionHash": "0x6f4e3821c45a788e125452f465086c34d515449ac30b73beb68628e4d89da122",
+      "blockHash": "0x725a9f388c14850cd147b11aad3ba3fc3bf6f669563914cbeb61efc6754df533",
+      "effectiveGasPrice": "0x47159a30"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 20,
+    "repeat": 1,
+    "label": "n20-r1/normal finish close",
+    "transaction_hash": "0xa0f355318bc7bf7d15b0400103fc7636abd62c0ebfbc54bcf519b50dd46daa5c",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x10074",
+      "transactionHash": "0xa0f355318bc7bf7d15b0400103fc7636abd62c0ebfbc54bcf519b50dd46daa5c",
+      "blockHash": "0xa9df07a3910b4eef265c1c3ea55c038b3fbcc6b06cf82894b6a472868b19febc",
+      "effectiveGasPrice": "0x4465f9a7"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 20,
+    "repeat": 1,
+    "label": "n20-r1/normal withdraw owner",
+    "transaction_hash": "0x79dfaed96fdbb4fa188fe17c8a77ed1b84ab63403bccebcb5a05450735445625",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0x79dfaed96fdbb4fa188fe17c8a77ed1b84ab63403bccebcb5a05450735445625",
+      "blockHash": "0xf883d890be450079cead86733210025013195170420d9c2dba09a21f4b5565c2",
+      "effectiveGasPrice": "0x434dcefe"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 20,
+    "repeat": 2,
+    "label": "n20-r2/normal record payment",
+    "transaction_hash": "0xee6df037c8c3b8c5d8f0c6be5c61b8a7eedb16fb663926d2d23a1da624bf4d81",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xab47",
+      "transactionHash": "0xee6df037c8c3b8c5d8f0c6be5c61b8a7eedb16fb663926d2d23a1da624bf4d81",
+      "blockHash": "0x8c53d7eccb2afe4f495d1f654097007c8c5f6cdcbb09f878ab1d2978b89b08e3",
+      "effectiveGasPrice": "0x48b807b0"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 20,
+    "repeat": 2,
+    "label": "n20-r2/normal start close",
+    "transaction_hash": "0xaebad61fc4e4f51c5d4fc716af76a1e0f47fc03346403f95622fcd19b79a1468",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2dc",
+      "transactionHash": "0xaebad61fc4e4f51c5d4fc716af76a1e0f47fc03346403f95622fcd19b79a1468",
+      "blockHash": "0x9066991a916aee596371857f391c36026fd503d4c2af95e2e4f186532b14a736",
+      "effectiveGasPrice": "0x47159a04"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 20,
+    "repeat": 2,
+    "label": "n20-r2/normal finish close",
+    "transaction_hash": "0x554e9b36efbc7415251c6e30f31ed0d8dc52f820099b8f4c342afea6d918c367",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x1005c",
+      "transactionHash": "0x554e9b36efbc7415251c6e30f31ed0d8dc52f820099b8f4c342afea6d918c367",
+      "blockHash": "0x614f81c965235b27373819a6c7e71422353f1ecc6dc9369467724e2555dbcbe5",
+      "effectiveGasPrice": "0x4465f963"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 20,
+    "repeat": 2,
+    "label": "n20-r2/normal withdraw owner",
+    "transaction_hash": "0xc0234a8b6152d72507272847fa332a28d2191f5b9340b6a5e52452e6d8d59248",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0xc0234a8b6152d72507272847fa332a28d2191f5b9340b6a5e52452e6d8d59248",
+      "blockHash": "0x1f460007bebfed3875fba9258a27cf700f3874f0495aeec73faa19d9de83acf8",
+      "effectiveGasPrice": "0x434dcea5"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 20,
+    "repeat": 3,
+    "label": "n20-r3/normal record payment",
+    "transaction_hash": "0x4aacf5f90c6d463537e7ee55d461c11b8db79361f69408e0025bb767665346e3",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xab3c",
+      "transactionHash": "0x4aacf5f90c6d463537e7ee55d461c11b8db79361f69408e0025bb767665346e3",
+      "blockHash": "0x22b6e7c49c065a92613adc715a8fa843951063f31051c4519cabe870faeca10a",
+      "effectiveGasPrice": "0x48b807b0"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 20,
+    "repeat": 3,
+    "label": "n20-r3/normal start close",
+    "transaction_hash": "0x95dfcaf52e48d67891dc555d3460b9ce9e31f7315befd8f4cc0473969efb4744",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2e8",
+      "transactionHash": "0x95dfcaf52e48d67891dc555d3460b9ce9e31f7315befd8f4cc0473969efb4744",
+      "blockHash": "0xca62ed1b9588ff85a3075a6165c1ed96b6fcd6f46ee9e64896bb197b6136425b",
+      "effectiveGasPrice": "0x471599f0"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 20,
+    "repeat": 3,
+    "label": "n20-r3/normal finish close",
+    "transaction_hash": "0x98f7877d4f4ff78e84789225875c783b4da9da3f6ebdd2990fe9c27aaf8fb0f0",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x10068",
+      "transactionHash": "0x98f7877d4f4ff78e84789225875c783b4da9da3f6ebdd2990fe9c27aaf8fb0f0",
+      "blockHash": "0xa0635f8959fb922cb4d34a8637f49c7a8bdeebbb19fa4771183c925394132918",
+      "effectiveGasPrice": "0x4465f965"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 20,
+    "repeat": 3,
+    "label": "n20-r3/normal withdraw owner",
+    "transaction_hash": "0x6478609a0c6a99298251c1111f79958b24c4be48b997e3144499013ab5f426dc",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0x6478609a0c6a99298251c1111f79958b24c4be48b997e3144499013ab5f426dc",
+      "blockHash": "0x68069ae60b95109aedd5106ee42754ca3e8d652e8f0493cb0d2d223045c851e5",
+      "effectiveGasPrice": "0x434dceb6"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 40,
+    "repeat": 1,
+    "label": "n40-r1/normal record payment",
+    "transaction_hash": "0x0810f2d7ec35f8bf77ee60adae1ba4e1dc821f0d137ec2cd5967461a53fd4d93",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xb3a7",
+      "transactionHash": "0x0810f2d7ec35f8bf77ee60adae1ba4e1dc821f0d137ec2cd5967461a53fd4d93",
+      "blockHash": "0xe4409b2ae2c2d6eefc8a6edbf78c7eeed921d627b61aaa9e91c8cff05017335e",
+      "effectiveGasPrice": "0x48b80815"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 40,
+    "repeat": 1,
+    "label": "n40-r1/normal start close",
+    "transaction_hash": "0x3d512043433b75ca8d5f356e91030e242296aafe6c53396799eff7aff9b423e4",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2f4",
+      "transactionHash": "0x3d512043433b75ca8d5f356e91030e242296aafe6c53396799eff7aff9b423e4",
+      "blockHash": "0x0bb87544b91384651bc627e8eb72549ed2e1b0f249ee0a752a24e1d941e3d97b",
+      "effectiveGasPrice": "0x4715a9b7"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 40,
+    "repeat": 1,
+    "label": "n40-r1/normal finish close",
+    "transaction_hash": "0x8c476923d0eebac48f599b20c77f1bc6c75ec5674cb38ec846b6e32100e15e9f",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x10074",
+      "transactionHash": "0x8c476923d0eebac48f599b20c77f1bc6c75ec5674cb38ec846b6e32100e15e9f",
+      "blockHash": "0xc70bfed5cfc18cd458640aa0ddbee1630f457e97efccfa09ec431716eaa935fb",
+      "effectiveGasPrice": "0x4466058c"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 40,
+    "repeat": 1,
+    "label": "n40-r1/normal withdraw owner",
+    "transaction_hash": "0x713a0c4c9f37997287dba955e9d01c27b14b3b022c7be1264a787d8f89cda3ae",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0x713a0c4c9f37997287dba955e9d01c27b14b3b022c7be1264a787d8f89cda3ae",
+      "blockHash": "0xf0e743eea1634ec950ada00121599ba8c36ba4529fbb16c90823d24066c436b2",
+      "effectiveGasPrice": "0x434dd968"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 40,
+    "repeat": 2,
+    "label": "n40-r2/normal record payment",
+    "transaction_hash": "0x419fe4d3e246b67f730e4ed19f0e9402512d153558692a833a75573f87c6bc78",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xb384",
+      "transactionHash": "0x419fe4d3e246b67f730e4ed19f0e9402512d153558692a833a75573f87c6bc78",
+      "blockHash": "0x22559bf18e3af2a00120a42cbca134f4843c83d8d16e7af951e69d15dfc7aff0",
+      "effectiveGasPrice": "0x48b80815"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 40,
+    "repeat": 2,
+    "label": "n40-r2/normal start close",
+    "transaction_hash": "0x82d75df02c516c4705791bbd53169730365fe0b1d21b7c6f25e5d2669f40fb3a",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2f4",
+      "transactionHash": "0x82d75df02c516c4705791bbd53169730365fe0b1d21b7c6f25e5d2669f40fb3a",
+      "blockHash": "0x9f7b5c36a7f6bad7644734c8eb6bf34a5fcba40ee7ac4fcef9751471bad5ef72",
+      "effectiveGasPrice": "0x4715a977"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 40,
+    "repeat": 2,
+    "label": "n40-r2/normal finish close",
+    "transaction_hash": "0x051c641828d4bb207fcefbeea4c18a33a4c12534bc6f13eac1f1f3815af4ad41",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x10074",
+      "transactionHash": "0x051c641828d4bb207fcefbeea4c18a33a4c12534bc6f13eac1f1f3815af4ad41",
+      "blockHash": "0xffa178a811f705059f3681a3c3dc82c7f8478046be03f5be9e59ed9c96719cc6",
+      "effectiveGasPrice": "0x4466055b"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 40,
+    "repeat": 2,
+    "label": "n40-r2/normal withdraw owner",
+    "transaction_hash": "0x5597107ee5ee2a2d6b1874222ed958e786bf5c79196543c99f83c8ee2e7e850b",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0x5597107ee5ee2a2d6b1874222ed958e786bf5c79196543c99f83c8ee2e7e850b",
+      "blockHash": "0x6facdc9dad325633b2fc5abee3777a3ba7394fa909110eca5ae6fc631e43a817",
+      "effectiveGasPrice": "0x434dd93d"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 40,
+    "repeat": 3,
+    "label": "n40-r3/normal record payment",
+    "transaction_hash": "0xf7a18ef7baa4eb4b12cc1452eab88d73fadb160312b580022bf5f0a1b7670eae",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xb39b",
+      "transactionHash": "0xf7a18ef7baa4eb4b12cc1452eab88d73fadb160312b580022bf5f0a1b7670eae",
+      "blockHash": "0x0ae27792d19982e8ec7f2a042b8b30aaeaa39b1d156d3f8a2b07e21b3cdfefff",
+      "effectiveGasPrice": "0x48b8077e"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 40,
+    "repeat": 3,
+    "label": "n40-r3/normal start close",
+    "transaction_hash": "0x8f1f9566d04d71b10febaac923be99fec4ea51a4a7ac1644152f9ef3c1e08685",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2f4",
+      "transactionHash": "0x8f1f9566d04d71b10febaac923be99fec4ea51a4a7ac1644152f9ef3c1e08685",
+      "blockHash": "0xaed55a776cb4d6411b3b2b0a4a93490b35d53443328fba11a6aa9f1d63e8e1e1",
+      "effectiveGasPrice": "0x4715a91d"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 40,
+    "repeat": 3,
+    "label": "n40-r3/normal finish close",
+    "transaction_hash": "0x58e43a78f02fe8406d59716569d7a9cc80a1812f90cd59ccb0fbd078b221e104",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x10074",
+      "transactionHash": "0x58e43a78f02fe8406d59716569d7a9cc80a1812f90cd59ccb0fbd078b221e104",
+      "blockHash": "0x099f0364f91d3b44f55a75965b62416faea9f7e4bd107f487a2648db41dd8b69",
+      "effectiveGasPrice": "0x44660516"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 40,
+    "repeat": 3,
+    "label": "n40-r3/normal withdraw owner",
+    "transaction_hash": "0x2a1362188d21322cafccd45671dda7386ec013376c9d56abfbf16f52b7a19a15",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0x2a1362188d21322cafccd45671dda7386ec013376c9d56abfbf16f52b7a19a15",
+      "blockHash": "0xb1688a1565f8fb112c298e69a0e05e566bfb406ee67aec44f335781b5b2b6a50",
+      "effectiveGasPrice": "0x434dd901"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 60,
+    "repeat": 1,
+    "label": "n60-r1/normal record payment",
+    "transaction_hash": "0xec4924088fb67c8492ca130439ad801271b5f9e574e051ef97a824c1a2592615",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xbbd7",
+      "transactionHash": "0xec4924088fb67c8492ca130439ad801271b5f9e574e051ef97a824c1a2592615",
+      "blockHash": "0x25d50b2f950da6a208e327d956c9828293b8c4955c2a019e3f96e1fe756eb799",
+      "effectiveGasPrice": "0x48b807c9"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 60,
+    "repeat": 1,
+    "label": "n60-r1/normal start close",
+    "transaction_hash": "0x904d71bbcfc2617d1651f8eb729ff1cad63cdf03c1d44396d2abdb02cf1f2869",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2e8",
+      "transactionHash": "0x904d71bbcfc2617d1651f8eb729ff1cad63cdf03c1d44396d2abdb02cf1f2869",
+      "blockHash": "0x1066fb41c930771a63145bba74735252ff59b252a920e1b657835781f954b0ba",
+      "effectiveGasPrice": "0x4715b878"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 60,
+    "repeat": 1,
+    "label": "n60-r1/normal finish close",
+    "transaction_hash": "0x4480ee0ef366a0c7e1f2b4ec82ff96a92b192a000d8c85824f0827d3f5f85cb0",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x10068",
+      "transactionHash": "0x4480ee0ef366a0c7e1f2b4ec82ff96a92b192a000d8c85824f0827d3f5f85cb0",
+      "blockHash": "0x0c058ceda6157e4a2efed5c798e8bbad0bc2cb32af99d6b6bef9665a1ed76d0e",
+      "effectiveGasPrice": "0x446610c8"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 60,
+    "repeat": 1,
+    "label": "n60-r1/normal withdraw owner",
+    "transaction_hash": "0x56c5bc5e4d549df95ecef6ee7bdac60b5c311d4c5af6c82b8760c58358c50d26",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0x56c5bc5e4d549df95ecef6ee7bdac60b5c311d4c5af6c82b8760c58358c50d26",
+      "blockHash": "0x0d411d3443a78f4e50e282a0b1d27bd89a425ac2176c54db1b846f120a371364",
+      "effectiveGasPrice": "0x434de330"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 60,
+    "repeat": 2,
+    "label": "n60-r2/normal record payment",
+    "transaction_hash": "0x6828725c45326d3fc8c34ce036424ece2459e3acc92da49e24f6e5b44fe1b386",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xbbd8",
+      "transactionHash": "0x6828725c45326d3fc8c34ce036424ece2459e3acc92da49e24f6e5b44fe1b386",
+      "blockHash": "0xf7bf84a0f9f4192e115e316c0472586a6b0fbcc393642b17a0ec960118e21de4",
+      "effectiveGasPrice": "0x48b807e3"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 60,
+    "repeat": 2,
+    "label": "n60-r2/normal start close",
+    "transaction_hash": "0x6e03c7549fe9a0b0ffd5b1accefae718ab27c070636a9d88fbadcf873f4265ce",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2f4",
+      "transactionHash": "0x6e03c7549fe9a0b0ffd5b1accefae718ab27c070636a9d88fbadcf873f4265ce",
+      "blockHash": "0x0294c7a71cfd044a51a1d6176827c158630360f14db50aabafcf7d69db6c3528",
+      "effectiveGasPrice": "0x4715b891"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 60,
+    "repeat": 2,
+    "label": "n60-r2/normal finish close",
+    "transaction_hash": "0x191684c4b19539644f303d678fa6b0941a218f0bbd001e048aadcfc3dd137f50",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x10074",
+      "transactionHash": "0x191684c4b19539644f303d678fa6b0941a218f0bbd001e048aadcfc3dd137f50",
+      "blockHash": "0xa11f7eb3e8a72ddac9253be6832737ed7bcea67c5504ac3e0c73663a2d1d5a61",
+      "effectiveGasPrice": "0x446610ec"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 60,
+    "repeat": 2,
+    "label": "n60-r2/normal withdraw owner",
+    "transaction_hash": "0x388495b29b255476faeea79d8830a27d0f97b0f227fd74d739d25a2fbfad7089",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0x388495b29b255476faeea79d8830a27d0f97b0f227fd74d739d25a2fbfad7089",
+      "blockHash": "0x5893acf7ca641dbcb61bed93310729c7b68ee329d15230ce2d09cc77b25167a4",
+      "effectiveGasPrice": "0x434de35e"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 60,
+    "repeat": 3,
+    "label": "n60-r3/normal record payment",
+    "transaction_hash": "0xf44910e4116cdfa5f29e02b0df69899d772cb0ce2f740fa68cdb0645aadcee36",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xbbcc",
+      "transactionHash": "0xf44910e4116cdfa5f29e02b0df69899d772cb0ce2f740fa68cdb0645aadcee36",
+      "blockHash": "0xfba460b4ddd2207a26f5520afd10860e87957e8e1fc15e14399be210ceb5959b",
+      "effectiveGasPrice": "0x48b807c9"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 60,
+    "repeat": 3,
+    "label": "n60-r3/normal start close",
+    "transaction_hash": "0x6051a5ff5752afb79d2b483a8be19a197e6be3604a76afe85e2bb682c80fd878",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2f4",
+      "transactionHash": "0x6051a5ff5752afb79d2b483a8be19a197e6be3604a76afe85e2bb682c80fd878",
+      "blockHash": "0x561930595b51cf875d35d99baddd1b10125aeb82374f0cc1585af622f39857fc",
+      "effectiveGasPrice": "0x4715b864"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 60,
+    "repeat": 3,
+    "label": "n60-r3/normal finish close",
+    "transaction_hash": "0x81207240aeae051b7e973fdd80389da856f3b09a48a1e43b18f7bbed4609f47f",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x10074",
+      "transactionHash": "0x81207240aeae051b7e973fdd80389da856f3b09a48a1e43b18f7bbed4609f47f",
+      "blockHash": "0xd9a57d7e89a87ceb9d1f868052a6dbb7bb02501e85ed558c256e7bb735af9063",
+      "effectiveGasPrice": "0x446610ca"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 60,
+    "repeat": 3,
+    "label": "n60-r3/normal withdraw owner",
+    "transaction_hash": "0x9035a285da78115aff0e5eedbfa09d726425cc780773b8416fce5ce5cda036bd",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0x9035a285da78115aff0e5eedbfa09d726425cc780773b8416fce5ce5cda036bd",
+      "blockHash": "0xc968b969c6e7119785cfa54c9ee420cff8e802ddab671897a808f2a7f1235fb3",
+      "effectiveGasPrice": "0x434de340"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 80,
+    "repeat": 1,
+    "label": "n80-r1/normal record payment",
+    "transaction_hash": "0xf48040a853f3fc66af94006bac5022c3e162d7265bcd704639e205d397b86e75",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xc437",
+      "transactionHash": "0xf48040a853f3fc66af94006bac5022c3e162d7265bcd704639e205d397b86e75",
+      "blockHash": "0x9c1e9a8a8a722baeb27c78d9f7fd627f576f5230274b4dfcf5045572d8505d3c",
+      "effectiveGasPrice": "0x48b807b0"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 80,
+    "repeat": 1,
+    "label": "n80-r1/normal start close",
+    "transaction_hash": "0x31951f3601b487b57aa44c17165186b2c9deb311ecc1d67c683d4fc7dbe3f183",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2f4",
+      "transactionHash": "0x31951f3601b487b57aa44c17165186b2c9deb311ecc1d67c683d4fc7dbe3f183",
+      "blockHash": "0x055327a1a9bc9613f00acf4f178b6fad0c0d9697cf1002fed124f2bcc898491a",
+      "effectiveGasPrice": "0x4715c7bd"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 80,
+    "repeat": 1,
+    "label": "n80-r1/normal finish close",
+    "transaction_hash": "0x5c3c477c54491a2feb1714d21e6188320b867ca3133d346a59187d336824c927",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x10074",
+      "transactionHash": "0x5c3c477c54491a2feb1714d21e6188320b867ca3133d346a59187d336824c927",
+      "blockHash": "0x2e83b5dbbc274d7ce31dc45486205fd3b41127a347d0d1d8a7cd7f5b2ee72d84",
+      "effectiveGasPrice": "0x44661c8c"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 80,
+    "repeat": 1,
+    "label": "n80-r1/normal withdraw owner",
+    "transaction_hash": "0xaffb414d53d0c0359251b25d4b2610365d7991c6948d38b1cef57f5859851bac",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0xaffb414d53d0c0359251b25d4b2610365d7991c6948d38b1cef57f5859851bac",
+      "blockHash": "0xaf0c487e26310bbcc638850b3b5911a3d3904641fcccbd1f4d4d66cfb0c2c9af",
+      "effectiveGasPrice": "0x434ded8c"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 80,
+    "repeat": 2,
+    "label": "n80-r2/normal record payment",
+    "transaction_hash": "0x27e7d6585cd38b4ca2cbc87f6eb270e9e200785cd196c169611a1d1de3354f0e",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xc437",
+      "transactionHash": "0x27e7d6585cd38b4ca2cbc87f6eb270e9e200785cd196c169611a1d1de3354f0e",
+      "blockHash": "0x7859518a19607d4d608c1968ec93267ec9aefdcedd8fcd5e038ddc713d5ed936",
+      "effectiveGasPrice": "0x48b807b0"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 80,
+    "repeat": 2,
+    "label": "n80-r2/normal start close",
+    "transaction_hash": "0x11db541b06219a6ea96e19d30db8763e81afc9f3afbb298a6cdfecc9086d5645",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2f4",
+      "transactionHash": "0x11db541b06219a6ea96e19d30db8763e81afc9f3afbb298a6cdfecc9086d5645",
+      "blockHash": "0x42be0e1d8f2aa015c519f7209c51d259bd1d3bf636e2b6368962602b3aa2abb8",
+      "effectiveGasPrice": "0x4715c7bd"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 80,
+    "repeat": 2,
+    "label": "n80-r2/normal finish close",
+    "transaction_hash": "0x315ddb2f9098c897c30b994dfef5d32abfc35f09c25385b7fc3a3ea78b76b6e0",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x10074",
+      "transactionHash": "0x315ddb2f9098c897c30b994dfef5d32abfc35f09c25385b7fc3a3ea78b76b6e0",
+      "blockHash": "0x0538d8bab6b877995927b16e4dd14a6d196d262c000506aa8c3500bc2d25e8af",
+      "effectiveGasPrice": "0x44661c8c"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 80,
+    "repeat": 2,
+    "label": "n80-r2/normal withdraw owner",
+    "transaction_hash": "0xaffb414d53d0c0359251b25d4b2610365d7991c6948d38b1cef57f5859851bac",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0xaffb414d53d0c0359251b25d4b2610365d7991c6948d38b1cef57f5859851bac",
+      "blockHash": "0xc05c07020368fffe99fcd603d9110e06b321dc0b17113685a9587c5d74a11b4e",
+      "effectiveGasPrice": "0x434ded8c"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 80,
+    "repeat": 3,
+    "label": "n80-r3/normal record payment",
+    "transaction_hash": "0x7ea89b0fd4444bd7f0b88fc25678baae6714293e361a94755b6a7420e1c0531a",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xc42b",
+      "transactionHash": "0x7ea89b0fd4444bd7f0b88fc25678baae6714293e361a94755b6a7420e1c0531a",
+      "blockHash": "0x87c533c68b8692ac73f135f55e9ed9f775b0f2fdf10f522a8a8ee29970b4e109",
+      "effectiveGasPrice": "0x48b807fb"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 80,
+    "repeat": 3,
+    "label": "n80-r3/normal start close",
+    "transaction_hash": "0x69aec66dd3315f64e4405d55a54fbaf4ec5869b8baa777cdc57066289aa4ce5a",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2f4",
+      "transactionHash": "0x69aec66dd3315f64e4405d55a54fbaf4ec5869b8baa777cdc57066289aa4ce5a",
+      "blockHash": "0xecdaf6e09236adfd0a1ecb138e9d84ce82f7da0925d5f1be7722e6cab173b0f3",
+      "effectiveGasPrice": "0x4715c7e9"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 80,
+    "repeat": 3,
+    "label": "n80-r3/normal finish close",
+    "transaction_hash": "0xf134c9d59414f9c42352574b339b0d33c10cf7e8e856b3646f4aa12c0be13411",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x10074",
+      "transactionHash": "0xf134c9d59414f9c42352574b339b0d33c10cf7e8e856b3646f4aa12c0be13411",
+      "blockHash": "0x5c73afe9ab1245d7e5722c2645ee92deca9a28dd2abffaa00157dbbb00a904fa",
+      "effectiveGasPrice": "0x44661cad"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 80,
+    "repeat": 3,
+    "label": "n80-r3/normal withdraw owner",
+    "transaction_hash": "0xcf25ff7038fddeaf1ca5043f8fd0ae6b3e1cf347807a3d1cdd1793a566e62605",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0xcf25ff7038fddeaf1ca5043f8fd0ae6b3e1cf347807a3d1cdd1793a566e62605",
+      "blockHash": "0x65e3fbe46a474d4abcab3b5a502457ffa28bb5bf5b83cb21894c35c843708933",
+      "effectiveGasPrice": "0x434deda8"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 100,
+    "repeat": 1,
+    "label": "n100-r1/normal record payment",
+    "transaction_hash": "0x6a1769983243be94939ac6f7c52806905cb01d8bf01381259b241ab6088f8a3a",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xcc5c",
+      "transactionHash": "0x6a1769983243be94939ac6f7c52806905cb01d8bf01381259b241ab6088f8a3a",
+      "blockHash": "0x48a16cba85e8f4bd8d2c95dbf3a888579c3afc69cd3caf30ef2927d16011e60e",
+      "effectiveGasPrice": "0x48b80815"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 100,
+    "repeat": 1,
+    "label": "n100-r1/normal start close",
+    "transaction_hash": "0x7a8b271bad1f9fb32f19c30b43a4eb69589647c691dc61a7a59e24052c33c346",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2f4",
+      "transactionHash": "0x7a8b271bad1f9fb32f19c30b43a4eb69589647c691dc61a7a59e24052c33c346",
+      "blockHash": "0x86981274d7c085328572f98847dade3505ad5fb4f139817c2e63f9e6288fe37d",
+      "effectiveGasPrice": "0x4715d704"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 100,
+    "repeat": 1,
+    "label": "n100-r1/normal finish close",
+    "transaction_hash": "0x6efdc0279ca7ac3338682670236f42bbd04c449243dcc42b90c05e223ce55db5",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x10074",
+      "transactionHash": "0x6efdc0279ca7ac3338682670236f42bbd04c449243dcc42b90c05e223ce55db5",
+      "blockHash": "0xf4914f88fe1f9bcf00c5500fc953055a20543ca7f1567223a92d05b3b312bfef",
+      "effectiveGasPrice": "0x44662840"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 100,
+    "repeat": 1,
+    "label": "n100-r1/normal withdraw owner",
+    "transaction_hash": "0xb5a8449f8012980582bc98fe82b46c5916b414ac21f36c3ddb351e9300baf461",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0xb5a8449f8012980582bc98fe82b46c5916b414ac21f36c3ddb351e9300baf461",
+      "blockHash": "0xb9abb0ab3b6c060442110edeef29326fdf7d947e3cd81411073cde35964f65f4",
+      "effectiveGasPrice": "0x434df7cb"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 100,
+    "repeat": 2,
+    "label": "n100-r2/normal record payment",
+    "transaction_hash": "0xa7a8b3da13f8873c9fa88cda5651a811d2f3edceb2b2b31808f9f920ef6bd194",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xcc73",
+      "transactionHash": "0xa7a8b3da13f8873c9fa88cda5651a811d2f3edceb2b2b31808f9f920ef6bd194",
+      "blockHash": "0xcff812143b22217d5199db8fa38a7c07789b6beb727b975354eef905ac7dfd08",
+      "effectiveGasPrice": "0x48b80815"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 100,
+    "repeat": 2,
+    "label": "n100-r2/normal start close",
+    "transaction_hash": "0x0731d6c506df159dab6ce0efa5aa0ae19f828cec50a8a06ec0223c4b5ffd3d9a",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2f4",
+      "transactionHash": "0x0731d6c506df159dab6ce0efa5aa0ae19f828cec50a8a06ec0223c4b5ffd3d9a",
+      "blockHash": "0xb6c87550d9cae337dec5abf27bbcb5c34f53d1de281491b1fa60b82c2145265a",
+      "effectiveGasPrice": "0x4715d72f"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 100,
+    "repeat": 2,
+    "label": "n100-r2/normal finish close",
+    "transaction_hash": "0xf94cfcf2d11c0e0892b32f608d0aecad304f3de8f08babf142827f77a93b26c4",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x10074",
+      "transactionHash": "0xf94cfcf2d11c0e0892b32f608d0aecad304f3de8f08babf142827f77a93b26c4",
+      "blockHash": "0x7a95efa650cfc91f3abfd7c275a1c49ec805226f2dd445c03eaea36b6b63d8c6",
+      "effectiveGasPrice": "0x44662860"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 100,
+    "repeat": 2,
+    "label": "n100-r2/normal withdraw owner",
+    "transaction_hash": "0xa93d88cada5bc360899509b529a270bd39b78449661d11eb5a647943ffe602c3",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0xa93d88cada5bc360899509b529a270bd39b78449661d11eb5a647943ffe602c3",
+      "blockHash": "0xbc5df4dd685506024d71bc21c81cf1e81ba6edc9c6687e50fa4e8ab7b7338211",
+      "effectiveGasPrice": "0x434df7e7"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 100,
+    "repeat": 3,
+    "label": "n100-r3/normal record payment",
+    "transaction_hash": "0x3fe8bf6f94476fa3a7bcfd8ecc48fdb8963fc12d510bda658c3700f26ec09d6f",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xcc7f",
+      "transactionHash": "0x3fe8bf6f94476fa3a7bcfd8ecc48fdb8963fc12d510bda658c3700f26ec09d6f",
+      "blockHash": "0xc3b95eebf3ca772e63d3578d9cb26c61eb4f99c94c4adc46e4c34c1d88fac043",
+      "effectiveGasPrice": "0x48b807e3"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 100,
+    "repeat": 3,
+    "label": "n100-r3/normal start close",
+    "transaction_hash": "0xbe6a03e67f08b6765ef746482d698d52758e7515949ea6b63c53d57b8ffa535c",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0xd2f4",
+      "transactionHash": "0xbe6a03e67f08b6765ef746482d698d52758e7515949ea6b63c53d57b8ffa535c",
+      "blockHash": "0xcc79ad391473d82b5e33f476d7060a0c67118d5b6978d2949551f3b53c288035",
+      "effectiveGasPrice": "0x4715d719"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 100,
+    "repeat": 3,
+    "label": "n100-r3/normal finish close",
+    "transaction_hash": "0xd286e0b804430f05e5c86a5661e9c80d47547052584fbabf07ef5ceea5f29080",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x10074",
+      "transactionHash": "0xd286e0b804430f05e5c86a5661e9c80d47547052584fbabf07ef5ceea5f29080",
+      "blockHash": "0xa5afa90401370755864371ac9ca2677b2cf5e3d09dcb1ab84b4d8380d20a10a2",
+      "effectiveGasPrice": "0x4466284f"
+    }
+  },
+  {
+    "network": "ethereum",
+    "rounds": 100,
+    "repeat": 3,
+    "label": "n100-r3/normal withdraw owner",
+    "transaction_hash": "0xd651cacfdf27206129583fc553b2d274b12846b69244d20d95efc8033255cca6",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x6f3a",
+      "transactionHash": "0xd651cacfdf27206129583fc553b2d274b12846b69244d20d95efc8033255cca6",
+      "blockHash": "0xd6911ca9095ad539e9b9c9f743d6ff2ecd02765ea90a5f7136894372112d3818",
+      "effectiveGasPrice": "0x434df7d8"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 3,
+    "repeat": 1,
+    "label": "n3-r1/normal record payment",
+    "transaction_hash": "0x2275c234f1ef15d107ab24ef261dc58ffe043d157257c9a236e2e928e66f081c",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x182a6",
+      "transactionHash": "0x2275c234f1ef15d107ab24ef261dc58ffe043d157257c9a236e2e928e66f081c",
+      "blockHash": "0x4d8e85fe8722d7b0436827b774e583bad28dc9d3f595acf6f3802a03ae12f05e",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 3,
+    "repeat": 1,
+    "label": "n3-r1/normal start close",
+    "transaction_hash": "0x54b506397115f6be785253cd8e7bcb4578fb0cbd0c7e2fc02d381df0164639be",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16043",
+      "transactionHash": "0x54b506397115f6be785253cd8e7bcb4578fb0cbd0c7e2fc02d381df0164639be",
+      "blockHash": "0xad3a721827c5fe46c7c2c0db94cfb1e8f0a2bff0124b44c5583390ba1f218237",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 3,
+    "repeat": 1,
+    "label": "n3-r1/normal finish close",
+    "transaction_hash": "0x011dec0a8fcfa7336ae2c42a52dc9ac2c1f41575f46128c483a78d060aefcbaf",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x17eac",
+      "transactionHash": "0x011dec0a8fcfa7336ae2c42a52dc9ac2c1f41575f46128c483a78d060aefcbaf",
+      "blockHash": "0xb0af14b9d3bb5626c0b4ca3f947326055a34abe9322b23ca6d3920bee10d9ac9",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 3,
+    "repeat": 1,
+    "label": "n3-r1/normal withdraw owner",
+    "transaction_hash": "0x7cbc6816cbf60ce782892f9eecfff75f650bd703db0f8502b7689a5b1669dc93",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x155e4",
+      "transactionHash": "0x7cbc6816cbf60ce782892f9eecfff75f650bd703db0f8502b7689a5b1669dc93",
+      "blockHash": "0x55bbec173151a884df49098da96fcc1f6d64300772c4a6a549f0dc14ab0d07b7",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 3,
+    "repeat": 2,
+    "label": "n3-r2/normal record payment",
+    "transaction_hash": "0x6e851d0ef8fe1bb4b2b1ca6df292094b685adcc3c74aa59aaa5b1a83b644f5cf",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x182a6",
+      "transactionHash": "0x6e851d0ef8fe1bb4b2b1ca6df292094b685adcc3c74aa59aaa5b1a83b644f5cf",
+      "blockHash": "0x3505939fe45c19287193608c53fb4b46ce36f7f1889a6dd4b87d92924715ac44",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 3,
+    "repeat": 2,
+    "label": "n3-r2/normal start close",
+    "transaction_hash": "0x4d72925cd9c2af4fed28826fa5e349741d3987832b052f9868ec25acb10baf9d",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16043",
+      "transactionHash": "0x4d72925cd9c2af4fed28826fa5e349741d3987832b052f9868ec25acb10baf9d",
+      "blockHash": "0x70fbba2e6559e10bb57f6878814b9e1e61515dc67196415788ff913bb7a98f33",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 3,
+    "repeat": 2,
+    "label": "n3-r2/normal finish close",
+    "transaction_hash": "0x65f7aa25c950e1fd0c8b3c61341994f78822a49d79269937c1be6274d3233876",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x15468",
+      "transactionHash": "0x65f7aa25c950e1fd0c8b3c61341994f78822a49d79269937c1be6274d3233876",
+      "blockHash": "0x7642a6db87c723800f912b733a7ed066284d91b5c400ff589d20bb08a0b049ad",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 3,
+    "repeat": 2,
+    "label": "n3-r2/normal withdraw owner",
+    "transaction_hash": "0xa988d64e37eaf6b16278b2ae22fdcedb4043115e30eeba3aae3e7c0bb86fb4b8",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x155e4",
+      "transactionHash": "0xa988d64e37eaf6b16278b2ae22fdcedb4043115e30eeba3aae3e7c0bb86fb4b8",
+      "blockHash": "0xc336ef62d2e3f37b31fb992c95536af895e924ea9e45622ec267d0dea609961e",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 3,
+    "repeat": 3,
+    "label": "n3-r3/normal record payment",
+    "transaction_hash": "0x84b8272ef4d2a2c5a487f1c1711c2157568c59a0b63230ae8645d3fb4da3cf2f",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x182a6",
+      "transactionHash": "0x84b8272ef4d2a2c5a487f1c1711c2157568c59a0b63230ae8645d3fb4da3cf2f",
+      "blockHash": "0xb4fd0c1bbee189c4a1a3fa45204ff7a5715d4e68128e2929887bc0e0c809f144",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 3,
+    "repeat": 3,
+    "label": "n3-r3/normal start close",
+    "transaction_hash": "0xfa0a238958601970367ab43cd725cba709b488d2b81b47670d534ffd44c253a1",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16043",
+      "transactionHash": "0xfa0a238958601970367ab43cd725cba709b488d2b81b47670d534ffd44c253a1",
+      "blockHash": "0x227f54ae763be5e78e17ca925f917887eab10daae4bad6e37aec1c0b5fcd61aa",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 3,
+    "repeat": 3,
+    "label": "n3-r3/normal finish close",
+    "transaction_hash": "0x15002e92a7ceb3f704c66993a990845840296c5972e567495f83ee2f183f768b",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x15468",
+      "transactionHash": "0x15002e92a7ceb3f704c66993a990845840296c5972e567495f83ee2f183f768b",
+      "blockHash": "0xc22e938dde718cc7f3bfab718e00af7e8a1cde84bc23d8f425aa2027d19fd8ad",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 3,
+    "repeat": 3,
+    "label": "n3-r3/normal withdraw owner",
+    "transaction_hash": "0x997be03ce7276b303ae7223eeba4f7462af1b6fcab228381968ce67c0d511cf7",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x155e4",
+      "transactionHash": "0x997be03ce7276b303ae7223eeba4f7462af1b6fcab228381968ce67c0d511cf7",
+      "blockHash": "0x7c30c49416188b1dde3a7c80245b35afa2a3f7be5c088590f7a8a928213d8923",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 20,
+    "repeat": 1,
+    "label": "n20-r1/normal record payment",
+    "transaction_hash": "0xcbe868bb05b79cc69ef59c2eb86c8a56815a98665fde822f3d03cbd0d7a15e48",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x1a2b4",
+      "transactionHash": "0xcbe868bb05b79cc69ef59c2eb86c8a56815a98665fde822f3d03cbd0d7a15e48",
+      "blockHash": "0x7ee53679eb709d0c10b8373e0b8db2a741fe3129d6f079e16486b29f9ed6528b",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 20,
+    "repeat": 1,
+    "label": "n20-r1/normal start close",
+    "transaction_hash": "0xf51ff1be8986b1449ec7fd0519c2bfa743798ef5985b57823817533ee5f6d419",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16043",
+      "transactionHash": "0xf51ff1be8986b1449ec7fd0519c2bfa743798ef5985b57823817533ee5f6d419",
+      "blockHash": "0x744c8b0488bb8372824faea0d77c819aa6e9ddb9b8ceb161563b8aa373603416",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 20,
+    "repeat": 1,
+    "label": "n20-r1/normal finish close",
+    "transaction_hash": "0x03f398090ac53c05e22136711b91ee8c6f1b36ba32141b4315e21118c55e2d85",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x15468",
+      "transactionHash": "0x03f398090ac53c05e22136711b91ee8c6f1b36ba32141b4315e21118c55e2d85",
+      "blockHash": "0x6b5db9990b467d4d8c898454edc0d1ef3b42ee79323deb16b620a002be0c9361",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 20,
+    "repeat": 1,
+    "label": "n20-r1/normal withdraw owner",
+    "transaction_hash": "0x914c9b3976e4c872bedc14174a666a7e64f6fb48bf11791c727ad1bee764e936",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x157ea",
+      "transactionHash": "0x914c9b3976e4c872bedc14174a666a7e64f6fb48bf11791c727ad1bee764e936",
+      "blockHash": "0xa0ded5bea9ad3e9751283f494a54943b566fb516d3c5f9a298dafd05272df2a9",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 20,
+    "repeat": 2,
+    "label": "n20-r2/normal record payment",
+    "transaction_hash": "0xbbf0ee04ebc65e1e2d4fd5d59211747fcc76aea8263240a6041b68ce17171ecf",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x1a297",
+      "transactionHash": "0xbbf0ee04ebc65e1e2d4fd5d59211747fcc76aea8263240a6041b68ce17171ecf",
+      "blockHash": "0xe0d0e9c36feae4aba1c1513ee0a733247536c2fe02c0273cbc678d9d30ea676b",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 20,
+    "repeat": 2,
+    "label": "n20-r2/normal start close",
+    "transaction_hash": "0x3a564c7443039003a9ed55d8a86c0bd57f39083717f23a76fa02be44fe6b5680",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16043",
+      "transactionHash": "0x3a564c7443039003a9ed55d8a86c0bd57f39083717f23a76fa02be44fe6b5680",
+      "blockHash": "0x676ccfd4f9ae13cd65a593c964d4906e318f742ef0ed7ea63b98c88c6b12d4a3",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 20,
+    "repeat": 2,
+    "label": "n20-r2/normal finish close",
+    "transaction_hash": "0x7cd1b46791c9245bf4403c0990bf64f1cccd8534bf3dcc880e98e9b6ad250740",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x15468",
+      "transactionHash": "0x7cd1b46791c9245bf4403c0990bf64f1cccd8534bf3dcc880e98e9b6ad250740",
+      "blockHash": "0xed1c93f704976fae7ff24dd262c7248357b16827b4d7b378c73d6632cfc47800",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 20,
+    "repeat": 2,
+    "label": "n20-r2/normal withdraw owner",
+    "transaction_hash": "0xc6244eefc036f8071fa32eec2b5418161de6e542c7bb7cc494e3ba57e2247ac5",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x157ea",
+      "transactionHash": "0xc6244eefc036f8071fa32eec2b5418161de6e542c7bb7cc494e3ba57e2247ac5",
+      "blockHash": "0xed02f61a18f13f54b67239521340d45262acd1222e591bc1acf8877434b0cde5",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 20,
+    "repeat": 3,
+    "label": "n20-r3/normal record payment",
+    "transaction_hash": "0x1080fdd0ed13030d5c3c468e1bb28e096c8c802f22e00e6f48d2b70dd0a981df",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x1a297",
+      "transactionHash": "0x1080fdd0ed13030d5c3c468e1bb28e096c8c802f22e00e6f48d2b70dd0a981df",
+      "blockHash": "0x36bb4f2d477bc9c3c7288fcc76d07b1a149be89bad19673fba9875540059006e",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 20,
+    "repeat": 3,
+    "label": "n20-r3/normal start close",
+    "transaction_hash": "0x6405dad440e4ed8a4b2904803f4e725d7f8ec762e44851ada45391ddc96555cf",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16043",
+      "transactionHash": "0x6405dad440e4ed8a4b2904803f4e725d7f8ec762e44851ada45391ddc96555cf",
+      "blockHash": "0x9a14245c386a102315ce350a2b90f7198ca16eabbfe19d5712dfb3d232b678d3",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 20,
+    "repeat": 3,
+    "label": "n20-r3/normal finish close",
+    "transaction_hash": "0x51173dc99f2a8e94b5797fc3213ba4f6103c481287682583d601c48ae0399660",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x15468",
+      "transactionHash": "0x51173dc99f2a8e94b5797fc3213ba4f6103c481287682583d601c48ae0399660",
+      "blockHash": "0x78deadd141a5a852979bcf3cc0de999d17360a55f98338082668081f876edf41",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 20,
+    "repeat": 3,
+    "label": "n20-r3/normal withdraw owner",
+    "transaction_hash": "0xf497cea5d0ac8f195dc5d138c8b808b9a534e8bdaa4f750c1d93f52fbe92c491",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x157ea",
+      "transactionHash": "0xf497cea5d0ac8f195dc5d138c8b808b9a534e8bdaa4f750c1d93f52fbe92c491",
+      "blockHash": "0xa209ce55ddb7a8e5d5f4bf406eecc4e8e714d646f51d74cb1d435aa2bb2b63d5",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 40,
+    "repeat": 1,
+    "label": "n40-r1/normal record payment",
+    "transaction_hash": "0xbf7a301e97c77b6583a3a40b79693306d1571b2cd2e217817052fa9db80c0303",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x1c82b",
+      "transactionHash": "0xbf7a301e97c77b6583a3a40b79693306d1571b2cd2e217817052fa9db80c0303",
+      "blockHash": "0xd65c98d39063a9e90b6096653f6fc5249447f7cf3c2818712535c6d1adf44bb2",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 40,
+    "repeat": 1,
+    "label": "n40-r1/normal start close",
+    "transaction_hash": "0xe0d8cb5a4e122c262d854384fec4ef98c77a9de23aab502a102974b9102e8e00",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16043",
+      "transactionHash": "0xe0d8cb5a4e122c262d854384fec4ef98c77a9de23aab502a102974b9102e8e00",
+      "blockHash": "0x1f0f7c06f8ddd710f619238822c7971a24fb12c2f43666b16ebc9746f522457e",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 40,
+    "repeat": 1,
+    "label": "n40-r1/normal finish close",
+    "transaction_hash": "0x19e9c09af33d8fb1262fea7d72d36365fd240dd59d5de38c1af8f4a7aff136c6",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x153f1",
+      "transactionHash": "0x19e9c09af33d8fb1262fea7d72d36365fd240dd59d5de38c1af8f4a7aff136c6",
+      "blockHash": "0x159fa6bba24b42f5e09cf637384dfaac22b69a1e9e4604f5514df486db4cf0ea",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 40,
+    "repeat": 1,
+    "label": "n40-r1/normal withdraw owner",
+    "transaction_hash": "0x17ca6bda6259b63d8345c0046833a26046c4024429e69ed4c1de0baa323de8f7",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x157ea",
+      "transactionHash": "0x17ca6bda6259b63d8345c0046833a26046c4024429e69ed4c1de0baa323de8f7",
+      "blockHash": "0x04672fb2b326e4a5422e84b56d221932a6150ab82be628393278febcfb8195f2",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 40,
+    "repeat": 2,
+    "label": "n40-r2/normal record payment",
+    "transaction_hash": "0x4a02156465a52531659bf62a07690e5a86f41168495428d7802de29421c3b153",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x1c848",
+      "transactionHash": "0x4a02156465a52531659bf62a07690e5a86f41168495428d7802de29421c3b153",
+      "blockHash": "0xe0ae87f4d78ea7e34c313d1fb8cbcad1af4b14eabe87946987358b7ec0c959b1",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 40,
+    "repeat": 2,
+    "label": "n40-r2/normal start close",
+    "transaction_hash": "0x2ba52bb29e4599149e4807539123656a2b92f17e6301eebc5fc2ec4fbb5dc428",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16043",
+      "transactionHash": "0x2ba52bb29e4599149e4807539123656a2b92f17e6301eebc5fc2ec4fbb5dc428",
+      "blockHash": "0x584a5bcedf867d6cbeee3dbc53a22a19448c7d8a967c55860b145c284ea0ca01",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 40,
+    "repeat": 2,
+    "label": "n40-r2/normal finish close",
+    "transaction_hash": "0x65c38731d6515a4ccffea0cdf90bf99585de2478e7095d991209f95a499a86b0",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x15468",
+      "transactionHash": "0x65c38731d6515a4ccffea0cdf90bf99585de2478e7095d991209f95a499a86b0",
+      "blockHash": "0xbd0c503d8b986b5a9e90e43f4a11510081d3b76c90c64034e4e336d742d789c5",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 40,
+    "repeat": 2,
+    "label": "n40-r2/normal withdraw owner",
+    "transaction_hash": "0x61aee1d8f39b6f1adf45c7ccb2f9742a733601fe4ae99af54fc32970f79efcb2",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x157ea",
+      "transactionHash": "0x61aee1d8f39b6f1adf45c7ccb2f9742a733601fe4ae99af54fc32970f79efcb2",
+      "blockHash": "0x18b300c573872b6b6fdf563717cc7f240fc1086c1a309f189d200fd205409315",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 40,
+    "repeat": 3,
+    "label": "n40-r3/normal record payment",
+    "transaction_hash": "0xe75ef843ffd2d3e244d6aec892f4b86c3970c914fc45d176b54f12165d7b0307",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x1c848",
+      "transactionHash": "0xe75ef843ffd2d3e244d6aec892f4b86c3970c914fc45d176b54f12165d7b0307",
+      "blockHash": "0x97ff9d2efa70b82564ace7453e61bcc686e3978e34d63c29988a253376cefe37",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 40,
+    "repeat": 3,
+    "label": "n40-r3/normal start close",
+    "transaction_hash": "0x593403069e3298ad4b82475a2a8335d57c85cab39cc7c4eec13b1e829dcbd587",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16043",
+      "transactionHash": "0x593403069e3298ad4b82475a2a8335d57c85cab39cc7c4eec13b1e829dcbd587",
+      "blockHash": "0x0b8ac7f4833f820dd9ce187f8e0081569b3c9a49f549467e0f543bb9d3a3c9dc",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 40,
+    "repeat": 3,
+    "label": "n40-r3/normal finish close",
+    "transaction_hash": "0xc0d0e5af75e9b28d842c02439c261f4ca1e593c3b462ad069057bb9c887a8385",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x15468",
+      "transactionHash": "0xc0d0e5af75e9b28d842c02439c261f4ca1e593c3b462ad069057bb9c887a8385",
+      "blockHash": "0x93c8b066a56c75ad234cc3596d0ab04e9e50dabac9caae18954ff7bd462c015a",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 40,
+    "repeat": 3,
+    "label": "n40-r3/normal withdraw owner",
+    "transaction_hash": "0xb0c20b4f7a0f5108611e483d66371291dee8fe2a1a8ca374b522c1483afdb208",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x157ea",
+      "transactionHash": "0xb0c20b4f7a0f5108611e483d66371291dee8fe2a1a8ca374b522c1483afdb208",
+      "blockHash": "0x884e095924489dbf41da58c6e8048c79dccee53a3f8df09013913b9f682ac8e1",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 60,
+    "repeat": 1,
+    "label": "n60-r1/normal record payment",
+    "transaction_hash": "0x0489861619a09113b25f97cbe7223dc58c8420ddbeeec544bc8cd548850ca90a",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x1edbf",
+      "transactionHash": "0x0489861619a09113b25f97cbe7223dc58c8420ddbeeec544bc8cd548850ca90a",
+      "blockHash": "0x8990ff47b6457b960b45445f54c71a79cecd8fcd502612d3a527128375b5bbd2",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 60,
+    "repeat": 1,
+    "label": "n60-r1/normal start close",
+    "transaction_hash": "0x05f48f79d9cd282d899c82919fe3eacdb0161ec7a006295ba244ff0fb42fde8d",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16043",
+      "transactionHash": "0x05f48f79d9cd282d899c82919fe3eacdb0161ec7a006295ba244ff0fb42fde8d",
+      "blockHash": "0x133eba7eaa893ddccba8cb1fb4cc9b08c515ede761b34455227ad6544c6b97ea",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 60,
+    "repeat": 1,
+    "label": "n60-r1/normal finish close",
+    "transaction_hash": "0x3a1011183dfbfd9f4f825fd3900b8b2e3ffb96103d412af93f5eff1140aa697f",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x15468",
+      "transactionHash": "0x3a1011183dfbfd9f4f825fd3900b8b2e3ffb96103d412af93f5eff1140aa697f",
+      "blockHash": "0x7cf4cb22c830270088cb63a664445189eb248aa17d5990af3400b08e0904261c",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 60,
+    "repeat": 1,
+    "label": "n60-r1/normal withdraw owner",
+    "transaction_hash": "0x73b41a4f058db07b28f88d89f6113e70d2a802717b1c7a66e99345cb75e6e812",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x157ea",
+      "transactionHash": "0x73b41a4f058db07b28f88d89f6113e70d2a802717b1c7a66e99345cb75e6e812",
+      "blockHash": "0xc5309e26514f95eac8092ababfeb3c4158b8e58e641561b43a421f3f91e84516",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 60,
+    "repeat": 2,
+    "label": "n60-r2/normal record payment",
+    "transaction_hash": "0xb7334a5dcfd758f957adc7d0e995e28932a93ba70a7f7790c805d0edce00f7f1",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x1edbf",
+      "transactionHash": "0xb7334a5dcfd758f957adc7d0e995e28932a93ba70a7f7790c805d0edce00f7f1",
+      "blockHash": "0x721abf80bb7e97f5deb7463f4f0f1568f9558c7d644cc7c060a9de3d971f5d1f",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 60,
+    "repeat": 2,
+    "label": "n60-r2/normal start close",
+    "transaction_hash": "0xea382c33648d433e181e9019631c3f0fd757d91fb16cda382a143dcdd6f4a0fd",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16043",
+      "transactionHash": "0xea382c33648d433e181e9019631c3f0fd757d91fb16cda382a143dcdd6f4a0fd",
+      "blockHash": "0x2adee01ecd4bb8b3e16de22b0e07e7557641726d7408b1dd811cbf21b527a501",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 60,
+    "repeat": 2,
+    "label": "n60-r2/normal finish close",
+    "transaction_hash": "0xac9834a2b90d9886c04a4101baa3261ced682cd9c2efa8eecc2492ec7ab5f6f5",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x15468",
+      "transactionHash": "0xac9834a2b90d9886c04a4101baa3261ced682cd9c2efa8eecc2492ec7ab5f6f5",
+      "blockHash": "0xd31070b0552bd93038455bde4b9578c26439244cf30836cef36fb88e25abccd0",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 60,
+    "repeat": 2,
+    "label": "n60-r2/normal withdraw owner",
+    "transaction_hash": "0x8bd396abaf41b56671ed847d1d88dc6b6f266c00427a1d76b5cb2dc4ce78d00a",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x157ea",
+      "transactionHash": "0x8bd396abaf41b56671ed847d1d88dc6b6f266c00427a1d76b5cb2dc4ce78d00a",
+      "blockHash": "0x5d7a7bbf01951544bf06fbe06a42d2244d1e82a0b068725b4f26206d104c8f63",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 60,
+    "repeat": 3,
+    "label": "n60-r3/normal record payment",
+    "transaction_hash": "0xb5683f18df61fcae06b2773b228c005d7fe9a32c9fca39b84fec8eb836dfede9",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x1edbf",
+      "transactionHash": "0xb5683f18df61fcae06b2773b228c005d7fe9a32c9fca39b84fec8eb836dfede9",
+      "blockHash": "0xd38d7ffb3259a3ecb0f0a933a353b98e3415500b6dcfbebfe9abf71e7039f7c0",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 60,
+    "repeat": 3,
+    "label": "n60-r3/normal start close",
+    "transaction_hash": "0x535cadc07cb4ca2d98c2947f615c80585a6cba66052800611afe37966c1b6f1f",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16043",
+      "transactionHash": "0x535cadc07cb4ca2d98c2947f615c80585a6cba66052800611afe37966c1b6f1f",
+      "blockHash": "0xf4a618bcaf0e1f13ae30fcd8ffe647db6b0a3a3a8c07efb9b8019b0d4408618e",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 60,
+    "repeat": 3,
+    "label": "n60-r3/normal finish close",
+    "transaction_hash": "0x0fa68abdac2f06b9290e35d403f044f63ff67c60d63b5b1fb6272f90aec114b9",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x15468",
+      "transactionHash": "0x0fa68abdac2f06b9290e35d403f044f63ff67c60d63b5b1fb6272f90aec114b9",
+      "blockHash": "0x2811e29213aa28fee367cec4195a3275cda75e8c889b888ad80bbc8a60788c3f",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 60,
+    "repeat": 3,
+    "label": "n60-r3/normal withdraw owner",
+    "transaction_hash": "0xdfad0d3cd03f2e22aba4855252df054d644168029e9b193ba82d6f4536ce947d",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x157ea",
+      "transactionHash": "0xdfad0d3cd03f2e22aba4855252df054d644168029e9b193ba82d6f4536ce947d",
+      "blockHash": "0x26267b27a02f44844fa746da168ecd20902b2313751a188867034b5ece128669",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 80,
+    "repeat": 1,
+    "label": "n80-r1/normal record payment",
+    "transaction_hash": "0x06abcf1cf2ae9a20b6f73a966b2a036c51f15b9dd96e4da619a246fbcd642992",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x21370",
+      "transactionHash": "0x06abcf1cf2ae9a20b6f73a966b2a036c51f15b9dd96e4da619a246fbcd642992",
+      "blockHash": "0x464c3b9242886c09137ae0bb4ac0dd55b62666605f843b71a861099fff0bd8bb",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 80,
+    "repeat": 1,
+    "label": "n80-r1/normal start close",
+    "transaction_hash": "0x549eae2483f84bda3631b6cc60d67704a1782d36122bdcea30c175e77fcdfc43",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16043",
+      "transactionHash": "0x549eae2483f84bda3631b6cc60d67704a1782d36122bdcea30c175e77fcdfc43",
+      "blockHash": "0xcccdcb15aef8068d371e42ead838688eba7fbfc8041e7270386fca77974c5a99",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 80,
+    "repeat": 1,
+    "label": "n80-r1/normal finish close",
+    "transaction_hash": "0x8ec685a6f59902cb0f6d5533b8d752a123f8a2dc1961e3edc5eacd593eedc85b",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x15468",
+      "transactionHash": "0x8ec685a6f59902cb0f6d5533b8d752a123f8a2dc1961e3edc5eacd593eedc85b",
+      "blockHash": "0xcd1843f0b23b58830d2115eac764d0887723718e70813e7f05ad30e9ee8147db",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 80,
+    "repeat": 1,
+    "label": "n80-r1/normal withdraw owner",
+    "transaction_hash": "0x716007f25755fe7fd382e08cc0f4b3a1fb28288ad7d6395cc5c82d4551cdcf42",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x157ea",
+      "transactionHash": "0x716007f25755fe7fd382e08cc0f4b3a1fb28288ad7d6395cc5c82d4551cdcf42",
+      "blockHash": "0x95fe242ffdde8d9668a0e2a740b9014995e93b4096a04a64974467105c24c70b",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 80,
+    "repeat": 2,
+    "label": "n80-r2/normal record payment",
+    "transaction_hash": "0x004f00c0143ae3cd94b6b267ab6eea3cdc5f5d862ae03557defc8a364601ecf8",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x21353",
+      "transactionHash": "0x004f00c0143ae3cd94b6b267ab6eea3cdc5f5d862ae03557defc8a364601ecf8",
+      "blockHash": "0x9234ae9b043be689ea63ba9d30c0de0f9a5709b105d3f1362cce63e8c6f0c37c",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 80,
+    "repeat": 2,
+    "label": "n80-r2/normal start close",
+    "transaction_hash": "0x740d31a57d25253a9e4394e1cd994b1b6fa549bdb67fc5f0391f47112237eeb9",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16043",
+      "transactionHash": "0x740d31a57d25253a9e4394e1cd994b1b6fa549bdb67fc5f0391f47112237eeb9",
+      "blockHash": "0x8f213bc4207231066b3f1e042c3e09cbc53b97c5526a832013adf021cc9b9979",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 80,
+    "repeat": 2,
+    "label": "n80-r2/normal finish close",
+    "transaction_hash": "0xe65cba5978f4df31c0809ab7ac1e044f9171b5a294b816a209d0088022891518",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x2864e",
+      "transactionHash": "0xe65cba5978f4df31c0809ab7ac1e044f9171b5a294b816a209d0088022891518",
+      "blockHash": "0x5708aad4dc9773ed694b78bd49bee5d47a42f44c0dbc2686b6d84c2598e259fb",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 80,
+    "repeat": 2,
+    "label": "n80-r2/normal withdraw owner",
+    "transaction_hash": "0x79118106878b4e9b18db8804c7bf6a146c918d5435d49edaa6ed309cabb7f4e3",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x19f02",
+      "transactionHash": "0x79118106878b4e9b18db8804c7bf6a146c918d5435d49edaa6ed309cabb7f4e3",
+      "blockHash": "0x19779a27a80bd821dd59e24b2bc6a023e06a324803c3c789ca3b0ac5c403821c",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 80,
+    "repeat": 3,
+    "label": "n80-r3/normal record payment",
+    "transaction_hash": "0x023a6a27c91b18b149b328c11625281b63811de3e7535068de9edebec5bf1c3d",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x21370",
+      "transactionHash": "0x023a6a27c91b18b149b328c11625281b63811de3e7535068de9edebec5bf1c3d",
+      "blockHash": "0x8e7564ff6c1c0dd3d1a1d44187355baf94b26c014e1324128325b9bcba75066d",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 80,
+    "repeat": 3,
+    "label": "n80-r3/normal start close",
+    "transaction_hash": "0x3aaff1e4fda818dfc16fd264b542e7d11cf1720cbe7a3f2bd58028022cc753d7",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16043",
+      "transactionHash": "0x3aaff1e4fda818dfc16fd264b542e7d11cf1720cbe7a3f2bd58028022cc753d7",
+      "blockHash": "0x285bc84753e5bc749e841a9f9864fff58fb4bb1aef1f458fa6144712c5ea32cd",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 80,
+    "repeat": 3,
+    "label": "n80-r3/normal finish close",
+    "transaction_hash": "0x7b343c8140640b01e6d7be167a152fa3323b01f8de1c989f2ac90015827ca7f9",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x19127",
+      "transactionHash": "0x7b343c8140640b01e6d7be167a152fa3323b01f8de1c989f2ac90015827ca7f9",
+      "blockHash": "0xbaeff761eb0e8a32ba0992d0ac9897fc9bf2338c0f53426bba73a1d847ef0604",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 80,
+    "repeat": 3,
+    "label": "n80-r3/normal withdraw owner",
+    "transaction_hash": "0xe63254019f48fd6437cb1f298464203d976ca237c342c36ee28c91a037021324",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x157ea",
+      "transactionHash": "0xe63254019f48fd6437cb1f298464203d976ca237c342c36ee28c91a037021324",
+      "blockHash": "0x0776289c567c969bd8b3bb203752b345d7292669e22b677f7707b91f44dace69",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 100,
+    "repeat": 1,
+    "label": "n100-r1/normal record payment",
+    "transaction_hash": "0x6fc7e573736e3f71adc444c6d8230033d9be04f5309706ccbcdb5e0c8b52618a",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x23904",
+      "transactionHash": "0x6fc7e573736e3f71adc444c6d8230033d9be04f5309706ccbcdb5e0c8b52618a",
+      "blockHash": "0x03c3042b68a9df8105def9db6f4f26187357643679e7c9a0c97a42395eb7385d",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 100,
+    "repeat": 1,
+    "label": "n100-r1/normal start close",
+    "transaction_hash": "0x87cdd43e3ebf8b279489069adb4ed5579131db01e8c4cc12ae1a9071222ff933",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16043",
+      "transactionHash": "0x87cdd43e3ebf8b279489069adb4ed5579131db01e8c4cc12ae1a9071222ff933",
+      "blockHash": "0x46096eced4ee5c650a510fb96b495552b60868bb42083a75342054c5c2e6e40d",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 100,
+    "repeat": 1,
+    "label": "n100-r1/normal finish close",
+    "transaction_hash": "0x54f1633574f7bde651f9303a9c1efd347b296ee8604af2a40a70d61a6e0b018b",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x19127",
+      "transactionHash": "0x54f1633574f7bde651f9303a9c1efd347b296ee8604af2a40a70d61a6e0b018b",
+      "blockHash": "0xda2bd359afe73e452b70c44c23f235402100798c2e99ecffeba78ed056d55c85",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 100,
+    "repeat": 1,
+    "label": "n100-r1/normal withdraw owner",
+    "transaction_hash": "0x0a1870925f0d91859974075276922e77d9c781f9d9485db49162788701ffba39",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x157ea",
+      "transactionHash": "0x0a1870925f0d91859974075276922e77d9c781f9d9485db49162788701ffba39",
+      "blockHash": "0x7bf2d977d96842628811a0323748fa4a8fecc50d5aae8eba52c7c436d72ec3d6",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 100,
+    "repeat": 2,
+    "label": "n100-r2/normal record payment",
+    "transaction_hash": "0xe4472f0f08006d113d18982129e5bd46ebc0119aa63f3bca88943146fe0ec2ca",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x23b0a",
+      "transactionHash": "0xe4472f0f08006d113d18982129e5bd46ebc0119aa63f3bca88943146fe0ec2ca",
+      "blockHash": "0xaec0e36142829612a48b9bea1c12e245fc865d275e7c35ed30e8d0432e9c1adc",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 100,
+    "repeat": 2,
+    "label": "n100-r2/normal start close",
+    "transaction_hash": "0x5129ab1fc7efaf10a0a33e36b2c4f781297176e13f004c641ae429e500cb7227",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16249",
+      "transactionHash": "0x5129ab1fc7efaf10a0a33e36b2c4f781297176e13f004c641ae429e500cb7227",
+      "blockHash": "0x3eacdc94e2ad3d022c67649dc66eacfb825d9d015d0d0cc4dbb5b6561eb22d9f",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 100,
+    "repeat": 2,
+    "label": "n100-r2/normal finish close",
+    "transaction_hash": "0xe054c790255c61895c411c7dba77c78f48d1cca87e85b694e8d5c732f136f5ec",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x19127",
+      "transactionHash": "0xe054c790255c61895c411c7dba77c78f48d1cca87e85b694e8d5c732f136f5ec",
+      "blockHash": "0x91706cde0e8a0552979a525a6abb1c5d300f330916f46e7b942db40b5ae81866",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 100,
+    "repeat": 2,
+    "label": "n100-r2/normal withdraw owner",
+    "transaction_hash": "0x5bd41faf67d82027bafb4f4375e102ca26181b8c673e676860c80702af2f39f0",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x157ea",
+      "transactionHash": "0x5bd41faf67d82027bafb4f4375e102ca26181b8c673e676860c80702af2f39f0",
+      "blockHash": "0xb4c921c4fa389e59988f90e1b60110a1491627e854bd1cdd549da1686e57c72a",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 100,
+    "repeat": 3,
+    "label": "n100-r3/normal record payment",
+    "transaction_hash": "0x045040ce95c2d214130bf4fdbb459ac43441d4102e812c54d775bf24eddf028c",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x23aed",
+      "transactionHash": "0x045040ce95c2d214130bf4fdbb459ac43441d4102e812c54d775bf24eddf028c",
+      "blockHash": "0x0bd3ef54078abdf1756f6acd21fea976b148f42eb65cafdfc8f302230ce2ec19",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 100,
+    "repeat": 3,
+    "label": "n100-r3/normal start close",
+    "transaction_hash": "0x7478fb2588b13ed3fde98a7ce8c02f219648d8952774da9a9acd7b7d915d90db",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x16249",
+      "transactionHash": "0x7478fb2588b13ed3fde98a7ce8c02f219648d8952774da9a9acd7b7d915d90db",
+      "blockHash": "0x881953b0839ce6c4cd2aa550de6f7fbb445f0c4fbe81c148f93fd4ab3085e39f",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 100,
+    "repeat": 3,
+    "label": "n100-r3/normal finish close",
+    "transaction_hash": "0x986df08438ed8b20603446c4ff6d9c549f2eaec219086be19fcd434aea8f7123",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x19127",
+      "transactionHash": "0x986df08438ed8b20603446c4ff6d9c549f2eaec219086be19fcd434aea8f7123",
+      "blockHash": "0xeb16f781ac4970d2f92e2dfb45dfad5983838c3aa40a553d36861119233f9c66",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  },
+  {
+    "network": "zksync",
+    "rounds": 100,
+    "repeat": 3,
+    "label": "n100-r3/normal withdraw owner",
+    "transaction_hash": "0xcd7c4c222b73aa8710e9f4283fe10fdc7c0a29047ed996b17af35252a8fb5167",
+    "receipt": {
+      "status": "0x1",
+      "gasUsed": "0x157ea",
+      "transactionHash": "0xcd7c4c222b73aa8710e9f4283fe10fdc7c0a29047ed996b17af35252a8fb5167",
+      "blockHash": "0x3380d544d263919d568cf585c198fb713ba365de8af1bf7441f1b9e8c8ae8927",
+      "effectiveGasPrice": "0x17d7840"
+    }
+  }
+]

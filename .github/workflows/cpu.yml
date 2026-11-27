@@ -1,0 +1,42 @@
+name: CPU relations and paper data
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    env:
+      GOTOOLCHAIN: go1.26.8
+      GOAMD64: v1
+      CGO_ENABLED: '0'
+      GOMAXPROCS: '4'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.26.8'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: pip install -r environment/requirements.lock
+      - run: go build ./... && go vet ./...
+      - run: go test -count=1 ./...
+      - run: VERIMASK_TEST_BACKEND=r1cs go test -count=1 ./circuits ./payment
+      - run: python -m unittest discover -s experiments/tests
+      - run: python scripts/audit_repository.py
+      - run: python scripts/run_experiments.py gas --out results/planned-gas --dry-run
+      - run: python scripts/run_experiments.py performance --out results/planned-performance --dry-run
+      - run: python scripts/reproduce.py --out results/paper
+      - name: Install checksum-pinned Foundry and Solidity 0.8.28
+        run: |
+          python scripts/setup_linux.py --prefix .tools --skip-python
+          echo "$PWD/.tools/bin" >> "$GITHUB_PATH"
+      - name: Generate fresh fixtures and run Solidity regressions for both payment hashes
+        run: python scripts/run_protocol.py --out results/protocol-ci --solc "$PWD/.tools/bin/solc" --skip-node
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: protocol-regression-reports
+          path: |
+            results/protocol-ci/report.json
+            results/protocol-ci/commands.json
+            results/protocol-ci/source-hashes.json
+            results/protocol-ci/logs/

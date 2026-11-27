@@ -1,0 +1,1010 @@
+[
+  {
+    "network": "ethereum",
+    "rounds": 3,
+    "repeat": 1,
+    "gas": 190152,
+    "components": [
+      {
+        "operation": "n3-r1/normal record payment",
+        "gas": 42022,
+        "transaction_hash": "0xbae7f1d232212b820402cf475dce5a87a550705258f85e72af42bd636474d65e"
+      },
+      {
+        "operation": "n3-r1/normal start close",
+        "gas": 54004,
+        "transaction_hash": "0x4f2ca00ad9ea6d94c866c1a55ad5713d3ad9b78c639e58211ebcb88b9cbe9cc8"
+      },
+      {
+        "operation": "n3-r1/normal finish close",
+        "gas": 65652,
+        "transaction_hash": "0x46757b213db8b252282d4f71226cf11054466dc82ee02283c9edeb40c945ff52"
+      },
+      {
+        "operation": "n3-r1/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x9ae3748add221149bbcb7e45ba005850698b8018c629ba8e19ead4a73ca1be67"
+      }
+    ]
+  },
+  {
+    "network": "ethereum",
+    "rounds": 3,
+    "repeat": 2,
+    "gas": 190176,
+    "components": [
+      {
+        "operation": "n3-r2/normal record payment",
+        "gas": 42046,
+        "transaction_hash": "0x0856a643a797e3161de6fa2623611a3515ae30d03d48a9be284fb2f73e8458c8"
+      },
+      {
+        "operation": "n3-r2/normal start close",
+        "gas": 54004,
+        "transaction_hash": "0x39550e96e32ba30c1f2ae54327cafe060b5c5cdd4b7b786198db54c4edb9cba4"
+      },
+      {
+        "operation": "n3-r2/normal finish close",
+        "gas": 65652,
+        "transaction_hash": "0xf7c58472fc2a47c8d160f3edd7f244c87c8abb0f943578a63c7a77ea67cd1cb4"
+      },
+      {
+        "operation": "n3-r2/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x3646a02c8a5643312f0c85fa58ec28334783e0d9a02f1e4051993931c092b382"
+      }
+    ]
+  },
+  {
+    "network": "ethereum",
+    "rounds": 3,
+    "repeat": 3,
+    "gas": 190140,
+    "components": [
+      {
+        "operation": "n3-r3/normal record payment",
+        "gas": 42034,
+        "transaction_hash": "0x21d1ffb2a9fa3b5cdc98bf8b461020815012c53d45933ceff2ba44f6faeb9e9f"
+      },
+      {
+        "operation": "n3-r3/normal start close",
+        "gas": 53992,
+        "transaction_hash": "0x1b396a6d652075a856b3b2eb3f73fd9e5210c9f213e8dc959fbaa257494b7f05"
+      },
+      {
+        "operation": "n3-r3/normal finish close",
+        "gas": 65640,
+        "transaction_hash": "0x862bbf00eb688ff6e2108246304b2608b79bcf233938629d73b66a9b91187625"
+      },
+      {
+        "operation": "n3-r3/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0xcf103c7c5f8b7928a83c5a8d450d74b85190f5cd6eadccbad0127e8694acabdb"
+      }
+    ]
+  },
+  {
+    "network": "ethereum",
+    "rounds": 20,
+    "repeat": 1,
+    "gas": 192001,
+    "components": [
+      {
+        "operation": "n20-r1/normal record payment",
+        "gas": 43871,
+        "transaction_hash": "0x52f6e19c115965ffdeb6a1ec493a8782352bb8a9f29cc6c5df0ffae02c8f44aa"
+      },
+      {
+        "operation": "n20-r1/normal start close",
+        "gas": 54004,
+        "transaction_hash": "0x6f4e3821c45a788e125452f465086c34d515449ac30b73beb68628e4d89da122"
+      },
+      {
+        "operation": "n20-r1/normal finish close",
+        "gas": 65652,
+        "transaction_hash": "0xa0f355318bc7bf7d15b0400103fc7636abd62c0ebfbc54bcf519b50dd46daa5c"
+      },
+      {
+        "operation": "n20-r1/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x79dfaed96fdbb4fa188fe17c8a77ed1b84ab63403bccebcb5a05450735445625"
+      }
+    ]
+  },
+  {
+    "network": "ethereum",
+    "rounds": 20,
+    "repeat": 2,
+    "gas": 191929,
+    "components": [
+      {
+        "operation": "n20-r2/normal record payment",
+        "gas": 43847,
+        "transaction_hash": "0xee6df037c8c3b8c5d8f0c6be5c61b8a7eedb16fb663926d2d23a1da624bf4d81"
+      },
+      {
+        "operation": "n20-r2/normal start close",
+        "gas": 53980,
+        "transaction_hash": "0xaebad61fc4e4f51c5d4fc716af76a1e0f47fc03346403f95622fcd19b79a1468"
+      },
+      {
+        "operation": "n20-r2/normal finish close",
+        "gas": 65628,
+        "transaction_hash": "0x554e9b36efbc7415251c6e30f31ed0d8dc52f820099b8f4c342afea6d918c367"
+      },
+      {
+        "operation": "n20-r2/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0xc0234a8b6152d72507272847fa332a28d2191f5b9340b6a5e52452e6d8d59248"
+      }
+    ]
+  },
+  {
+    "network": "ethereum",
+    "rounds": 20,
+    "repeat": 3,
+    "gas": 191942,
+    "components": [
+      {
+        "operation": "n20-r3/normal record payment",
+        "gas": 43836,
+        "transaction_hash": "0x4aacf5f90c6d463537e7ee55d461c11b8db79361f69408e0025bb767665346e3"
+      },
+      {
+        "operation": "n20-r3/normal start close",
+        "gas": 53992,
+        "transaction_hash": "0x95dfcaf52e48d67891dc555d3460b9ce9e31f7315befd8f4cc0473969efb4744"
+      },
+      {
+        "operation": "n20-r3/normal finish close",
+        "gas": 65640,
+        "transaction_hash": "0x98f7877d4f4ff78e84789225875c783b4da9da3f6ebdd2990fe9c27aaf8fb0f0"
+      },
+      {
+        "operation": "n20-r3/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x6478609a0c6a99298251c1111f79958b24c4be48b997e3144499013ab5f426dc"
+      }
+    ]
+  },
+  {
+    "network": "ethereum",
+    "rounds": 40,
+    "repeat": 1,
+    "gas": 194121,
+    "components": [
+      {
+        "operation": "n40-r1/normal record payment",
+        "gas": 45991,
+        "transaction_hash": "0x0810f2d7ec35f8bf77ee60adae1ba4e1dc821f0d137ec2cd5967461a53fd4d93"
+      },
+      {
+        "operation": "n40-r1/normal start close",
+        "gas": 54004,
+        "transaction_hash": "0x3d512043433b75ca8d5f356e91030e242296aafe6c53396799eff7aff9b423e4"
+      },
+      {
+        "operation": "n40-r1/normal finish close",
+        "gas": 65652,
+        "transaction_hash": "0x8c476923d0eebac48f599b20c77f1bc6c75ec5674cb38ec846b6e32100e15e9f"
+      },
+      {
+        "operation": "n40-r1/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x713a0c4c9f37997287dba955e9d01c27b14b3b022c7be1264a787d8f89cda3ae"
+      }
+    ]
+  },
+  {
+    "network": "ethereum",
+    "rounds": 40,
+    "repeat": 2,
+    "gas": 194086,
+    "components": [
+      {
+        "operation": "n40-r2/normal record payment",
+        "gas": 45956,
+        "transaction_hash": "0x419fe4d3e246b67f730e4ed19f0e9402512d153558692a833a75573f87c6bc78"
+      },
+      {
+        "operation": "n40-r2/normal start close",
+        "gas": 54004,
+        "transaction_hash": "0x82d75df02c516c4705791bbd53169730365fe0b1d21b7c6f25e5d2669f40fb3a"
+      },
+      {
+        "operation": "n40-r2/normal finish close",
+        "gas": 65652,
+        "transaction_hash": "0x051c641828d4bb207fcefbeea4c18a33a4c12534bc6f13eac1f1f3815af4ad41"
+      },
+      {
+        "operation": "n40-r2/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x5597107ee5ee2a2d6b1874222ed958e786bf5c79196543c99f83c8ee2e7e850b"
+      }
+    ]
+  },
+  {
+    "network": "ethereum",
+    "rounds": 40,
+    "repeat": 3,
+    "gas": 194109,
+    "components": [
+      {
+        "operation": "n40-r3/normal record payment",
+        "gas": 45979,
+        "transaction_hash": "0xf7a18ef7baa4eb4b12cc1452eab88d73fadb160312b580022bf5f0a1b7670eae"
+      },
+      {
+        "operation": "n40-r3/normal start close",
+        "gas": 54004,
+        "transaction_hash": "0x8f1f9566d04d71b10febaac923be99fec4ea51a4a7ac1644152f9ef3c1e08685"
+      },
+      {
+        "operation": "n40-r3/normal finish close",
+        "gas": 65652,
+        "transaction_hash": "0x58e43a78f02fe8406d59716569d7a9cc80a1812f90cd59ccb0fbd078b221e104"
+      },
+      {
+        "operation": "n40-r3/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x2a1362188d21322cafccd45671dda7386ec013376c9d56abfbf16f52b7a19a15"
+      }
+    ]
+  },
+  {
+    "network": "ethereum",
+    "rounds": 60,
+    "repeat": 1,
+    "gas": 196193,
+    "components": [
+      {
+        "operation": "n60-r1/normal record payment",
+        "gas": 48087,
+        "transaction_hash": "0xec4924088fb67c8492ca130439ad801271b5f9e574e051ef97a824c1a2592615"
+      },
+      {
+        "operation": "n60-r1/normal start close",
+        "gas": 53992,
+        "transaction_hash": "0x904d71bbcfc2617d1651f8eb729ff1cad63cdf03c1d44396d2abdb02cf1f2869"
+      },
+      {
+        "operation": "n60-r1/normal finish close",
+        "gas": 65640,
+        "transaction_hash": "0x4480ee0ef366a0c7e1f2b4ec82ff96a92b192a000d8c85824f0827d3f5f85cb0"
+      },
+      {
+        "operation": "n60-r1/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x56c5bc5e4d549df95ecef6ee7bdac60b5c311d4c5af6c82b8760c58358c50d26"
+      }
+    ]
+  },
+  {
+    "network": "ethereum",
+    "rounds": 60,
+    "repeat": 2,
+    "gas": 196218,
+    "components": [
+      {
+        "operation": "n60-r2/normal record payment",
+        "gas": 48088,
+        "transaction_hash": "0x6828725c45326d3fc8c34ce036424ece2459e3acc92da49e24f6e5b44fe1b386"
+      },
+      {
+        "operation": "n60-r2/normal start close",
+        "gas": 54004,
+        "transaction_hash": "0x6e03c7549fe9a0b0ffd5b1accefae718ab27c070636a9d88fbadcf873f4265ce"
+      },
+      {
+        "operation": "n60-r2/normal finish close",
+        "gas": 65652,
+        "transaction_hash": "0x191684c4b19539644f303d678fa6b0941a218f0bbd001e048aadcfc3dd137f50"
+      },
+      {
+        "operation": "n60-r2/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x388495b29b255476faeea79d8830a27d0f97b0f227fd74d739d25a2fbfad7089"
+      }
+    ]
+  },
+  {
+    "network": "ethereum",
+    "rounds": 60,
+    "repeat": 3,
+    "gas": 196206,
+    "components": [
+      {
+        "operation": "n60-r3/normal record payment",
+        "gas": 48076,
+        "transaction_hash": "0xf44910e4116cdfa5f29e02b0df69899d772cb0ce2f740fa68cdb0645aadcee36"
+      },
+      {
+        "operation": "n60-r3/normal start close",
+        "gas": 54004,
+        "transaction_hash": "0x6051a5ff5752afb79d2b483a8be19a197e6be3604a76afe85e2bb682c80fd878"
+      },
+      {
+        "operation": "n60-r3/normal finish close",
+        "gas": 65652,
+        "transaction_hash": "0x81207240aeae051b7e973fdd80389da856f3b09a48a1e43b18f7bbed4609f47f"
+      },
+      {
+        "operation": "n60-r3/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x9035a285da78115aff0e5eedbfa09d726425cc780773b8416fce5ce5cda036bd"
+      }
+    ]
+  },
+  {
+    "network": "ethereum",
+    "rounds": 80,
+    "repeat": 1,
+    "gas": 198361,
+    "components": [
+      {
+        "operation": "n80-r1/normal record payment",
+        "gas": 50231,
+        "transaction_hash": "0xf48040a853f3fc66af94006bac5022c3e162d7265bcd704639e205d397b86e75"
+      },
+      {
+        "operation": "n80-r1/normal start close",
+        "gas": 54004,
+        "transaction_hash": "0x31951f3601b487b57aa44c17165186b2c9deb311ecc1d67c683d4fc7dbe3f183"
+      },
+      {
+        "operation": "n80-r1/normal finish close",
+        "gas": 65652,
+        "transaction_hash": "0x5c3c477c54491a2feb1714d21e6188320b867ca3133d346a59187d336824c927"
+      },
+      {
+        "operation": "n80-r1/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0xaffb414d53d0c0359251b25d4b2610365d7991c6948d38b1cef57f5859851bac"
+      }
+    ]
+  },
+  {
+    "network": "ethereum",
+    "rounds": 80,
+    "repeat": 2,
+    "gas": 198361,
+    "components": [
+      {
+        "operation": "n80-r2/normal record payment",
+        "gas": 50231,
+        "transaction_hash": "0x27e7d6585cd38b4ca2cbc87f6eb270e9e200785cd196c169611a1d1de3354f0e"
+      },
+      {
+        "operation": "n80-r2/normal start close",
+        "gas": 54004,
+        "transaction_hash": "0x11db541b06219a6ea96e19d30db8763e81afc9f3afbb298a6cdfecc9086d5645"
+      },
+      {
+        "operation": "n80-r2/normal finish close",
+        "gas": 65652,
+        "transaction_hash": "0x315ddb2f9098c897c30b994dfef5d32abfc35f09c25385b7fc3a3ea78b76b6e0"
+      },
+      {
+        "operation": "n80-r2/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0xaffb414d53d0c0359251b25d4b2610365d7991c6948d38b1cef57f5859851bac"
+      }
+    ]
+  },
+  {
+    "network": "ethereum",
+    "rounds": 80,
+    "repeat": 3,
+    "gas": 198349,
+    "components": [
+      {
+        "operation": "n80-r3/normal record payment",
+        "gas": 50219,
+        "transaction_hash": "0x7ea89b0fd4444bd7f0b88fc25678baae6714293e361a94755b6a7420e1c0531a"
+      },
+      {
+        "operation": "n80-r3/normal start close",
+        "gas": 54004,
+        "transaction_hash": "0x69aec66dd3315f64e4405d55a54fbaf4ec5869b8baa777cdc57066289aa4ce5a"
+      },
+      {
+        "operation": "n80-r3/normal finish close",
+        "gas": 65652,
+        "transaction_hash": "0xf134c9d59414f9c42352574b339b0d33c10cf7e8e856b3646f4aa12c0be13411"
+      },
+      {
+        "operation": "n80-r3/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0xcf25ff7038fddeaf1ca5043f8fd0ae6b3e1cf347807a3d1cdd1793a566e62605"
+      }
+    ]
+  },
+  {
+    "network": "ethereum",
+    "rounds": 100,
+    "repeat": 1,
+    "gas": 200446,
+    "components": [
+      {
+        "operation": "n100-r1/normal record payment",
+        "gas": 52316,
+        "transaction_hash": "0x6a1769983243be94939ac6f7c52806905cb01d8bf01381259b241ab6088f8a3a"
+      },
+      {
+        "operation": "n100-r1/normal start close",
+        "gas": 54004,
+        "transaction_hash": "0x7a8b271bad1f9fb32f19c30b43a4eb69589647c691dc61a7a59e24052c33c346"
+      },
+      {
+        "operation": "n100-r1/normal finish close",
+        "gas": 65652,
+        "transaction_hash": "0x6efdc0279ca7ac3338682670236f42bbd04c449243dcc42b90c05e223ce55db5"
+      },
+      {
+        "operation": "n100-r1/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0xb5a8449f8012980582bc98fe82b46c5916b414ac21f36c3ddb351e9300baf461"
+      }
+    ]
+  },
+  {
+    "network": "ethereum",
+    "rounds": 100,
+    "repeat": 2,
+    "gas": 200469,
+    "components": [
+      {
+        "operation": "n100-r2/normal record payment",
+        "gas": 52339,
+        "transaction_hash": "0xa7a8b3da13f8873c9fa88cda5651a811d2f3edceb2b2b31808f9f920ef6bd194"
+      },
+      {
+        "operation": "n100-r2/normal start close",
+        "gas": 54004,
+        "transaction_hash": "0x0731d6c506df159dab6ce0efa5aa0ae19f828cec50a8a06ec0223c4b5ffd3d9a"
+      },
+      {
+        "operation": "n100-r2/normal finish close",
+        "gas": 65652,
+        "transaction_hash": "0xf94cfcf2d11c0e0892b32f608d0aecad304f3de8f08babf142827f77a93b26c4"
+      },
+      {
+        "operation": "n100-r2/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0xa93d88cada5bc360899509b529a270bd39b78449661d11eb5a647943ffe602c3"
+      }
+    ]
+  },
+  {
+    "network": "ethereum",
+    "rounds": 100,
+    "repeat": 3,
+    "gas": 200481,
+    "components": [
+      {
+        "operation": "n100-r3/normal record payment",
+        "gas": 52351,
+        "transaction_hash": "0x3fe8bf6f94476fa3a7bcfd8ecc48fdb8963fc12d510bda658c3700f26ec09d6f"
+      },
+      {
+        "operation": "n100-r3/normal start close",
+        "gas": 54004,
+        "transaction_hash": "0xbe6a03e67f08b6765ef746482d698d52758e7515949ea6b63c53d57b8ffa535c"
+      },
+      {
+        "operation": "n100-r3/normal finish close",
+        "gas": 65652,
+        "transaction_hash": "0xd286e0b804430f05e5c86a5661e9c80d47547052584fbabf07ef5ceea5f29080"
+      },
+      {
+        "operation": "n100-r3/normal withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0xd651cacfdf27206129583fc553b2d274b12846b69244d20d95efc8033255cca6"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 3,
+    "repeat": 1,
+    "gas": 374649,
+    "components": [
+      {
+        "operation": "n3-r1/normal record payment",
+        "gas": 98982,
+        "transaction_hash": "0x2275c234f1ef15d107ab24ef261dc58ffe043d157257c9a236e2e928e66f081c"
+      },
+      {
+        "operation": "n3-r1/normal start close",
+        "gas": 90179,
+        "transaction_hash": "0x54b506397115f6be785253cd8e7bcb4578fb0cbd0c7e2fc02d381df0164639be"
+      },
+      {
+        "operation": "n3-r1/normal finish close",
+        "gas": 97964,
+        "transaction_hash": "0x011dec0a8fcfa7336ae2c42a52dc9ac2c1f41575f46128c483a78d060aefcbaf"
+      },
+      {
+        "operation": "n3-r1/normal withdraw owner",
+        "gas": 87524,
+        "transaction_hash": "0x7cbc6816cbf60ce782892f9eecfff75f650bd703db0f8502b7689a5b1669dc93"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 3,
+    "repeat": 2,
+    "gas": 363829,
+    "components": [
+      {
+        "operation": "n3-r2/normal record payment",
+        "gas": 98982,
+        "transaction_hash": "0x6e851d0ef8fe1bb4b2b1ca6df292094b685adcc3c74aa59aaa5b1a83b644f5cf"
+      },
+      {
+        "operation": "n3-r2/normal start close",
+        "gas": 90179,
+        "transaction_hash": "0x4d72925cd9c2af4fed28826fa5e349741d3987832b052f9868ec25acb10baf9d"
+      },
+      {
+        "operation": "n3-r2/normal finish close",
+        "gas": 87144,
+        "transaction_hash": "0x65f7aa25c950e1fd0c8b3c61341994f78822a49d79269937c1be6274d3233876"
+      },
+      {
+        "operation": "n3-r2/normal withdraw owner",
+        "gas": 87524,
+        "transaction_hash": "0xa988d64e37eaf6b16278b2ae22fdcedb4043115e30eeba3aae3e7c0bb86fb4b8"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 3,
+    "repeat": 3,
+    "gas": 363829,
+    "components": [
+      {
+        "operation": "n3-r3/normal record payment",
+        "gas": 98982,
+        "transaction_hash": "0x84b8272ef4d2a2c5a487f1c1711c2157568c59a0b63230ae8645d3fb4da3cf2f"
+      },
+      {
+        "operation": "n3-r3/normal start close",
+        "gas": 90179,
+        "transaction_hash": "0xfa0a238958601970367ab43cd725cba709b488d2b81b47670d534ffd44c253a1"
+      },
+      {
+        "operation": "n3-r3/normal finish close",
+        "gas": 87144,
+        "transaction_hash": "0x15002e92a7ceb3f704c66993a990845840296c5972e567495f83ee2f183f768b"
+      },
+      {
+        "operation": "n3-r3/normal withdraw owner",
+        "gas": 87524,
+        "transaction_hash": "0x997be03ce7276b303ae7223eeba4f7462af1b6fcab228381968ce67c0d511cf7"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 20,
+    "repeat": 1,
+    "gas": 372553,
+    "components": [
+      {
+        "operation": "n20-r1/normal record payment",
+        "gas": 107188,
+        "transaction_hash": "0xcbe868bb05b79cc69ef59c2eb86c8a56815a98665fde822f3d03cbd0d7a15e48"
+      },
+      {
+        "operation": "n20-r1/normal start close",
+        "gas": 90179,
+        "transaction_hash": "0xf51ff1be8986b1449ec7fd0519c2bfa743798ef5985b57823817533ee5f6d419"
+      },
+      {
+        "operation": "n20-r1/normal finish close",
+        "gas": 87144,
+        "transaction_hash": "0x03f398090ac53c05e22136711b91ee8c6f1b36ba32141b4315e21118c55e2d85"
+      },
+      {
+        "operation": "n20-r1/normal withdraw owner",
+        "gas": 88042,
+        "transaction_hash": "0x914c9b3976e4c872bedc14174a666a7e64f6fb48bf11791c727ad1bee764e936"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 20,
+    "repeat": 2,
+    "gas": 372524,
+    "components": [
+      {
+        "operation": "n20-r2/normal record payment",
+        "gas": 107159,
+        "transaction_hash": "0xbbf0ee04ebc65e1e2d4fd5d59211747fcc76aea8263240a6041b68ce17171ecf"
+      },
+      {
+        "operation": "n20-r2/normal start close",
+        "gas": 90179,
+        "transaction_hash": "0x3a564c7443039003a9ed55d8a86c0bd57f39083717f23a76fa02be44fe6b5680"
+      },
+      {
+        "operation": "n20-r2/normal finish close",
+        "gas": 87144,
+        "transaction_hash": "0x7cd1b46791c9245bf4403c0990bf64f1cccd8534bf3dcc880e98e9b6ad250740"
+      },
+      {
+        "operation": "n20-r2/normal withdraw owner",
+        "gas": 88042,
+        "transaction_hash": "0xc6244eefc036f8071fa32eec2b5418161de6e542c7bb7cc494e3ba57e2247ac5"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 20,
+    "repeat": 3,
+    "gas": 372524,
+    "components": [
+      {
+        "operation": "n20-r3/normal record payment",
+        "gas": 107159,
+        "transaction_hash": "0x1080fdd0ed13030d5c3c468e1bb28e096c8c802f22e00e6f48d2b70dd0a981df"
+      },
+      {
+        "operation": "n20-r3/normal start close",
+        "gas": 90179,
+        "transaction_hash": "0x6405dad440e4ed8a4b2904803f4e725d7f8ec762e44851ada45391ddc96555cf"
+      },
+      {
+        "operation": "n20-r3/normal finish close",
+        "gas": 87144,
+        "transaction_hash": "0x51173dc99f2a8e94b5797fc3213ba4f6103c481287682583d601c48ae0399660"
+      },
+      {
+        "operation": "n20-r3/normal withdraw owner",
+        "gas": 88042,
+        "transaction_hash": "0xf497cea5d0ac8f195dc5d138c8b808b9a534e8bdaa4f750c1d93f52fbe92c491"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 40,
+    "repeat": 1,
+    "gas": 382025,
+    "components": [
+      {
+        "operation": "n40-r1/normal record payment",
+        "gas": 116779,
+        "transaction_hash": "0xbf7a301e97c77b6583a3a40b79693306d1571b2cd2e217817052fa9db80c0303"
+      },
+      {
+        "operation": "n40-r1/normal start close",
+        "gas": 90179,
+        "transaction_hash": "0xe0d8cb5a4e122c262d854384fec4ef98c77a9de23aab502a102974b9102e8e00"
+      },
+      {
+        "operation": "n40-r1/normal finish close",
+        "gas": 87025,
+        "transaction_hash": "0x19e9c09af33d8fb1262fea7d72d36365fd240dd59d5de38c1af8f4a7aff136c6"
+      },
+      {
+        "operation": "n40-r1/normal withdraw owner",
+        "gas": 88042,
+        "transaction_hash": "0x17ca6bda6259b63d8345c0046833a26046c4024429e69ed4c1de0baa323de8f7"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 40,
+    "repeat": 2,
+    "gas": 382173,
+    "components": [
+      {
+        "operation": "n40-r2/normal record payment",
+        "gas": 116808,
+        "transaction_hash": "0x4a02156465a52531659bf62a07690e5a86f41168495428d7802de29421c3b153"
+      },
+      {
+        "operation": "n40-r2/normal start close",
+        "gas": 90179,
+        "transaction_hash": "0x2ba52bb29e4599149e4807539123656a2b92f17e6301eebc5fc2ec4fbb5dc428"
+      },
+      {
+        "operation": "n40-r2/normal finish close",
+        "gas": 87144,
+        "transaction_hash": "0x65c38731d6515a4ccffea0cdf90bf99585de2478e7095d991209f95a499a86b0"
+      },
+      {
+        "operation": "n40-r2/normal withdraw owner",
+        "gas": 88042,
+        "transaction_hash": "0x61aee1d8f39b6f1adf45c7ccb2f9742a733601fe4ae99af54fc32970f79efcb2"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 40,
+    "repeat": 3,
+    "gas": 382173,
+    "components": [
+      {
+        "operation": "n40-r3/normal record payment",
+        "gas": 116808,
+        "transaction_hash": "0xe75ef843ffd2d3e244d6aec892f4b86c3970c914fc45d176b54f12165d7b0307"
+      },
+      {
+        "operation": "n40-r3/normal start close",
+        "gas": 90179,
+        "transaction_hash": "0x593403069e3298ad4b82475a2a8335d57c85cab39cc7c4eec13b1e829dcbd587"
+      },
+      {
+        "operation": "n40-r3/normal finish close",
+        "gas": 87144,
+        "transaction_hash": "0xc0d0e5af75e9b28d842c02439c261f4ca1e593c3b462ad069057bb9c887a8385"
+      },
+      {
+        "operation": "n40-r3/normal withdraw owner",
+        "gas": 88042,
+        "transaction_hash": "0xb0c20b4f7a0f5108611e483d66371291dee8fe2a1a8ca374b522c1483afdb208"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 60,
+    "repeat": 1,
+    "gas": 391764,
+    "components": [
+      {
+        "operation": "n60-r1/normal record payment",
+        "gas": 126399,
+        "transaction_hash": "0x0489861619a09113b25f97cbe7223dc58c8420ddbeeec544bc8cd548850ca90a"
+      },
+      {
+        "operation": "n60-r1/normal start close",
+        "gas": 90179,
+        "transaction_hash": "0x05f48f79d9cd282d899c82919fe3eacdb0161ec7a006295ba244ff0fb42fde8d"
+      },
+      {
+        "operation": "n60-r1/normal finish close",
+        "gas": 87144,
+        "transaction_hash": "0x3a1011183dfbfd9f4f825fd3900b8b2e3ffb96103d412af93f5eff1140aa697f"
+      },
+      {
+        "operation": "n60-r1/normal withdraw owner",
+        "gas": 88042,
+        "transaction_hash": "0x73b41a4f058db07b28f88d89f6113e70d2a802717b1c7a66e99345cb75e6e812"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 60,
+    "repeat": 2,
+    "gas": 391764,
+    "components": [
+      {
+        "operation": "n60-r2/normal record payment",
+        "gas": 126399,
+        "transaction_hash": "0xb7334a5dcfd758f957adc7d0e995e28932a93ba70a7f7790c805d0edce00f7f1"
+      },
+      {
+        "operation": "n60-r2/normal start close",
+        "gas": 90179,
+        "transaction_hash": "0xea382c33648d433e181e9019631c3f0fd757d91fb16cda382a143dcdd6f4a0fd"
+      },
+      {
+        "operation": "n60-r2/normal finish close",
+        "gas": 87144,
+        "transaction_hash": "0xac9834a2b90d9886c04a4101baa3261ced682cd9c2efa8eecc2492ec7ab5f6f5"
+      },
+      {
+        "operation": "n60-r2/normal withdraw owner",
+        "gas": 88042,
+        "transaction_hash": "0x8bd396abaf41b56671ed847d1d88dc6b6f266c00427a1d76b5cb2dc4ce78d00a"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 60,
+    "repeat": 3,
+    "gas": 391764,
+    "components": [
+      {
+        "operation": "n60-r3/normal record payment",
+        "gas": 126399,
+        "transaction_hash": "0xb5683f18df61fcae06b2773b228c005d7fe9a32c9fca39b84fec8eb836dfede9"
+      },
+      {
+        "operation": "n60-r3/normal start close",
+        "gas": 90179,
+        "transaction_hash": "0x535cadc07cb4ca2d98c2947f615c80585a6cba66052800611afe37966c1b6f1f"
+      },
+      {
+        "operation": "n60-r3/normal finish close",
+        "gas": 87144,
+        "transaction_hash": "0x0fa68abdac2f06b9290e35d403f044f63ff67c60d63b5b1fb6272f90aec114b9"
+      },
+      {
+        "operation": "n60-r3/normal withdraw owner",
+        "gas": 88042,
+        "transaction_hash": "0xdfad0d3cd03f2e22aba4855252df054d644168029e9b193ba82d6f4536ce947d"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 80,
+    "repeat": 1,
+    "gas": 401413,
+    "components": [
+      {
+        "operation": "n80-r1/normal record payment",
+        "gas": 136048,
+        "transaction_hash": "0x06abcf1cf2ae9a20b6f73a966b2a036c51f15b9dd96e4da619a246fbcd642992"
+      },
+      {
+        "operation": "n80-r1/normal start close",
+        "gas": 90179,
+        "transaction_hash": "0x549eae2483f84bda3631b6cc60d67704a1782d36122bdcea30c175e77fcdfc43"
+      },
+      {
+        "operation": "n80-r1/normal finish close",
+        "gas": 87144,
+        "transaction_hash": "0x8ec685a6f59902cb0f6d5533b8d752a123f8a2dc1961e3edc5eacd593eedc85b"
+      },
+      {
+        "operation": "n80-r1/normal withdraw owner",
+        "gas": 88042,
+        "transaction_hash": "0x716007f25755fe7fd382e08cc0f4b3a1fb28288ad7d6395cc5c82d4551cdcf42"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 80,
+    "repeat": 2,
+    "gas": 497894,
+    "components": [
+      {
+        "operation": "n80-r2/normal record payment",
+        "gas": 136019,
+        "transaction_hash": "0x004f00c0143ae3cd94b6b267ab6eea3cdc5f5d862ae03557defc8a364601ecf8"
+      },
+      {
+        "operation": "n80-r2/normal start close",
+        "gas": 90179,
+        "transaction_hash": "0x740d31a57d25253a9e4394e1cd994b1b6fa549bdb67fc5f0391f47112237eeb9"
+      },
+      {
+        "operation": "n80-r2/normal finish close",
+        "gas": 165454,
+        "transaction_hash": "0xe65cba5978f4df31c0809ab7ac1e044f9171b5a294b816a209d0088022891518"
+      },
+      {
+        "operation": "n80-r2/normal withdraw owner",
+        "gas": 106242,
+        "transaction_hash": "0x79118106878b4e9b18db8804c7bf6a146c918d5435d49edaa6ed309cabb7f4e3"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 80,
+    "repeat": 3,
+    "gas": 416964,
+    "components": [
+      {
+        "operation": "n80-r3/normal record payment",
+        "gas": 136048,
+        "transaction_hash": "0x023a6a27c91b18b149b328c11625281b63811de3e7535068de9edebec5bf1c3d"
+      },
+      {
+        "operation": "n80-r3/normal start close",
+        "gas": 90179,
+        "transaction_hash": "0x3aaff1e4fda818dfc16fd264b542e7d11cf1720cbe7a3f2bd58028022cc753d7"
+      },
+      {
+        "operation": "n80-r3/normal finish close",
+        "gas": 102695,
+        "transaction_hash": "0x7b343c8140640b01e6d7be167a152fa3323b01f8de1c989f2ac90015827ca7f9"
+      },
+      {
+        "operation": "n80-r3/normal withdraw owner",
+        "gas": 88042,
+        "transaction_hash": "0xe63254019f48fd6437cb1f298464203d976ca237c342c36ee28c91a037021324"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 100,
+    "repeat": 1,
+    "gas": 426584,
+    "components": [
+      {
+        "operation": "n100-r1/normal record payment",
+        "gas": 145668,
+        "transaction_hash": "0x6fc7e573736e3f71adc444c6d8230033d9be04f5309706ccbcdb5e0c8b52618a"
+      },
+      {
+        "operation": "n100-r1/normal start close",
+        "gas": 90179,
+        "transaction_hash": "0x87cdd43e3ebf8b279489069adb4ed5579131db01e8c4cc12ae1a9071222ff933"
+      },
+      {
+        "operation": "n100-r1/normal finish close",
+        "gas": 102695,
+        "transaction_hash": "0x54f1633574f7bde651f9303a9c1efd347b296ee8604af2a40a70d61a6e0b018b"
+      },
+      {
+        "operation": "n100-r1/normal withdraw owner",
+        "gas": 88042,
+        "transaction_hash": "0x0a1870925f0d91859974075276922e77d9c781f9d9485db49162788701ffba39"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 100,
+    "repeat": 2,
+    "gas": 427620,
+    "components": [
+      {
+        "operation": "n100-r2/normal record payment",
+        "gas": 146186,
+        "transaction_hash": "0xe4472f0f08006d113d18982129e5bd46ebc0119aa63f3bca88943146fe0ec2ca"
+      },
+      {
+        "operation": "n100-r2/normal start close",
+        "gas": 90697,
+        "transaction_hash": "0x5129ab1fc7efaf10a0a33e36b2c4f781297176e13f004c641ae429e500cb7227"
+      },
+      {
+        "operation": "n100-r2/normal finish close",
+        "gas": 102695,
+        "transaction_hash": "0xe054c790255c61895c411c7dba77c78f48d1cca87e85b694e8d5c732f136f5ec"
+      },
+      {
+        "operation": "n100-r2/normal withdraw owner",
+        "gas": 88042,
+        "transaction_hash": "0x5bd41faf67d82027bafb4f4375e102ca26181b8c673e676860c80702af2f39f0"
+      }
+    ]
+  },
+  {
+    "network": "zksync",
+    "rounds": 100,
+    "repeat": 3,
+    "gas": 427591,
+    "components": [
+      {
+        "operation": "n100-r3/normal record payment",
+        "gas": 146157,
+        "transaction_hash": "0x045040ce95c2d214130bf4fdbb459ac43441d4102e812c54d775bf24eddf028c"
+      },
+      {
+        "operation": "n100-r3/normal start close",
+        "gas": 90697,
+        "transaction_hash": "0x7478fb2588b13ed3fde98a7ce8c02f219648d8952774da9a9acd7b7d915d90db"
+      },
+      {
+        "operation": "n100-r3/normal finish close",
+        "gas": 102695,
+        "transaction_hash": "0x986df08438ed8b20603446c4ff6d9c549f2eaec219086be19fcd434aea8f7123"
+      },
+      {
+        "operation": "n100-r3/normal withdraw owner",
+        "gas": 88042,
+        "transaction_hash": "0xcd7c4c222b73aa8710e9f4283fe10fdc7c0a29047ed996b17af35252a8fb5167"
+      }
+    ]
+  }
+]

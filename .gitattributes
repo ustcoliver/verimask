@@ -1,0 +1,8 @@
+* text=auto eol=lf
+# Adopted inputs are checksum-pinned byte sequences, including CSV line endings.
+/data/paper/** -text
+*.png binary
+*.pdf binary
+*.gz binary
+*.7z binary
+*.bin binary

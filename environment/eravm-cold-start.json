@@ -1,0 +1,17 @@
+{
+  "chain_id": 300,
+  "deployments": [
+    {
+      "label": "deploy Verifier",
+      "known_code_marker_before": 0,
+      "transaction_hash": "0x49854a4474f83f9f783dd0b5ebc3da5bebdd531ef28fb004fc8a5e0fd6a187ed",
+      "bytecode_hash": "0x010000f5ced8baca6c067b0f74f48bbfa943eeac395a01a43313f73451d2964a"
+    },
+    {
+      "label": "deploy SharedVC",
+      "known_code_marker_before": 0,
+      "transaction_hash": "0xd3f5011ec51e8a692c5d0cc34d315a032e7f3c4e4db6a9654cad24d22e2b546f",
+      "bytecode_hash": "0x01000d07573f17d0884d8516aa051058d535efac0228783fff87819d014390c3"
+    }
+  ]
+}

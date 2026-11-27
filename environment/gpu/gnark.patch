@@ -1,0 +1,32 @@
+--- a/backend/accelerated/icicle/groth16/bn254/icicle.go
++++ b/backend/accelerated/icicle/groth16/bn254/icicle.go
+@@ -1343,8 +1343,10 @@
+ 
+ 	log.Debug().Dur("took", time.Since(start)).Msg("prover done")
+ 
+-	// free device/GPU memory that is not needed for future proofs (scalars/hpoly)
++	// Wait for host-side frees before releasing the per-device proof mutex.
++	cleanupDone := make(chan struct{})
+ 	icicle_runtime.RunOnDevice(&device, func(args ...any) {
++		defer close(cleanupDone)
+ 		if err := wireValuesADevice.Free(); err != icicle_runtime.Success {
+ 			log.Error().Msgf("free wireValuesADevice failed: %s", err.AsString())
+ 		}
+@@ -1356,6 +1358,7 @@
+ 		}
+ 	})
+ 
++	<-cleanupDone
+ 	return proof, nil
+ }
+ 
+@@ -1427,6 +1430,9 @@
+ 		cfg.CosetGen = pk.CosetGenerator
+ 		icicle_ntt.Ntt(scalarsDevice, icicle_core.KForward, &cfg, scalarsDevice)
+ 		icicle_runtime.SynchronizeStream(scalarsStream)
++		if err := icicle_runtime.DestroyStream(scalarsStream); err != icicle_runtime.Success {
++			panic(fmt.Sprintf("destroy NTT stream: %s", err.AsString()))
++		}
+ 		if isProfileMode {
+ 			log.Debug().Dur("took", time.Since(start)).Msg("computeH: NTT + INTT")
+ 		}

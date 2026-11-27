@@ -1,0 +1,4 @@
+[tool.black]
+target-version = ["py313"]
+line-length = 88
+extend-exclude = "(/contracts/lib/|/.tools/|/results/)"

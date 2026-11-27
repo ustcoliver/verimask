@@ -1,0 +1,22 @@
+{
+  "gnark": {
+    "module": "github.com/consensys/gnark",
+    "version": "v0.16.4",
+    "files": {
+      "backend/accelerated/icicle/groth16/bn254/icicle.go": {
+        "before_sha256": "76cd1318523f748c5ca515ea6fb34853692e0fde0c19421efd0d4ba11b7848f9",
+        "after_sha256": "7a3b819492f00c19b3ec456a694fa920e6500268a3296351d65450581576983b"
+      }
+    }
+  },
+  "icicle": {
+    "module": "github.com/ingonyama-zk/icicle-gnark/v3",
+    "version": "v3.2.2",
+    "files": {
+      "icicle/src/runtime.cpp": {
+        "before_sha256": "85fd48de7207ad16bbb46f39f29bf94422a9c4a9170d58b4a5e7a484cd35e9ec",
+        "after_sha256": "a823ee8515ce1e7a4668cb535caf1425b4b2f0ccba5f90d8869c04f65f4a1175"
+      }
+    }
+  }
+}

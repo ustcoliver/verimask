@@ -1,0 +1,42 @@
+{
+  "platform": "linux/amd64",
+  "go": "1.26.8",
+  "goamd64": "v1",
+  "gnark": "v0.16.4",
+  "gnark_crypto": "v0.22.0",
+  "python": "3.13.5",
+  "python_dependencies": "requirements.lock",
+  "validated_distribution": "Debian 13 under WSL2",
+  "evm": {
+    "foundry": "1.8.5",
+    "foundry_commit": "51a52c59cffd940f76eddd0b4bb1791aa4b5ac7f",
+    "solc": "0.8.28+commit.7893614a",
+    "target": "cancun",
+    "optimizer_runs": 200,
+    "via_ir": true,
+    "forge_std": "1.9.6",
+    "baseline_solc": "0.4.26+commit.4563c3fc",
+    "baseline_target": "byzantium"
+  },
+  "gpu": {
+    "wrapper": "github.com/ingonyama-zk/icicle-gnark/v3@v3.2.2",
+    "patches": "gpu/patches.json",
+    "paper_cuda_toolkit": "13.3.33",
+    "paper_driver": "610.43.02",
+    "paper_gcc": "11.4.0",
+    "cmake_minimum": "3.18",
+    "validation": "Fresh CUDA libraries/prover build and GPU-tag vet pass. Twenty synthetic CPU/GPU runs pass independent native verification for 824 measured proofs, including 40 CUDA RO proofs. Negative/out-of-range devices fail explicitly. Full paper performance campaigns are separate.",
+    "validated_cmake": "3.22.1",
+    "validated_python": "3.10.12 (standard-library setup/batch drivers)",
+    "validated_gpu": "NVIDIA GeForce RTX 4090",
+    "validation_date": "2026-10-31"
+  },
+  "eravm": {
+    "zksolc": "1.5.11",
+    "paired_solc": "0.8.28-1.0.2",
+    "codegen": "yul",
+    "llvm_optimizer_mode": "3",
+    "pairing_forwarded_gas": 1500000,
+    "validation": "Native compilation passes. Fresh native-node execution is separate from local EVM validation."
+  }
+}

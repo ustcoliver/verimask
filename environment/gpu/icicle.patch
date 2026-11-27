@@ -1,0 +1,45 @@
+--- a/icicle/src/runtime.cpp
++++ b/icicle/src/runtime.cpp
+@@ -12,6 +12,10 @@
+ 
+ using namespace icicle;
+ 
++// Keep device allocation/free and tracking updates in one host critical section.
++// free_memory may expose a reused address before remove_allocation completes.
++static std::recursive_mutex allocation_lifecycle_mutex;
++
+ extern "C" eIcicleError icicle_set_device(const Device& device) { return DeviceAPI::set_thread_local_device(device); }
+ 
+ extern "C" eIcicleError icicle_get_active_device(icicle::Device& device)
+@@ -42,6 +46,7 @@
+ 
+ extern "C" eIcicleError icicle_malloc(void** ptr, size_t size)
+ {
++  std::lock_guard<std::recursive_mutex> lock(allocation_lifecycle_mutex);
+   auto err = DeviceAPI::get_thread_local_deviceAPI()->allocate_memory(ptr, size);
+   if (err == eIcicleError::SUCCESS) {
+     DeviceAPI::get_global_memory_tracker().add_allocation(*ptr, size, DeviceAPI::get_thread_local_device());
+@@ -51,6 +56,7 @@
+ 
+ extern "C" eIcicleError icicle_malloc_async(void** ptr, size_t size, icicleStreamHandle stream)
+ {
++  std::lock_guard<std::recursive_mutex> lock(allocation_lifecycle_mutex);
+   auto err = DeviceAPI::get_thread_local_deviceAPI()->allocate_memory_async(ptr, size, stream);
+   if (err == eIcicleError::SUCCESS) {
+     DeviceAPI::get_global_memory_tracker().add_allocation(*ptr, size, DeviceAPI::get_thread_local_device());
+@@ -60,6 +66,7 @@
+ 
+ extern "C" eIcicleError icicle_free(void* ptr)
+ {
++  std::lock_guard<std::recursive_mutex> lock(allocation_lifecycle_mutex);
+   // If releasing memory of non-active device, switch device, release and switch back
+   // Alternatively I would have to consider it an error but it means that user has to switch device before dropping
+   // (when scope is closed)
+@@ -89,6 +96,7 @@
+ 
+ extern "C" eIcicleError icicle_free_async(void* ptr, icicleStreamHandle stream)
+ {
++  std::lock_guard<std::recursive_mutex> lock(allocation_lifecycle_mutex);
+   auto& tracker = DeviceAPI::get_global_memory_tracker();
+   const auto& it = tracker.identify(ptr);
+   const auto& cur_device = DeviceAPI::get_thread_local_device();

@@ -1,0 +1,2985 @@
+{
+  "complete": true,
+  "metric": "CH/RO proof generation wall time in seconds",
+  "settings": {
+    "records": [
+      64,
+      128,
+      256,
+      384,
+      512,
+      640,
+      768,
+      896,
+      1024
+    ],
+    "repeats": 10,
+    "resource_interval_seconds": 0.1,
+    "physical_cores": 48,
+    "logical_cpus": 96,
+    "parallel_policy": "64: ch16x2-ro32x2; all other sizes: mixed48x2. Fixed before measurement; no new tuning.",
+    "serial_policy": "serial96: one sequential proof at a time, GOMAXPROCS=96",
+    "gpu_policy": {
+      "pattern": "split",
+      "ro": [
+        8,
+        2
+      ],
+      "ch_procs": 1,
+      "window": 12
+    }
+  },
+  "runs": 270,
+  "proofs": 700800,
+  "unique_CH_openings": 560640,
+  "all_independent_verification_and_negatives": true,
+  "proof_file_hashes_rechecked": true,
+  "validation_scope": "Trusted native verifier runs are recorded per case. Global uniqueness uses worker metadata; optional --check-proof-files also reads every serialized proof/public file. No new cryptographic verification is executed by this report.",
+  "points": [
+    {
+      "records": 64,
+      "mode": "serial",
+      "repeats": 10,
+      "wall_values_seconds": [
+        16.059737529,
+        15.988907218,
+        16.105165155,
+        16.10910141,
+        16.306782908,
+        16.125243417,
+        16.177162769,
+        16.088054427,
+        15.986999916,
+        16.75035229
+      ],
+      "wall_mean_seconds": 16.1697507039,
+      "wall_sample_sd_seconds": 0.22376597179426838
+    },
+    {
+      "records": 64,
+      "mode": "parallel",
+      "repeats": 10,
+      "wall_values_seconds": [
+        2.686259988,
+        3.386251178,
+        3.388334882,
+        2.678709174,
+        2.765280275,
+        3.159020535,
+        2.707468971,
+        2.701386236,
+        2.678652097,
+        3.899226416
+      ],
+      "wall_mean_seconds": 3.0050589752,
+      "wall_sample_sd_seconds": 0.43055477075946674
+    },
+    {
+      "records": 64,
+      "mode": "gpu",
+      "repeats": 10,
+      "wall_values_seconds": [
+        1.855366627,
+        1.877959718,
+        1.878261317,
+        1.859636351,
+        1.856300256,
+        1.885901659,
+        1.877285214,
+        1.891243692,
+        1.85891276,
+        1.85619313
+      ],
+      "wall_mean_seconds": 1.8697060724,
+      "wall_sample_sd_seconds": 0.013787089162912533
+    },
+    {
+      "records": 128,
+      "mode": "serial",
+      "repeats": 10,
+      "wall_values_seconds": [
+        31.740193677,
+        32.92718342,
+        33.170670171,
+        33.20222389,
+        32.294798673,
+        32.889798843,
+        31.946153322,
+        32.562396681,
+        31.908494012,
+        33.168445691
+      ],
+      "wall_mean_seconds": 32.581035838,
+      "wall_sample_sd_seconds": 0.5713949120004899
+    },
+    {
+      "records": 128,
+      "mode": "parallel",
+      "repeats": 10,
+      "wall_values_seconds": [
+        4.393500408,
+        6.129483712,
+        4.377034575,
+        4.537469609,
+        4.386387923,
+        5.836140489,
+        4.385300474,
+        4.425613745,
+        5.55330057,
+        5.560366623
+      ],
+      "wall_mean_seconds": 4.9584598128,
+      "wall_sample_sd_seconds": 0.7173963472249346
+    },
+    {
+      "records": 128,
+      "mode": "gpu",
+      "repeats": 10,
+      "wall_values_seconds": [
+        3.684737526,
+        3.722894528,
+        3.695865086,
+        3.685505861,
+        3.689750855,
+        3.695147545,
+        3.686463066,
+        3.689788993,
+        3.682056276,
+        3.716609778
+      ],
+      "wall_mean_seconds": 3.6948819514,
+      "wall_sample_sd_seconds": 0.013889653960942208
+    },
+    {
+      "records": 256,
+      "mode": "serial",
+      "repeats": 10,
+      "wall_values_seconds": [
+        65.857334706,
+        65.591182257,
+        64.815705933,
+        65.614316598,
+        65.564627806,
+        65.728388086,
+        66.360719065,
+        64.233135147,
+        65.987263414,
+        65.520909578
+      ],
+      "wall_mean_seconds": 65.527358259,
+      "wall_sample_sd_seconds": 0.6009093838406432
+    },
+    {
+      "records": 256,
+      "mode": "parallel",
+      "repeats": 10,
+      "wall_values_seconds": [
+        11.007655602,
+        8.668104612,
+        8.660721847,
+        10.580671297,
+        8.882938604,
+        8.681563772,
+        8.636228741,
+        8.624741741,
+        8.785826104,
+        12.020874934
+      ],
+      "wall_mean_seconds": 9.454932725399999,
+      "wall_sample_sd_seconds": 1.2580689898428334
+    },
+    {
+      "records": 256,
+      "mode": "gpu",
+      "repeats": 10,
+      "wall_values_seconds": [
+        7.376919176,
+        7.356756239,
+        7.386300228,
+        7.365529984,
+        7.377095452,
+        7.398291404,
+        7.352232787,
+        7.39633715,
+        7.363342358,
+        7.359922976
+      ],
+      "wall_mean_seconds": 7.3732727754,
+      "wall_sample_sd_seconds": 0.01635637492651311
+    },
+    {
+      "records": 384,
+      "mode": "serial",
+      "repeats": 10,
+      "wall_values_seconds": [
+        96.534511545,
+        97.199639798,
+        96.414914395,
+        97.549135905,
+        97.850202301,
+        97.375359132,
+        97.066376327,
+        94.427090766,
+        99.454092495,
+        98.006979279
+      ],
+      "wall_mean_seconds": 97.1878301943,
+      "wall_sample_sd_seconds": 1.2940973926621602
+    },
+    {
+      "records": 384,
+      "mode": "parallel",
+      "repeats": 10,
+      "wall_values_seconds": [
+        11.98229327,
+        12.345164923,
+        11.732765337,
+        11.956610117,
+        11.708171608,
+        12.408703941,
+        12.387474317,
+        12.246586136,
+        11.904205444,
+        14.829713851
+      ],
+      "wall_mean_seconds": 12.3501688944,
+      "wall_sample_sd_seconds": 0.9095889010016148
+    },
+    {
+      "records": 384,
+      "mode": "gpu",
+      "repeats": 10,
+      "wall_values_seconds": [
+        11.058347687,
+        11.028838577,
+        11.042608289,
+        11.040087521,
+        11.004195557,
+        11.022222511,
+        11.038664052,
+        11.025974302,
+        11.02269007,
+        11.012346031
+      ],
+      "wall_mean_seconds": 11.0295974597,
+      "wall_sample_sd_seconds": 0.015800053654359603
+    },
+    {
+      "records": 512,
+      "mode": "serial",
+      "repeats": 10,
+      "wall_values_seconds": [
+        129.263281855,
+        130.875831325,
+        130.003067323,
+        130.077558081,
+        127.17055858,
+        128.58746043,
+        128.233835702,
+        128.582789874,
+        128.570435415,
+        127.306839473
+      ],
+      "wall_mean_seconds": 128.8671658058,
+      "wall_sample_sd_seconds": 1.1976051039751532
+    },
+    {
+      "records": 512,
+      "mode": "parallel",
+      "repeats": 10,
+      "wall_values_seconds": [
+        18.094204732,
+        15.77835778,
+        18.909335998,
+        17.429601556,
+        16.389121523,
+        17.849354889,
+        15.753718992,
+        15.844638965,
+        16.394817262,
+        17.030637309
+      ],
+      "wall_mean_seconds": 16.9473789006,
+      "wall_sample_sd_seconds": 1.0975711499426106
+    },
+    {
+      "records": 512,
+      "mode": "gpu",
+      "repeats": 10,
+      "wall_values_seconds": [
+        14.686553535,
+        14.683997725,
+        14.706767495,
+        14.688103825,
+        14.700368074,
+        14.678132032,
+        14.696692496,
+        14.69140455,
+        14.697677472,
+        14.698491863
+      ],
+      "wall_mean_seconds": 14.6928189067,
+      "wall_sample_sd_seconds": 0.008688118607212922
+    },
+    {
+      "records": 640,
+      "mode": "serial",
+      "repeats": 10,
+      "wall_values_seconds": [
+        163.453682996,
+        160.685723062,
+        161.977059586,
+        162.583991069,
+        161.189354785,
+        159.207728088,
+        157.287986627,
+        159.409422116,
+        164.231000847,
+        161.424881842
+      ],
+      "wall_mean_seconds": 161.1450831018,
+      "wall_sample_sd_seconds": 2.096279203629572
+    },
+    {
+      "records": 640,
+      "mode": "parallel",
+      "repeats": 10,
+      "wall_values_seconds": [
+        21.345194867,
+        23.848359556,
+        20.157822103,
+        21.730634771,
+        20.036698344,
+        22.220210787,
+        20.00957616,
+        21.301449625,
+        21.857358439,
+        20.311424308
+      ],
+      "wall_mean_seconds": 21.281872896,
+      "wall_sample_sd_seconds": 1.2192326740485966
+    },
+    {
+      "records": 640,
+      "mode": "gpu",
+      "repeats": 10,
+      "wall_values_seconds": [
+        18.35998858,
+        18.365687496,
+        18.352622256,
+        18.367431085,
+        18.333964275,
+        18.35810348,
+        18.331856233,
+        18.345122008,
+        18.369915879,
+        18.360652202
+      ],
+      "wall_mean_seconds": 18.3545343494,
+      "wall_sample_sd_seconds": 0.01348620102277475
+    },
+    {
+      "records": 768,
+      "mode": "serial",
+      "repeats": 10,
+      "wall_values_seconds": [
+        193.213852874,
+        195.745172488,
+        195.046252285,
+        197.118911245,
+        190.249430326,
+        189.188805896,
+        194.269165869,
+        192.315894488,
+        191.767115204,
+        190.564098605
+      ],
+      "wall_mean_seconds": 192.947869928,
+      "wall_sample_sd_seconds": 2.5890870283949132
+    },
+    {
+      "records": 768,
+      "mode": "parallel",
+      "repeats": 10,
+      "wall_values_seconds": [
+        24.410820484,
+        25.702047977,
+        22.985699924,
+        22.884254847,
+        23.773127314,
+        23.637643751,
+        25.395252086,
+        27.15513371,
+        25.729273098,
+        24.91385725
+      ],
+      "wall_mean_seconds": 24.6587110441,
+      "wall_sample_sd_seconds": 1.3707386970235051
+    },
+    {
+      "records": 768,
+      "mode": "gpu",
+      "repeats": 10,
+      "wall_values_seconds": [
+        22.048427179,
+        22.034953847,
+        22.048735358,
+        22.000972478,
+        22.01445335,
+        22.017146227,
+        22.010368364,
+        22.048444975,
+        22.11256005,
+        22.032969678
+      ],
+      "wall_mean_seconds": 22.0369031506,
+      "wall_sample_sd_seconds": 0.03169068247495223
+    },
+    {
+      "records": 896,
+      "mode": "serial",
+      "repeats": 10,
+      "wall_values_seconds": [
+        226.204839605,
+        229.345451033,
+        225.103713139,
+        222.632676134,
+        226.588757504,
+        224.932920567,
+        222.905308061,
+        221.842245815,
+        224.733071489,
+        227.38394339
+      ],
+      "wall_mean_seconds": 225.1672926737,
+      "wall_sample_sd_seconds": 2.316892704913403
+    },
+    {
+      "records": 896,
+      "mode": "parallel",
+      "repeats": 10,
+      "wall_values_seconds": [
+        27.136448562,
+        31.41350426,
+        27.764068554,
+        27.72670645,
+        28.009971626,
+        27.581783442,
+        27.336688965,
+        28.743884988,
+        30.420522352,
+        27.943437662
+      ],
+      "wall_mean_seconds": 28.4077016861,
+      "wall_sample_sd_seconds": 1.410136221321742
+    },
+    {
+      "records": 896,
+      "mode": "gpu",
+      "repeats": 10,
+      "wall_values_seconds": [
+        25.70951249,
+        25.722248679,
+        25.691274591,
+        25.690607339,
+        25.685559663,
+        25.669122017,
+        25.703499871,
+        25.672985348,
+        25.774258658,
+        25.699633911
+      ],
+      "wall_mean_seconds": 25.7018702567,
+      "wall_sample_sd_seconds": 0.03006172062149074
+    },
+    {
+      "records": 1024,
+      "mode": "serial",
+      "repeats": 10,
+      "wall_values_seconds": [
+        258.434154983,
+        257.255576203,
+        253.430217014,
+        258.272960863,
+        255.609327588,
+        260.50881131,
+        254.969980987,
+        255.511521577,
+        253.758917074,
+        255.015316198
+      ],
+      "wall_mean_seconds": 256.2766783797,
+      "wall_sample_sd_seconds": 2.2676423898799425
+    },
+    {
+      "records": 1024,
+      "mode": "parallel",
+      "repeats": 10,
+      "wall_values_seconds": [
+        31.445250742,
+        31.640224448,
+        34.425430088,
+        31.372193458,
+        33.17989936,
+        31.355163695,
+        31.476576211,
+        31.846665471,
+        33.227988214,
+        31.948924201
+      ],
+      "wall_mean_seconds": 32.1918315888,
+      "wall_sample_sd_seconds": 1.052091454623305
+    },
+    {
+      "records": 1024,
+      "mode": "gpu",
+      "repeats": 10,
+      "wall_values_seconds": [
+        29.365496148,
+        29.350970208,
+        29.358225372,
+        29.419441965,
+        29.349608935,
+        29.357555415,
+        29.384107741,
+        29.375207469,
+        29.32776827,
+        29.381074759
+      ],
+      "wall_mean_seconds": 29.3669456282,
+      "wall_sample_sd_seconds": 0.024889208250299673
+    }
+  ],
+  "measurements": [
+    {
+      "records": 64,
+      "repeat": 1,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 16.059737529,
+      "generation_process_cpu_seconds": 473.6055,
+      "sampled_peak_rss_gib": 0.3700447082519531
+    },
+    {
+      "records": 64,
+      "repeat": 1,
+      "mode": "parallel",
+      "label": "ch16x2-ro32x2",
+      "generation_wall_seconds": 2.686259988,
+      "generation_process_cpu_seconds": 207.485834,
+      "sampled_peak_rss_gib": 3.0222549438476562
+    },
+    {
+      "records": 64,
+      "repeat": 1,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 1.855366627,
+      "generation_process_cpu_seconds": 95.29074199999998,
+      "sampled_peak_rss_gib": 2.880340576171875
+    },
+    {
+      "records": 128,
+      "repeat": 1,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 4.393500408,
+      "generation_process_cpu_seconds": 344.9485530000001,
+      "sampled_peak_rss_gib": 4.742767333984375
+    },
+    {
+      "records": 128,
+      "repeat": 1,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 3.684737526,
+      "generation_process_cpu_seconds": 187.72504100000015,
+      "sampled_peak_rss_gib": 3.0047683715820312
+    },
+    {
+      "records": 128,
+      "repeat": 1,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 31.740193677,
+      "generation_process_cpu_seconds": 946.390234,
+      "sampled_peak_rss_gib": 0.3955574035644531
+    },
+    {
+      "records": 256,
+      "repeat": 1,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 7.376919176,
+      "generation_process_cpu_seconds": 372.8333539999999,
+      "sampled_peak_rss_gib": 3.05902099609375
+    },
+    {
+      "records": 256,
+      "repeat": 1,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 65.857334706,
+      "generation_process_cpu_seconds": 1882.2291529999998,
+      "sampled_peak_rss_gib": 0.4560546875
+    },
+    {
+      "records": 256,
+      "repeat": 1,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 11.007655602,
+      "generation_process_cpu_seconds": 686.3768740000002,
+      "sampled_peak_rss_gib": 5.160037994384766
+    },
+    {
+      "records": 384,
+      "repeat": 1,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 96.534511545,
+      "generation_process_cpu_seconds": 2796.704407,
+      "sampled_peak_rss_gib": 0.4240455627441406
+    },
+    {
+      "records": 384,
+      "repeat": 1,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 11.98229327,
+      "generation_process_cpu_seconds": 1026.229187,
+      "sampled_peak_rss_gib": 5.120635986328125
+    },
+    {
+      "records": 384,
+      "repeat": 1,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 11.058347687,
+      "generation_process_cpu_seconds": 544.6920280000003,
+      "sampled_peak_rss_gib": 3.0821800231933594
+    },
+    {
+      "records": 512,
+      "repeat": 1,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 18.094204732,
+      "generation_process_cpu_seconds": 1366.0874379999998,
+      "sampled_peak_rss_gib": 5.1300048828125
+    },
+    {
+      "records": 512,
+      "repeat": 1,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 14.686553535,
+      "generation_process_cpu_seconds": 689.1747560000002,
+      "sampled_peak_rss_gib": 3.1157608032226562
+    },
+    {
+      "records": 512,
+      "repeat": 1,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 129.263281855,
+      "generation_process_cpu_seconds": 3698.8377299999997,
+      "sampled_peak_rss_gib": 0.45184326171875
+    },
+    {
+      "records": 640,
+      "repeat": 1,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 18.35998858,
+      "generation_process_cpu_seconds": 836.0118369999998,
+      "sampled_peak_rss_gib": 3.1485519409179688
+    },
+    {
+      "records": 640,
+      "repeat": 1,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 163.453682996,
+      "generation_process_cpu_seconds": 4667.696232,
+      "sampled_peak_rss_gib": 0.4804191589355469
+    },
+    {
+      "records": 640,
+      "repeat": 1,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 21.345194867,
+      "generation_process_cpu_seconds": 1707.3009100000002,
+      "sampled_peak_rss_gib": 5.291934967041016
+    },
+    {
+      "records": 768,
+      "repeat": 1,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 193.213852874,
+      "generation_process_cpu_seconds": 5640.4238239999995,
+      "sampled_peak_rss_gib": 0.4982490539550781
+    },
+    {
+      "records": 768,
+      "repeat": 1,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 24.410820484,
+      "generation_process_cpu_seconds": 2047.0706599999996,
+      "sampled_peak_rss_gib": 5.273704528808594
+    },
+    {
+      "records": 768,
+      "repeat": 1,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 22.048427179,
+      "generation_process_cpu_seconds": 983.9219380000003,
+      "sampled_peak_rss_gib": 3.1667404174804688
+    },
+    {
+      "records": 896,
+      "repeat": 1,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 27.136448562,
+      "generation_process_cpu_seconds": 2387.752563,
+      "sampled_peak_rss_gib": 5.415699005126953
+    },
+    {
+      "records": 896,
+      "repeat": 1,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 25.70951249,
+      "generation_process_cpu_seconds": 1142.5881,
+      "sampled_peak_rss_gib": 3.221832275390625
+    },
+    {
+      "records": 896,
+      "repeat": 1,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 226.204839605,
+      "generation_process_cpu_seconds": 6579.718287,
+      "sampled_peak_rss_gib": 0.49712371826171875
+    },
+    {
+      "records": 1024,
+      "repeat": 1,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 29.365496148,
+      "generation_process_cpu_seconds": 1284.9437280000002,
+      "sampled_peak_rss_gib": 3.227100372314453
+    },
+    {
+      "records": 1024,
+      "repeat": 1,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 258.434154983,
+      "generation_process_cpu_seconds": 7388.762501000001,
+      "sampled_peak_rss_gib": 0.4898719787597656
+    },
+    {
+      "records": 1024,
+      "repeat": 1,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 31.445250742,
+      "generation_process_cpu_seconds": 2725.9550290000006,
+      "sampled_peak_rss_gib": 5.344173431396484
+    },
+    {
+      "records": 1024,
+      "repeat": 2,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 257.255576203,
+      "generation_process_cpu_seconds": 7459.934999,
+      "sampled_peak_rss_gib": 0.4852485656738281
+    },
+    {
+      "records": 1024,
+      "repeat": 2,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 31.640224448,
+      "generation_process_cpu_seconds": 2728.310922999999,
+      "sampled_peak_rss_gib": 5.258213043212891
+    },
+    {
+      "records": 1024,
+      "repeat": 2,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 29.350970208,
+      "generation_process_cpu_seconds": 1288.4006490000004,
+      "sampled_peak_rss_gib": 3.2330703735351562
+    },
+    {
+      "records": 896,
+      "repeat": 2,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 25.722248679,
+      "generation_process_cpu_seconds": 1130.9101250000003,
+      "sampled_peak_rss_gib": 3.2096900939941406
+    },
+    {
+      "records": 896,
+      "repeat": 2,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 229.345451033,
+      "generation_process_cpu_seconds": 6480.133015,
+      "sampled_peak_rss_gib": 0.49544525146484375
+    },
+    {
+      "records": 896,
+      "repeat": 2,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 31.41350426,
+      "generation_process_cpu_seconds": 2386.4217509999994,
+      "sampled_peak_rss_gib": 5.4683837890625
+    },
+    {
+      "records": 768,
+      "repeat": 2,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 25.702047977,
+      "generation_process_cpu_seconds": 2046.5971150000003,
+      "sampled_peak_rss_gib": 5.414707183837891
+    },
+    {
+      "records": 768,
+      "repeat": 2,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 22.034953847,
+      "generation_process_cpu_seconds": 983.7984239999997,
+      "sampled_peak_rss_gib": 3.167572021484375
+    },
+    {
+      "records": 768,
+      "repeat": 2,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 195.745172488,
+      "generation_process_cpu_seconds": 5559.083866999999,
+      "sampled_peak_rss_gib": 0.48657989501953125
+    },
+    {
+      "records": 640,
+      "repeat": 2,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 160.685723062,
+      "generation_process_cpu_seconds": 4694.473004,
+      "sampled_peak_rss_gib": 0.4629249572753906
+    },
+    {
+      "records": 640,
+      "repeat": 2,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 23.848359556,
+      "generation_process_cpu_seconds": 1707.3470960000002,
+      "sampled_peak_rss_gib": 5.295196533203125
+    },
+    {
+      "records": 640,
+      "repeat": 2,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 18.365687496,
+      "generation_process_cpu_seconds": 834.4687600000005,
+      "sampled_peak_rss_gib": 3.1421661376953125
+    },
+    {
+      "records": 512,
+      "repeat": 2,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 14.683997725,
+      "generation_process_cpu_seconds": 687.221976,
+      "sampled_peak_rss_gib": 3.1203956604003906
+    },
+    {
+      "records": 512,
+      "repeat": 2,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 130.875831325,
+      "generation_process_cpu_seconds": 3734.903788,
+      "sampled_peak_rss_gib": 0.455169677734375
+    },
+    {
+      "records": 512,
+      "repeat": 2,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 15.77835778,
+      "generation_process_cpu_seconds": 1366.2127630000002,
+      "sampled_peak_rss_gib": 5.275249481201172
+    },
+    {
+      "records": 384,
+      "repeat": 2,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 12.345164923,
+      "generation_process_cpu_seconds": 1026.583169,
+      "sampled_peak_rss_gib": 5.119594573974609
+    },
+    {
+      "records": 384,
+      "repeat": 2,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 11.028838577,
+      "generation_process_cpu_seconds": 549.9839749999999,
+      "sampled_peak_rss_gib": 3.075206756591797
+    },
+    {
+      "records": 384,
+      "repeat": 2,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 97.199639798,
+      "generation_process_cpu_seconds": 2813.1121430000003,
+      "sampled_peak_rss_gib": 0.43764495849609375
+    },
+    {
+      "records": 256,
+      "repeat": 2,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 65.591182257,
+      "generation_process_cpu_seconds": 1887.17859,
+      "sampled_peak_rss_gib": 0.42132568359375
+    },
+    {
+      "records": 256,
+      "repeat": 2,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 8.668104612,
+      "generation_process_cpu_seconds": 686.2096710000002,
+      "sampled_peak_rss_gib": 5.051113128662109
+    },
+    {
+      "records": 256,
+      "repeat": 2,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 7.356756239,
+      "generation_process_cpu_seconds": 369.5719499999999,
+      "sampled_peak_rss_gib": 3.0499916076660156
+    },
+    {
+      "records": 128,
+      "repeat": 2,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 3.722894528,
+      "generation_process_cpu_seconds": 187.06395,
+      "sampled_peak_rss_gib": 2.998859405517578
+    },
+    {
+      "records": 128,
+      "repeat": 2,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 32.92718342,
+      "generation_process_cpu_seconds": 944.729396,
+      "sampled_peak_rss_gib": 0.40300750732421875
+    },
+    {
+      "records": 128,
+      "repeat": 2,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 6.129483712,
+      "generation_process_cpu_seconds": 345.96721499999995,
+      "sampled_peak_rss_gib": 4.7700653076171875
+    },
+    {
+      "records": 64,
+      "repeat": 2,
+      "mode": "parallel",
+      "label": "ch16x2-ro32x2",
+      "generation_wall_seconds": 3.386251178,
+      "generation_process_cpu_seconds": 191.95993600000008,
+      "sampled_peak_rss_gib": 2.929027557373047
+    },
+    {
+      "records": 64,
+      "repeat": 2,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 1.877959718,
+      "generation_process_cpu_seconds": 95.62499000000004,
+      "sampled_peak_rss_gib": 2.8826828002929688
+    },
+    {
+      "records": 64,
+      "repeat": 2,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 15.988907218,
+      "generation_process_cpu_seconds": 480.467271,
+      "sampled_peak_rss_gib": 0.3861808776855469
+    },
+    {
+      "records": 64,
+      "repeat": 3,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 1.878261317,
+      "generation_process_cpu_seconds": 95.700076,
+      "sampled_peak_rss_gib": 2.886554718017578
+    },
+    {
+      "records": 64,
+      "repeat": 3,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 16.105165155,
+      "generation_process_cpu_seconds": 462.08468100000005,
+      "sampled_peak_rss_gib": 0.3490142822265625
+    },
+    {
+      "records": 64,
+      "repeat": 3,
+      "mode": "parallel",
+      "label": "ch16x2-ro32x2",
+      "generation_wall_seconds": 3.388334882,
+      "generation_process_cpu_seconds": 192.66149499999995,
+      "sampled_peak_rss_gib": 2.932941436767578
+    },
+    {
+      "records": 128,
+      "repeat": 3,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 33.170670171,
+      "generation_process_cpu_seconds": 929.704357,
+      "sampled_peak_rss_gib": 0.4025382995605469
+    },
+    {
+      "records": 128,
+      "repeat": 3,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 4.377034575,
+      "generation_process_cpu_seconds": 346.03157500000003,
+      "sampled_peak_rss_gib": 4.712150573730469
+    },
+    {
+      "records": 128,
+      "repeat": 3,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 3.695865086,
+      "generation_process_cpu_seconds": 187.788139,
+      "sampled_peak_rss_gib": 2.991565704345703
+    },
+    {
+      "records": 256,
+      "repeat": 3,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 8.660721847,
+      "generation_process_cpu_seconds": 686.3641209999998,
+      "sampled_peak_rss_gib": 5.178371429443359
+    },
+    {
+      "records": 256,
+      "repeat": 3,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 7.386300228,
+      "generation_process_cpu_seconds": 364.6548390000002,
+      "sampled_peak_rss_gib": 3.0439796447753906
+    },
+    {
+      "records": 256,
+      "repeat": 3,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 64.815705933,
+      "generation_process_cpu_seconds": 1857.893245,
+      "sampled_peak_rss_gib": 0.42929840087890625
+    },
+    {
+      "records": 384,
+      "repeat": 3,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 11.042608289,
+      "generation_process_cpu_seconds": 542.0224470000002,
+      "sampled_peak_rss_gib": 3.0816268920898438
+    },
+    {
+      "records": 384,
+      "repeat": 3,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 96.414914395,
+      "generation_process_cpu_seconds": 2823.141517,
+      "sampled_peak_rss_gib": 0.45401763916015625
+    },
+    {
+      "records": 384,
+      "repeat": 3,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 11.732765337,
+      "generation_process_cpu_seconds": 1027.3791429999999,
+      "sampled_peak_rss_gib": 5.125110626220703
+    },
+    {
+      "records": 512,
+      "repeat": 3,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 130.003067323,
+      "generation_process_cpu_seconds": 3774.291177,
+      "sampled_peak_rss_gib": 0.4293403625488281
+    },
+    {
+      "records": 512,
+      "repeat": 3,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 18.909335998,
+      "generation_process_cpu_seconds": 1367.4375360000001,
+      "sampled_peak_rss_gib": 5.316036224365234
+    },
+    {
+      "records": 512,
+      "repeat": 3,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 14.706767495,
+      "generation_process_cpu_seconds": 688.4084900000001,
+      "sampled_peak_rss_gib": 3.1291046142578125
+    },
+    {
+      "records": 640,
+      "repeat": 3,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 20.157822103,
+      "generation_process_cpu_seconds": 1706.5785909999997,
+      "sampled_peak_rss_gib": 5.3118438720703125
+    },
+    {
+      "records": 640,
+      "repeat": 3,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 18.352622256,
+      "generation_process_cpu_seconds": 835.6975130000003,
+      "sampled_peak_rss_gib": 3.138568878173828
+    },
+    {
+      "records": 640,
+      "repeat": 3,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 161.977059586,
+      "generation_process_cpu_seconds": 4633.709709000001,
+      "sampled_peak_rss_gib": 0.457977294921875
+    },
+    {
+      "records": 768,
+      "repeat": 3,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 22.048735358,
+      "generation_process_cpu_seconds": 990.0698710000001,
+      "sampled_peak_rss_gib": 3.1728248596191406
+    },
+    {
+      "records": 768,
+      "repeat": 3,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 195.046252285,
+      "generation_process_cpu_seconds": 5593.718339,
+      "sampled_peak_rss_gib": 0.46527099609375
+    },
+    {
+      "records": 768,
+      "repeat": 3,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 22.985699924,
+      "generation_process_cpu_seconds": 2046.9055839999999,
+      "sampled_peak_rss_gib": 5.442024230957031
+    },
+    {
+      "records": 896,
+      "repeat": 3,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 225.103713139,
+      "generation_process_cpu_seconds": 6521.958078,
+      "sampled_peak_rss_gib": 0.5002708435058594
+    },
+    {
+      "records": 896,
+      "repeat": 3,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 27.764068554,
+      "generation_process_cpu_seconds": 2386.383947,
+      "sampled_peak_rss_gib": 5.316791534423828
+    },
+    {
+      "records": 896,
+      "repeat": 3,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 25.691274591,
+      "generation_process_cpu_seconds": 1136.8756879999999,
+      "sampled_peak_rss_gib": 3.2179107666015625
+    },
+    {
+      "records": 1024,
+      "repeat": 3,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 34.425430088,
+      "generation_process_cpu_seconds": 2727.3788430000004,
+      "sampled_peak_rss_gib": 5.364997863769531
+    },
+    {
+      "records": 1024,
+      "repeat": 3,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 29.358225372,
+      "generation_process_cpu_seconds": 1285.966582,
+      "sampled_peak_rss_gib": 3.2358474731445312
+    },
+    {
+      "records": 1024,
+      "repeat": 3,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 253.430217014,
+      "generation_process_cpu_seconds": 7467.642012,
+      "sampled_peak_rss_gib": 0.501617431640625
+    },
+    {
+      "records": 1024,
+      "repeat": 4,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 29.419441965,
+      "generation_process_cpu_seconds": 1284.707805,
+      "sampled_peak_rss_gib": 3.2204246520996094
+    },
+    {
+      "records": 1024,
+      "repeat": 4,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 258.272960863,
+      "generation_process_cpu_seconds": 7483.049889,
+      "sampled_peak_rss_gib": 0.50274658203125
+    },
+    {
+      "records": 1024,
+      "repeat": 4,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 31.372193458,
+      "generation_process_cpu_seconds": 2728.189668,
+      "sampled_peak_rss_gib": 5.367069244384766
+    },
+    {
+      "records": 896,
+      "repeat": 4,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 27.72670645,
+      "generation_process_cpu_seconds": 2387.9316449999997,
+      "sampled_peak_rss_gib": 5.294654846191406
+    },
+    {
+      "records": 896,
+      "repeat": 4,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 25.690607339,
+      "generation_process_cpu_seconds": 1148.3382909999996,
+      "sampled_peak_rss_gib": 3.2238693237304688
+    },
+    {
+      "records": 896,
+      "repeat": 4,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 222.632676134,
+      "generation_process_cpu_seconds": 6565.779032,
+      "sampled_peak_rss_gib": 0.5095901489257812
+    },
+    {
+      "records": 768,
+      "repeat": 4,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 197.118911245,
+      "generation_process_cpu_seconds": 5606.176044,
+      "sampled_peak_rss_gib": 0.48960113525390625
+    },
+    {
+      "records": 768,
+      "repeat": 4,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 22.884254847,
+      "generation_process_cpu_seconds": 2049.3774399999993,
+      "sampled_peak_rss_gib": 5.450374603271484
+    },
+    {
+      "records": 768,
+      "repeat": 4,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 22.000972478,
+      "generation_process_cpu_seconds": 988.6416599999999,
+      "sampled_peak_rss_gib": 3.1759490966796875
+    },
+    {
+      "records": 640,
+      "repeat": 4,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 18.367431085,
+      "generation_process_cpu_seconds": 842.1344979999998,
+      "sampled_peak_rss_gib": 3.1539688110351562
+    },
+    {
+      "records": 640,
+      "repeat": 4,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 162.583991069,
+      "generation_process_cpu_seconds": 4689.133995,
+      "sampled_peak_rss_gib": 0.4648895263671875
+    },
+    {
+      "records": 640,
+      "repeat": 4,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 21.730634771,
+      "generation_process_cpu_seconds": 1707.3261800000007,
+      "sampled_peak_rss_gib": 5.249610900878906
+    },
+    {
+      "records": 512,
+      "repeat": 4,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 17.429601556,
+      "generation_process_cpu_seconds": 1366.8902560000001,
+      "sampled_peak_rss_gib": 5.3141937255859375
+    },
+    {
+      "records": 512,
+      "repeat": 4,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 14.688103825,
+      "generation_process_cpu_seconds": 687.287952,
+      "sampled_peak_rss_gib": 3.105213165283203
+    },
+    {
+      "records": 512,
+      "repeat": 4,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 130.077558081,
+      "generation_process_cpu_seconds": 3703.434658,
+      "sampled_peak_rss_gib": 0.46389007568359375
+    },
+    {
+      "records": 384,
+      "repeat": 4,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 97.549135905,
+      "generation_process_cpu_seconds": 2812.597652,
+      "sampled_peak_rss_gib": 0.4666175842285156
+    },
+    {
+      "records": 384,
+      "repeat": 4,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 11.956610117,
+      "generation_process_cpu_seconds": 1026.5035930000004,
+      "sampled_peak_rss_gib": 5.244476318359375
+    },
+    {
+      "records": 384,
+      "repeat": 4,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 11.040087521,
+      "generation_process_cpu_seconds": 551.7777320000001,
+      "sampled_peak_rss_gib": 3.080150604248047
+    },
+    {
+      "records": 256,
+      "repeat": 4,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 7.365529984,
+      "generation_process_cpu_seconds": 372.0454829999999,
+      "sampled_peak_rss_gib": 3.0515480041503906
+    },
+    {
+      "records": 256,
+      "repeat": 4,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 65.614316598,
+      "generation_process_cpu_seconds": 1886.223037,
+      "sampled_peak_rss_gib": 0.41986083984375
+    },
+    {
+      "records": 256,
+      "repeat": 4,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 10.580671297,
+      "generation_process_cpu_seconds": 685.8358709999999,
+      "sampled_peak_rss_gib": 4.978519439697266
+    },
+    {
+      "records": 128,
+      "repeat": 4,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 4.537469609,
+      "generation_process_cpu_seconds": 345.302024,
+      "sampled_peak_rss_gib": 4.833900451660156
+    },
+    {
+      "records": 128,
+      "repeat": 4,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 3.685505861,
+      "generation_process_cpu_seconds": 186.92562299999997,
+      "sampled_peak_rss_gib": 3.0065765380859375
+    },
+    {
+      "records": 128,
+      "repeat": 4,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 33.20222389,
+      "generation_process_cpu_seconds": 925.6984769999999,
+      "sampled_peak_rss_gib": 0.401519775390625
+    },
+    {
+      "records": 64,
+      "repeat": 4,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 16.10910141,
+      "generation_process_cpu_seconds": 465.819437,
+      "sampled_peak_rss_gib": 0.38611602783203125
+    },
+    {
+      "records": 64,
+      "repeat": 4,
+      "mode": "parallel",
+      "label": "ch16x2-ro32x2",
+      "generation_wall_seconds": 2.678709174,
+      "generation_process_cpu_seconds": 192.176245,
+      "sampled_peak_rss_gib": 2.924213409423828
+    },
+    {
+      "records": 64,
+      "repeat": 4,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 1.859636351,
+      "generation_process_cpu_seconds": 94.74306599999994,
+      "sampled_peak_rss_gib": 2.8928184509277344
+    },
+    {
+      "records": 64,
+      "repeat": 5,
+      "mode": "parallel",
+      "label": "ch16x2-ro32x2",
+      "generation_wall_seconds": 2.765280275,
+      "generation_process_cpu_seconds": 187.68351900000008,
+      "sampled_peak_rss_gib": 2.8917999267578125
+    },
+    {
+      "records": 64,
+      "repeat": 5,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 1.856300256,
+      "generation_process_cpu_seconds": 94.79632799999995,
+      "sampled_peak_rss_gib": 2.8722267150878906
+    },
+    {
+      "records": 64,
+      "repeat": 5,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 16.306782908,
+      "generation_process_cpu_seconds": 455.445365,
+      "sampled_peak_rss_gib": 0.35291290283203125
+    },
+    {
+      "records": 128,
+      "repeat": 5,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 3.689750855,
+      "generation_process_cpu_seconds": 188.01314499999998,
+      "sampled_peak_rss_gib": 2.993846893310547
+    },
+    {
+      "records": 128,
+      "repeat": 5,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 32.294798673,
+      "generation_process_cpu_seconds": 925.660594,
+      "sampled_peak_rss_gib": 0.3509521484375
+    },
+    {
+      "records": 128,
+      "repeat": 5,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 4.386387923,
+      "generation_process_cpu_seconds": 345.07438999999994,
+      "sampled_peak_rss_gib": 4.682903289794922
+    },
+    {
+      "records": 256,
+      "repeat": 5,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 65.564627806,
+      "generation_process_cpu_seconds": 1885.057645,
+      "sampled_peak_rss_gib": 0.4248695373535156
+    },
+    {
+      "records": 256,
+      "repeat": 5,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 8.882938604,
+      "generation_process_cpu_seconds": 686.3959110000001,
+      "sampled_peak_rss_gib": 4.9991912841796875
+    },
+    {
+      "records": 256,
+      "repeat": 5,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 7.377095452,
+      "generation_process_cpu_seconds": 373.47850399999993,
+      "sampled_peak_rss_gib": 3.0393028259277344
+    },
+    {
+      "records": 384,
+      "repeat": 5,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 11.708171608,
+      "generation_process_cpu_seconds": 1026.2190329999999,
+      "sampled_peak_rss_gib": 5.218608856201172
+    },
+    {
+      "records": 384,
+      "repeat": 5,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 11.004195557,
+      "generation_process_cpu_seconds": 522.959876,
+      "sampled_peak_rss_gib": 3.078765869140625
+    },
+    {
+      "records": 384,
+      "repeat": 5,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 97.850202301,
+      "generation_process_cpu_seconds": 2779.340306,
+      "sampled_peak_rss_gib": 0.4492988586425781
+    },
+    {
+      "records": 512,
+      "repeat": 5,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 14.700368074,
+      "generation_process_cpu_seconds": 688.442034,
+      "sampled_peak_rss_gib": 3.115062713623047
+    },
+    {
+      "records": 512,
+      "repeat": 5,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 127.17055858,
+      "generation_process_cpu_seconds": 3799.01007,
+      "sampled_peak_rss_gib": 0.49535369873046875
+    },
+    {
+      "records": 512,
+      "repeat": 5,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 16.389121523,
+      "generation_process_cpu_seconds": 1367.0253610000002,
+      "sampled_peak_rss_gib": 5.239978790283203
+    },
+    {
+      "records": 640,
+      "repeat": 5,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 161.189354785,
+      "generation_process_cpu_seconds": 4699.724604,
+      "sampled_peak_rss_gib": 0.4674224853515625
+    },
+    {
+      "records": 640,
+      "repeat": 5,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 20.036698344,
+      "generation_process_cpu_seconds": 1706.988184,
+      "sampled_peak_rss_gib": 5.442333221435547
+    },
+    {
+      "records": 640,
+      "repeat": 5,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 18.333964275,
+      "generation_process_cpu_seconds": 839.0811489999999,
+      "sampled_peak_rss_gib": 3.147327423095703
+    },
+    {
+      "records": 768,
+      "repeat": 5,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 23.773127314,
+      "generation_process_cpu_seconds": 2046.989337,
+      "sampled_peak_rss_gib": 5.497440338134766
+    },
+    {
+      "records": 768,
+      "repeat": 5,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 22.01445335,
+      "generation_process_cpu_seconds": 984.2924439999998,
+      "sampled_peak_rss_gib": 3.1698036193847656
+    },
+    {
+      "records": 768,
+      "repeat": 5,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 190.249430326,
+      "generation_process_cpu_seconds": 5624.990095,
+      "sampled_peak_rss_gib": 0.4897117614746094
+    },
+    {
+      "records": 896,
+      "repeat": 5,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 25.685559663,
+      "generation_process_cpu_seconds": 1141.4627129999997,
+      "sampled_peak_rss_gib": 3.214916229248047
+    },
+    {
+      "records": 896,
+      "repeat": 5,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 226.588757504,
+      "generation_process_cpu_seconds": 6519.944176999999,
+      "sampled_peak_rss_gib": 0.5037269592285156
+    },
+    {
+      "records": 896,
+      "repeat": 5,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 28.009971626,
+      "generation_process_cpu_seconds": 2388.118844,
+      "sampled_peak_rss_gib": 5.466331481933594
+    },
+    {
+      "records": 1024,
+      "repeat": 5,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 255.609327588,
+      "generation_process_cpu_seconds": 7449.170128,
+      "sampled_peak_rss_gib": 0.496307373046875
+    },
+    {
+      "records": 1024,
+      "repeat": 5,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 33.17989936,
+      "generation_process_cpu_seconds": 2726.0783139999994,
+      "sampled_peak_rss_gib": 5.383533477783203
+    },
+    {
+      "records": 1024,
+      "repeat": 5,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 29.349608935,
+      "generation_process_cpu_seconds": 1288.8598349999997,
+      "sampled_peak_rss_gib": 3.224395751953125
+    },
+    {
+      "records": 1024,
+      "repeat": 6,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 31.355163695,
+      "generation_process_cpu_seconds": 2727.6154049999996,
+      "sampled_peak_rss_gib": 5.3946380615234375
+    },
+    {
+      "records": 1024,
+      "repeat": 6,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 29.357555415,
+      "generation_process_cpu_seconds": 1286.4480849999998,
+      "sampled_peak_rss_gib": 3.2252120971679688
+    },
+    {
+      "records": 1024,
+      "repeat": 6,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 260.50881131,
+      "generation_process_cpu_seconds": 7474.316693,
+      "sampled_peak_rss_gib": 0.4835319519042969
+    },
+    {
+      "records": 896,
+      "repeat": 6,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 224.932920567,
+      "generation_process_cpu_seconds": 6528.884185999999,
+      "sampled_peak_rss_gib": 0.4885597229003906
+    },
+    {
+      "records": 896,
+      "repeat": 6,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 27.581783442,
+      "generation_process_cpu_seconds": 2388.20745,
+      "sampled_peak_rss_gib": 5.300609588623047
+    },
+    {
+      "records": 896,
+      "repeat": 6,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 25.669122017,
+      "generation_process_cpu_seconds": 1131.115444,
+      "sampled_peak_rss_gib": 3.212535858154297
+    },
+    {
+      "records": 768,
+      "repeat": 6,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 22.017146227,
+      "generation_process_cpu_seconds": 985.9776980000001,
+      "sampled_peak_rss_gib": 3.1784896850585938
+    },
+    {
+      "records": 768,
+      "repeat": 6,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 189.188805896,
+      "generation_process_cpu_seconds": 5552.660578,
+      "sampled_peak_rss_gib": 0.4751853942871094
+    },
+    {
+      "records": 768,
+      "repeat": 6,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 23.637643751,
+      "generation_process_cpu_seconds": 2046.7962029999999,
+      "sampled_peak_rss_gib": 5.347026824951172
+    },
+    {
+      "records": 640,
+      "repeat": 6,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 22.220210787,
+      "generation_process_cpu_seconds": 1705.9630180000001,
+      "sampled_peak_rss_gib": 5.202800750732422
+    },
+    {
+      "records": 640,
+      "repeat": 6,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 18.35810348,
+      "generation_process_cpu_seconds": 834.2805419999999,
+      "sampled_peak_rss_gib": 3.1471595764160156
+    },
+    {
+      "records": 640,
+      "repeat": 6,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 159.207728088,
+      "generation_process_cpu_seconds": 4683.509637,
+      "sampled_peak_rss_gib": 0.4690132141113281
+    },
+    {
+      "records": 512,
+      "repeat": 6,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 128.58746043,
+      "generation_process_cpu_seconds": 3761.9759959999997,
+      "sampled_peak_rss_gib": 0.41806793212890625
+    },
+    {
+      "records": 512,
+      "repeat": 6,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 17.849354889,
+      "generation_process_cpu_seconds": 1367.065745,
+      "sampled_peak_rss_gib": 5.342857360839844
+    },
+    {
+      "records": 512,
+      "repeat": 6,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 14.678132032,
+      "generation_process_cpu_seconds": 689.2458159999996,
+      "sampled_peak_rss_gib": 3.1205902099609375
+    },
+    {
+      "records": 384,
+      "repeat": 6,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 11.022222511,
+      "generation_process_cpu_seconds": 541.2365249999999,
+      "sampled_peak_rss_gib": 3.0811386108398438
+    },
+    {
+      "records": 384,
+      "repeat": 6,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 97.375359132,
+      "generation_process_cpu_seconds": 2845.379928,
+      "sampled_peak_rss_gib": 0.4410667419433594
+    },
+    {
+      "records": 384,
+      "repeat": 6,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 12.408703941,
+      "generation_process_cpu_seconds": 1026.3632499999997,
+      "sampled_peak_rss_gib": 5.2050323486328125
+    },
+    {
+      "records": 256,
+      "repeat": 6,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 8.681563772,
+      "generation_process_cpu_seconds": 686.6194170000001,
+      "sampled_peak_rss_gib": 5.005462646484375
+    },
+    {
+      "records": 256,
+      "repeat": 6,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 7.398291404,
+      "generation_process_cpu_seconds": 372.5805520000001,
+      "sampled_peak_rss_gib": 3.0553016662597656
+    },
+    {
+      "records": 256,
+      "repeat": 6,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 65.728388086,
+      "generation_process_cpu_seconds": 1893.234177,
+      "sampled_peak_rss_gib": 0.437408447265625
+    },
+    {
+      "records": 128,
+      "repeat": 6,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 32.889798843,
+      "generation_process_cpu_seconds": 950.47105,
+      "sampled_peak_rss_gib": 0.40770721435546875
+    },
+    {
+      "records": 128,
+      "repeat": 6,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 5.836140489,
+      "generation_process_cpu_seconds": 344.947144,
+      "sampled_peak_rss_gib": 4.797248840332031
+    },
+    {
+      "records": 128,
+      "repeat": 6,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 3.695147545,
+      "generation_process_cpu_seconds": 186.83176799999993,
+      "sampled_peak_rss_gib": 3.0024681091308594
+    },
+    {
+      "records": 64,
+      "repeat": 6,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 1.885901659,
+      "generation_process_cpu_seconds": 94.87619800000002,
+      "sampled_peak_rss_gib": 2.8838157653808594
+    },
+    {
+      "records": 64,
+      "repeat": 6,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 16.125243417,
+      "generation_process_cpu_seconds": 470.390852,
+      "sampled_peak_rss_gib": 0.32599639892578125
+    },
+    {
+      "records": 64,
+      "repeat": 6,
+      "mode": "parallel",
+      "label": "ch16x2-ro32x2",
+      "generation_wall_seconds": 3.159020535,
+      "generation_process_cpu_seconds": 195.260997,
+      "sampled_peak_rss_gib": 2.9361953735351562
+    },
+    {
+      "records": 64,
+      "repeat": 7,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 16.177162769,
+      "generation_process_cpu_seconds": 468.498442,
+      "sampled_peak_rss_gib": 0.3763008117675781
+    },
+    {
+      "records": 64,
+      "repeat": 7,
+      "mode": "parallel",
+      "label": "ch16x2-ro32x2",
+      "generation_wall_seconds": 2.707468971,
+      "generation_process_cpu_seconds": 196.571281,
+      "sampled_peak_rss_gib": 2.9873809814453125
+    },
+    {
+      "records": 64,
+      "repeat": 7,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 1.877285214,
+      "generation_process_cpu_seconds": 94.78899099999997,
+      "sampled_peak_rss_gib": 2.8913650512695312
+    },
+    {
+      "records": 128,
+      "repeat": 7,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 4.385300474,
+      "generation_process_cpu_seconds": 345.27480299999996,
+      "sampled_peak_rss_gib": 4.6415557861328125
+    },
+    {
+      "records": 128,
+      "repeat": 7,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 3.686463066,
+      "generation_process_cpu_seconds": 185.4635320000001,
+      "sampled_peak_rss_gib": 3.000823974609375
+    },
+    {
+      "records": 128,
+      "repeat": 7,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 31.946153322,
+      "generation_process_cpu_seconds": 944.858868,
+      "sampled_peak_rss_gib": 0.4056358337402344
+    },
+    {
+      "records": 256,
+      "repeat": 7,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 7.352232787,
+      "generation_process_cpu_seconds": 371.6525550000001,
+      "sampled_peak_rss_gib": 3.046131134033203
+    },
+    {
+      "records": 256,
+      "repeat": 7,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 66.360719065,
+      "generation_process_cpu_seconds": 1867.7035689999998,
+      "sampled_peak_rss_gib": 0.4159202575683594
+    },
+    {
+      "records": 256,
+      "repeat": 7,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 8.636228741,
+      "generation_process_cpu_seconds": 686.8580979999998,
+      "sampled_peak_rss_gib": 5.044620513916016
+    },
+    {
+      "records": 384,
+      "repeat": 7,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 97.066376327,
+      "generation_process_cpu_seconds": 2827.816722,
+      "sampled_peak_rss_gib": 0.4330024719238281
+    },
+    {
+      "records": 384,
+      "repeat": 7,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 12.387474317,
+      "generation_process_cpu_seconds": 1026.307233,
+      "sampled_peak_rss_gib": 5.211315155029297
+    },
+    {
+      "records": 384,
+      "repeat": 7,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 11.038664052,
+      "generation_process_cpu_seconds": 535.3119919999998,
+      "sampled_peak_rss_gib": 3.078235626220703
+    },
+    {
+      "records": 512,
+      "repeat": 7,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 15.753718992,
+      "generation_process_cpu_seconds": 1366.8108430000002,
+      "sampled_peak_rss_gib": 5.264537811279297
+    },
+    {
+      "records": 512,
+      "repeat": 7,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 14.696692496,
+      "generation_process_cpu_seconds": 701.282288,
+      "sampled_peak_rss_gib": 3.1186294555664062
+    },
+    {
+      "records": 512,
+      "repeat": 7,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 128.233835702,
+      "generation_process_cpu_seconds": 3741.6490320000003,
+      "sampled_peak_rss_gib": 0.4535331726074219
+    },
+    {
+      "records": 640,
+      "repeat": 7,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 18.331856233,
+      "generation_process_cpu_seconds": 840.9549929999997,
+      "sampled_peak_rss_gib": 3.1526718139648438
+    },
+    {
+      "records": 640,
+      "repeat": 7,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 157.287986627,
+      "generation_process_cpu_seconds": 4686.852081999999,
+      "sampled_peak_rss_gib": 0.4794731140136719
+    },
+    {
+      "records": 640,
+      "repeat": 7,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 20.00957616,
+      "generation_process_cpu_seconds": 1707.2829529999997,
+      "sampled_peak_rss_gib": 5.241619110107422
+    },
+    {
+      "records": 768,
+      "repeat": 7,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 194.269165869,
+      "generation_process_cpu_seconds": 5573.254707,
+      "sampled_peak_rss_gib": 0.49475860595703125
+    },
+    {
+      "records": 768,
+      "repeat": 7,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 25.395252086,
+      "generation_process_cpu_seconds": 2048.275027,
+      "sampled_peak_rss_gib": 5.326686859130859
+    },
+    {
+      "records": 768,
+      "repeat": 7,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 22.010368364,
+      "generation_process_cpu_seconds": 985.1770990000003,
+      "sampled_peak_rss_gib": 3.170623779296875
+    },
+    {
+      "records": 896,
+      "repeat": 7,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 27.336688965,
+      "generation_process_cpu_seconds": 2387.1876569999995,
+      "sampled_peak_rss_gib": 5.303119659423828
+    },
+    {
+      "records": 896,
+      "repeat": 7,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 25.703499871,
+      "generation_process_cpu_seconds": 1135.0582389999997,
+      "sampled_peak_rss_gib": 3.209789276123047
+    },
+    {
+      "records": 896,
+      "repeat": 7,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 222.905308061,
+      "generation_process_cpu_seconds": 6482.343881,
+      "sampled_peak_rss_gib": 0.4984092712402344
+    },
+    {
+      "records": 1024,
+      "repeat": 7,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 29.384107741,
+      "generation_process_cpu_seconds": 1279.7656789999999,
+      "sampled_peak_rss_gib": 3.2269668579101562
+    },
+    {
+      "records": 1024,
+      "repeat": 7,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 254.969980987,
+      "generation_process_cpu_seconds": 7497.695716999999,
+      "sampled_peak_rss_gib": 0.5173721313476562
+    },
+    {
+      "records": 1024,
+      "repeat": 7,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 31.476576211,
+      "generation_process_cpu_seconds": 2728.3536049999993,
+      "sampled_peak_rss_gib": 5.473003387451172
+    },
+    {
+      "records": 1024,
+      "repeat": 8,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 255.511521577,
+      "generation_process_cpu_seconds": 7465.158528,
+      "sampled_peak_rss_gib": 0.5096817016601562
+    },
+    {
+      "records": 1024,
+      "repeat": 8,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 31.846665471,
+      "generation_process_cpu_seconds": 2727.820670000001,
+      "sampled_peak_rss_gib": 5.548606872558594
+    },
+    {
+      "records": 1024,
+      "repeat": 8,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 29.375207469,
+      "generation_process_cpu_seconds": 1289.2096359999998,
+      "sampled_peak_rss_gib": 3.228801727294922
+    },
+    {
+      "records": 896,
+      "repeat": 8,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 25.672985348,
+      "generation_process_cpu_seconds": 1131.8666439999997,
+      "sampled_peak_rss_gib": 3.2066688537597656
+    },
+    {
+      "records": 896,
+      "repeat": 8,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 221.842245815,
+      "generation_process_cpu_seconds": 6500.872176,
+      "sampled_peak_rss_gib": 0.5023460388183594
+    },
+    {
+      "records": 896,
+      "repeat": 8,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 28.743884988,
+      "generation_process_cpu_seconds": 2387.6816329999992,
+      "sampled_peak_rss_gib": 5.411476135253906
+    },
+    {
+      "records": 768,
+      "repeat": 8,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 27.15513371,
+      "generation_process_cpu_seconds": 2063.7337050000006,
+      "sampled_peak_rss_gib": 5.369529724121094
+    },
+    {
+      "records": 768,
+      "repeat": 8,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 22.048444975,
+      "generation_process_cpu_seconds": 986.5687539999996,
+      "sampled_peak_rss_gib": 3.1716384887695312
+    },
+    {
+      "records": 768,
+      "repeat": 8,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 192.315894488,
+      "generation_process_cpu_seconds": 5617.813254999999,
+      "sampled_peak_rss_gib": 0.46569061279296875
+    },
+    {
+      "records": 640,
+      "repeat": 8,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 159.409422116,
+      "generation_process_cpu_seconds": 4676.127619999999,
+      "sampled_peak_rss_gib": 0.4608802795410156
+    },
+    {
+      "records": 640,
+      "repeat": 8,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 21.301449625,
+      "generation_process_cpu_seconds": 1708.411097,
+      "sampled_peak_rss_gib": 5.1838836669921875
+    },
+    {
+      "records": 640,
+      "repeat": 8,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 18.345122008,
+      "generation_process_cpu_seconds": 840.9910459999998,
+      "sampled_peak_rss_gib": 3.1422080993652344
+    },
+    {
+      "records": 512,
+      "repeat": 8,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 14.69140455,
+      "generation_process_cpu_seconds": 692.335346,
+      "sampled_peak_rss_gib": 3.122356414794922
+    },
+    {
+      "records": 512,
+      "repeat": 8,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 128.582789874,
+      "generation_process_cpu_seconds": 3751.5776430000005,
+      "sampled_peak_rss_gib": 0.4698028564453125
+    },
+    {
+      "records": 512,
+      "repeat": 8,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 15.844638965,
+      "generation_process_cpu_seconds": 1366.8847420000004,
+      "sampled_peak_rss_gib": 5.351596832275391
+    },
+    {
+      "records": 384,
+      "repeat": 8,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 12.246586136,
+      "generation_process_cpu_seconds": 1028.0777529999998,
+      "sampled_peak_rss_gib": 5.145366668701172
+    },
+    {
+      "records": 384,
+      "repeat": 8,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 11.025974302,
+      "generation_process_cpu_seconds": 540.7195760000001,
+      "sampled_peak_rss_gib": 3.0775070190429688
+    },
+    {
+      "records": 384,
+      "repeat": 8,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 94.427090766,
+      "generation_process_cpu_seconds": 2812.090785,
+      "sampled_peak_rss_gib": 0.4618339538574219
+    },
+    {
+      "records": 256,
+      "repeat": 8,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 64.233135147,
+      "generation_process_cpu_seconds": 1897.400241,
+      "sampled_peak_rss_gib": 0.4377632141113281
+    },
+    {
+      "records": 256,
+      "repeat": 8,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 8.624741741,
+      "generation_process_cpu_seconds": 687.1720700000001,
+      "sampled_peak_rss_gib": 4.985729217529297
+    },
+    {
+      "records": 256,
+      "repeat": 8,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 7.39633715,
+      "generation_process_cpu_seconds": 372.5973479999999,
+      "sampled_peak_rss_gib": 3.0539588928222656
+    },
+    {
+      "records": 128,
+      "repeat": 8,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 3.689788993,
+      "generation_process_cpu_seconds": 187.49531500000006,
+      "sampled_peak_rss_gib": 2.9992141723632812
+    },
+    {
+      "records": 128,
+      "repeat": 8,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 32.562396681,
+      "generation_process_cpu_seconds": 920.458157,
+      "sampled_peak_rss_gib": 0.3940887451171875
+    },
+    {
+      "records": 128,
+      "repeat": 8,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 4.425613745,
+      "generation_process_cpu_seconds": 345.314465,
+      "sampled_peak_rss_gib": 4.797691345214844
+    },
+    {
+      "records": 64,
+      "repeat": 8,
+      "mode": "parallel",
+      "label": "ch16x2-ro32x2",
+      "generation_wall_seconds": 2.701386236,
+      "generation_process_cpu_seconds": 190.19675499999997,
+      "sampled_peak_rss_gib": 3.010700225830078
+    },
+    {
+      "records": 64,
+      "repeat": 8,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 1.891243692,
+      "generation_process_cpu_seconds": 95.64318100000004,
+      "sampled_peak_rss_gib": 2.8829727172851562
+    },
+    {
+      "records": 64,
+      "repeat": 8,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 16.088054427,
+      "generation_process_cpu_seconds": 474.66221399999995,
+      "sampled_peak_rss_gib": 0.3310203552246094
+    },
+    {
+      "records": 64,
+      "repeat": 9,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 1.85891276,
+      "generation_process_cpu_seconds": 94.602506,
+      "sampled_peak_rss_gib": 2.8833274841308594
+    },
+    {
+      "records": 64,
+      "repeat": 9,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 15.986999916,
+      "generation_process_cpu_seconds": 449.71083899999996,
+      "sampled_peak_rss_gib": 0.36521148681640625
+    },
+    {
+      "records": 64,
+      "repeat": 9,
+      "mode": "parallel",
+      "label": "ch16x2-ro32x2",
+      "generation_wall_seconds": 2.678652097,
+      "generation_process_cpu_seconds": 191.33197400000006,
+      "sampled_peak_rss_gib": 2.9906349182128906
+    },
+    {
+      "records": 128,
+      "repeat": 9,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 31.908494012,
+      "generation_process_cpu_seconds": 957.908033,
+      "sampled_peak_rss_gib": 0.3899383544921875
+    },
+    {
+      "records": 128,
+      "repeat": 9,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 5.55330057,
+      "generation_process_cpu_seconds": 345.31652899999995,
+      "sampled_peak_rss_gib": 4.884243011474609
+    },
+    {
+      "records": 128,
+      "repeat": 9,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 3.682056276,
+      "generation_process_cpu_seconds": 187.1936589999999,
+      "sampled_peak_rss_gib": 2.9993438720703125
+    },
+    {
+      "records": 256,
+      "repeat": 9,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 8.785826104,
+      "generation_process_cpu_seconds": 686.3328680000002,
+      "sampled_peak_rss_gib": 5.026878356933594
+    },
+    {
+      "records": 256,
+      "repeat": 9,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 7.363342358,
+      "generation_process_cpu_seconds": 372.32866400000006,
+      "sampled_peak_rss_gib": 3.0435867309570312
+    },
+    {
+      "records": 256,
+      "repeat": 9,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 65.987263414,
+      "generation_process_cpu_seconds": 1862.9183,
+      "sampled_peak_rss_gib": 0.4501380920410156
+    },
+    {
+      "records": 384,
+      "repeat": 9,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 11.02269007,
+      "generation_process_cpu_seconds": 542.779222,
+      "sampled_peak_rss_gib": 3.0834808349609375
+    },
+    {
+      "records": 384,
+      "repeat": 9,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 99.454092495,
+      "generation_process_cpu_seconds": 2845.0195729999996,
+      "sampled_peak_rss_gib": 0.45375823974609375
+    },
+    {
+      "records": 384,
+      "repeat": 9,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 11.904205444,
+      "generation_process_cpu_seconds": 1026.9479630000003,
+      "sampled_peak_rss_gib": 5.279930114746094
+    },
+    {
+      "records": 512,
+      "repeat": 9,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 128.570435415,
+      "generation_process_cpu_seconds": 3757.952913,
+      "sampled_peak_rss_gib": 0.4651679992675781
+    },
+    {
+      "records": 512,
+      "repeat": 9,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 16.394817262,
+      "generation_process_cpu_seconds": 1366.1295619999999,
+      "sampled_peak_rss_gib": 5.226367950439453
+    },
+    {
+      "records": 512,
+      "repeat": 9,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 14.697677472,
+      "generation_process_cpu_seconds": 688.5623080000001,
+      "sampled_peak_rss_gib": 3.1249427795410156
+    },
+    {
+      "records": 640,
+      "repeat": 9,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 21.857358439,
+      "generation_process_cpu_seconds": 1706.4539309999996,
+      "sampled_peak_rss_gib": 5.240928649902344
+    },
+    {
+      "records": 640,
+      "repeat": 9,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 18.369915879,
+      "generation_process_cpu_seconds": 833.0601279999998,
+      "sampled_peak_rss_gib": 3.1494407653808594
+    },
+    {
+      "records": 640,
+      "repeat": 9,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 164.231000847,
+      "generation_process_cpu_seconds": 4678.343839,
+      "sampled_peak_rss_gib": 0.472259521484375
+    },
+    {
+      "records": 768,
+      "repeat": 9,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 22.11256005,
+      "generation_process_cpu_seconds": 989.5888349999998,
+      "sampled_peak_rss_gib": 3.171733856201172
+    },
+    {
+      "records": 768,
+      "repeat": 9,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 191.767115204,
+      "generation_process_cpu_seconds": 5596.137164,
+      "sampled_peak_rss_gib": 0.4559288024902344
+    },
+    {
+      "records": 768,
+      "repeat": 9,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 25.729273098,
+      "generation_process_cpu_seconds": 2047.918065,
+      "sampled_peak_rss_gib": 5.412971496582031
+    },
+    {
+      "records": 896,
+      "repeat": 9,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 224.733071489,
+      "generation_process_cpu_seconds": 6533.193904,
+      "sampled_peak_rss_gib": 0.49733734130859375
+    },
+    {
+      "records": 896,
+      "repeat": 9,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 30.420522352,
+      "generation_process_cpu_seconds": 2387.0316220000004,
+      "sampled_peak_rss_gib": 5.290119171142578
+    },
+    {
+      "records": 896,
+      "repeat": 9,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 25.774258658,
+      "generation_process_cpu_seconds": 1139.8715690000001,
+      "sampled_peak_rss_gib": 3.2147140502929688
+    },
+    {
+      "records": 1024,
+      "repeat": 9,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 33.227988214,
+      "generation_process_cpu_seconds": 2727.513492,
+      "sampled_peak_rss_gib": 5.428993225097656
+    },
+    {
+      "records": 1024,
+      "repeat": 9,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 29.32776827,
+      "generation_process_cpu_seconds": 1281.1701679999999,
+      "sampled_peak_rss_gib": 3.2271499633789062
+    },
+    {
+      "records": 1024,
+      "repeat": 9,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 253.758917074,
+      "generation_process_cpu_seconds": 7445.4331409999995,
+      "sampled_peak_rss_gib": 0.490142822265625
+    },
+    {
+      "records": 1024,
+      "repeat": 10,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 29.381074759,
+      "generation_process_cpu_seconds": 1276.5986880000005,
+      "sampled_peak_rss_gib": 3.2279281616210938
+    },
+    {
+      "records": 1024,
+      "repeat": 10,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 255.015316198,
+      "generation_process_cpu_seconds": 7467.96565,
+      "sampled_peak_rss_gib": 0.5084152221679688
+    },
+    {
+      "records": 1024,
+      "repeat": 10,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 31.948924201,
+      "generation_process_cpu_seconds": 2726.196936999999,
+      "sampled_peak_rss_gib": 5.282512664794922
+    },
+    {
+      "records": 896,
+      "repeat": 10,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 27.943437662,
+      "generation_process_cpu_seconds": 2388.001068,
+      "sampled_peak_rss_gib": 5.506465911865234
+    },
+    {
+      "records": 896,
+      "repeat": 10,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 25.699633911,
+      "generation_process_cpu_seconds": 1137.18053,
+      "sampled_peak_rss_gib": 3.1989822387695312
+    },
+    {
+      "records": 896,
+      "repeat": 10,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 227.38394339,
+      "generation_process_cpu_seconds": 6547.313876,
+      "sampled_peak_rss_gib": 0.5073509216308594
+    },
+    {
+      "records": 768,
+      "repeat": 10,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 190.564098605,
+      "generation_process_cpu_seconds": 5572.246308,
+      "sampled_peak_rss_gib": 0.4751701354980469
+    },
+    {
+      "records": 768,
+      "repeat": 10,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 24.91385725,
+      "generation_process_cpu_seconds": 2047.534541000001,
+      "sampled_peak_rss_gib": 5.4144134521484375
+    },
+    {
+      "records": 768,
+      "repeat": 10,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 22.032969678,
+      "generation_process_cpu_seconds": 986.3743739999999,
+      "sampled_peak_rss_gib": 3.1763687133789062
+    },
+    {
+      "records": 640,
+      "repeat": 10,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 18.360652202,
+      "generation_process_cpu_seconds": 840.313898,
+      "sampled_peak_rss_gib": 3.143115997314453
+    },
+    {
+      "records": 640,
+      "repeat": 10,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 161.424881842,
+      "generation_process_cpu_seconds": 4680.038963999999,
+      "sampled_peak_rss_gib": 0.4516639709472656
+    },
+    {
+      "records": 640,
+      "repeat": 10,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 20.311424308,
+      "generation_process_cpu_seconds": 1707.8403679999997,
+      "sampled_peak_rss_gib": 5.317878723144531
+    },
+    {
+      "records": 512,
+      "repeat": 10,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 17.030637309,
+      "generation_process_cpu_seconds": 1367.5174069999996,
+      "sampled_peak_rss_gib": 5.346546173095703
+    },
+    {
+      "records": 512,
+      "repeat": 10,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 14.698491863,
+      "generation_process_cpu_seconds": 687.145125,
+      "sampled_peak_rss_gib": 3.1088104248046875
+    },
+    {
+      "records": 512,
+      "repeat": 10,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 127.306839473,
+      "generation_process_cpu_seconds": 3771.922122,
+      "sampled_peak_rss_gib": 0.45020294189453125
+    },
+    {
+      "records": 384,
+      "repeat": 10,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 98.006979279,
+      "generation_process_cpu_seconds": 2821.622989,
+      "sampled_peak_rss_gib": 0.4461555480957031
+    },
+    {
+      "records": 384,
+      "repeat": 10,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 14.829713851,
+      "generation_process_cpu_seconds": 1027.2279889999998,
+      "sampled_peak_rss_gib": 5.119472503662109
+    },
+    {
+      "records": 384,
+      "repeat": 10,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 11.012346031,
+      "generation_process_cpu_seconds": 543.608743,
+      "sampled_peak_rss_gib": 3.0902328491210938
+    },
+    {
+      "records": 256,
+      "repeat": 10,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 7.359922976,
+      "generation_process_cpu_seconds": 370.5867009999999,
+      "sampled_peak_rss_gib": 3.0509910583496094
+    },
+    {
+      "records": 256,
+      "repeat": 10,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 65.520909578,
+      "generation_process_cpu_seconds": 1861.027035,
+      "sampled_peak_rss_gib": 0.43541717529296875
+    },
+    {
+      "records": 256,
+      "repeat": 10,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 12.020874934,
+      "generation_process_cpu_seconds": 686.2029980000001,
+      "sampled_peak_rss_gib": 4.9782562255859375
+    },
+    {
+      "records": 128,
+      "repeat": 10,
+      "mode": "parallel",
+      "label": "mixed48x2",
+      "generation_wall_seconds": 5.560366623,
+      "generation_process_cpu_seconds": 347.61957,
+      "sampled_peak_rss_gib": 4.738983154296875
+    },
+    {
+      "records": 128,
+      "repeat": 10,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 3.716609778,
+      "generation_process_cpu_seconds": 188.346198,
+      "sampled_peak_rss_gib": 2.998149871826172
+    },
+    {
+      "records": 128,
+      "repeat": 10,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 33.168445691,
+      "generation_process_cpu_seconds": 936.136996,
+      "sampled_peak_rss_gib": 0.4146461486816406
+    },
+    {
+      "records": 64,
+      "repeat": 10,
+      "mode": "serial",
+      "label": "serial96",
+      "generation_wall_seconds": 16.75035229,
+      "generation_process_cpu_seconds": 467.655044,
+      "sampled_peak_rss_gib": 0.37560272216796875
+    },
+    {
+      "records": 64,
+      "repeat": 10,
+      "mode": "parallel",
+      "label": "ch16x2-ro32x2",
+      "generation_wall_seconds": 3.899226416,
+      "generation_process_cpu_seconds": 210.11896100000004,
+      "sampled_peak_rss_gib": 2.9234466552734375
+    },
+    {
+      "records": 64,
+      "repeat": 10,
+      "mode": "gpu",
+      "label": "gpu-selected",
+      "generation_wall_seconds": 1.85619313,
+      "generation_process_cpu_seconds": 94.75835299999997,
+      "sampled_peak_rss_gib": 2.8801612854003906
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "source_id": "6aef9d1bd01532966472ea1d6e2623afac6cba7ac21d5d6ffb66f25792421557",
+  "complete": true,
+  "compile_calls_in_measurement": 0,
+  "setup_calls_in_measurement": 0,
+  "rows": [
+    {
+      "id": "groth16_new_range",
+      "constraints": 2501,
+      "compile_ms": 21.294373,
+      "setup_ms": 208.549321,
+      "pk_bytes": 519391,
+      "vk_bytes": 524,
+      "ccs_bytes": 185109,
+      "prove": {
+        "n": 60,
+        "mean_ms": 16.3908412,
+        "median_ms": 16.5993105,
+        "p95_ms": 17.522351,
+        "min_ms": 14.632154,
+        "max_ms": 18.572558,
+        "stdev_ms": 0.8355708845774158
+      },
+      "verify": {
+        "n": 60,
+        "mean_ms": 0.8271127166666666,
+        "median_ms": 0.8141855,
+        "p95_ms": 0.9146668499999999,
+        "min_ms": 0.756388,
+        "max_ms": 0.975666,
+        "stdev_ms": 0.05453254324234001
+      },
+      "prove_blocks": [
+        {
+          "n": 20,
+          "mean_ms": 16.31046305,
+          "median_ms": 16.3760725,
+          "p95_ms": 17.572267850000003,
+          "min_ms": 14.632154,
+          "max_ms": 18.572558,
+          "stdev_ms": 1.033965097945639
+        },
+        {
+          "n": 20,
+          "mean_ms": 16.43714585,
+          "median_ms": 16.555601000000003,
+          "p95_ms": 17.355213950000003,
+          "min_ms": 14.854679,
+          "max_ms": 17.847294,
+          "stdev_ms": 0.7687164692657138
+        },
+        {
+          "n": 20,
+          "mean_ms": 16.4249147,
+          "median_ms": 16.62346,
+          "p95_ms": 17.3660703,
+          "min_ms": 15.372485,
+          "max_ms": 17.574221,
+          "stdev_ms": 0.7055069182367424
+        }
+      ]
+    },
+    {
+      "id": "groth16_new_subset",
+      "constraints": 2047,
+      "compile_ms": 25.666717,
+      "setup_ms": 206.734676,
+      "pk_bytes": 381851,
+      "vk_bytes": 524,
+      "ccs_bytes": 176301,
+      "prove": {
+        "n": 60,
+        "mean_ms": 13.17266605,
+        "median_ms": 13.061841,
+        "p95_ms": 13.866850599999998,
+        "min_ms": 12.260098,
+        "max_ms": 14.882545,
+        "stdev_ms": 0.4791169362651629
+      },
+      "verify": {
+        "n": 60,
+        "mean_ms": 0.85931235,
+        "median_ms": 0.836175,
+        "p95_ms": 0.9952448,
+        "min_ms": 0.757787,
+        "max_ms": 1.223571,
+        "stdev_ms": 0.07970377598350009
+      },
+      "prove_blocks": [
+        {
+          "n": 20,
+          "mean_ms": 13.26642745,
+          "median_ms": 13.1517225,
+          "p95_ms": 13.8564063,
+          "min_ms": 12.704151,
+          "max_ms": 14.882545,
+          "stdev_ms": 0.49059557193052566
+        },
+        {
+          "n": 20,
+          "mean_ms": 13.2219063,
+          "median_ms": 13.169203,
+          "p95_ms": 13.8668506,
+          "min_ms": 12.260098,
+          "max_ms": 14.184162,
+          "stdev_ms": 0.5272059078994809
+        },
+        {
+          "n": 20,
+          "mean_ms": 13.0296644,
+          "median_ms": 12.9756735,
+          "p95_ms": 13.670190600000002,
+          "min_ms": 12.445726,
+          "max_ms": 14.228479,
+          "stdev_ms": 0.40107435899218163
+        }
+      ]
+    },
+    {
+      "id": "groth16_new_substr",
+      "constraints": 2119,
+      "compile_ms": 28.339187,
+      "setup_ms": 239.68372,
+      "pk_bytes": 451327,
+      "vk_bytes": 492,
+      "ccs_bytes": 178160,
+      "prove": {
+        "n": 60,
+        "mean_ms": 16.57292066666667,
+        "median_ms": 16.763603500000002,
+        "p95_ms": 17.6735776,
+        "min_ms": 14.536852,
+        "max_ms": 18.536472,
+        "stdev_ms": 0.8817602068626885
+      },
+      "verify": {
+        "n": 60,
+        "mean_ms": 0.8434727166666667,
+        "median_ms": 0.8160155,
+        "p95_ms": 0.9833535499999999,
+        "min_ms": 0.7586,
+        "max_ms": 1.06118,
+        "stdev_ms": 0.07605313777970439
+      },
+      "prove_blocks": [
+        {
+          "n": 20,
+          "mean_ms": 16.5978565,
+          "median_ms": 16.7907425,
+          "p95_ms": 17.7055545,
+          "min_ms": 14.650062,
+          "max_ms": 18.536472,
+          "stdev_ms": 1.006964752924116
+        },
+        {
+          "n": 20,
+          "mean_ms": 16.4001969,
+          "median_ms": 16.6217415,
+          "p95_ms": 17.4421386,
+          "min_ms": 14.536852,
+          "max_ms": 17.896934,
+          "stdev_ms": 0.8612467707357934
+        },
+        {
+          "n": 20,
+          "mean_ms": 16.720708600000002,
+          "median_ms": 16.911445999999998,
+          "p95_ms": 17.5300231,
+          "min_ms": 15.233416,
+          "max_ms": 18.308854,
+          "stdev_ms": 0.7768992026045052
+        }
+      ]
+    },
+    {
+      "id": "plonk_new_range",
+      "constraints": 4464,
+      "compile_ms": 5.07,
+      "setup_ms": 322.388784,
+      "pk_bytes": 558736,
+      "vk_bytes": 34344,
+      "ccs_bytes": 66312,
+      "prove": {
+        "n": 60,
+        "mean_ms": 102.37712551666667,
+        "median_ms": 102.08765,
+        "p95_ms": 105.60895885000001,
+        "min_ms": 99.125825,
+        "max_ms": 108.979246,
+        "stdev_ms": 1.8083494152037034
+      },
+      "verify": {
+        "n": 60,
+        "mean_ms": 1.5463797833333333,
+        "median_ms": 1.516928,
+        "p95_ms": 1.83522225,
+        "min_ms": 1.406929,
+        "max_ms": 1.887621,
+        "stdev_ms": 0.11754786506191117
+      },
+      "prove_blocks": [
+        {
+          "n": 20,
+          "mean_ms": 101.81486595,
+          "median_ms": 101.59382450000001,
+          "p95_ms": 105.66582575000001,
+          "min_ms": 99.872327,
+          "max_ms": 107.564244,
+          "stdev_ms": 1.8386942707861584
+        },
+        {
+          "n": 20,
+          "mean_ms": 102.3547082,
+          "median_ms": 102.33714549999999,
+          "p95_ms": 103.9159156,
+          "min_ms": 100.447498,
+          "max_ms": 104.5803,
+          "stdev_ms": 1.1592788364085653
+        },
+        {
+          "n": 20,
+          "mean_ms": 102.9618024,
+          "median_ms": 102.7810975,
+          "p95_ms": 106.554523,
+          "min_ms": 99.125825,
+          "max_ms": 108.979246,
+          "stdev_ms": 2.1764053385684874
+        }
+      ]
+    },
+    {
+      "id": "plonk_new_subset",
+      "constraints": 3570,
+      "compile_ms": 4.484998,
+      "setup_ms": 235.749333,
+      "pk_bytes": 296592,
+      "vk_bytes": 34344,
+      "ccs_bytes": 58063,
+      "prove": {
+        "n": 60,
+        "mean_ms": 57.05182681666667,
+        "median_ms": 56.6590195,
+        "p95_ms": 60.3903227,
+        "min_ms": 55.302124,
+        "max_ms": 61.11511,
+        "stdev_ms": 1.2749941295050429
+      },
+      "verify": {
+        "n": 60,
+        "mean_ms": 1.4962437,
+        "median_ms": 1.4776004999999999,
+        "p95_ms": 1.62141795,
+        "min_ms": 1.406624,
+        "max_ms": 1.642523,
+        "stdev_ms": 0.0558539683488582
+      },
+      "prove_blocks": [
+        {
+          "n": 20,
+          "mean_ms": 56.88478115,
+          "median_ms": 56.686057500000004,
+          "p95_ms": 59.200400200000004,
+          "min_ms": 55.302124,
+          "max_ms": 60.564205,
+          "stdev_ms": 1.2286414656673394
+        },
+        {
+          "n": 20,
+          "mean_ms": 57.0788288,
+          "median_ms": 56.582696,
+          "p95_ms": 60.41786795,
+          "min_ms": 55.964362,
+          "max_ms": 61.11511,
+          "stdev_ms": 1.34863188334481
+        },
+        {
+          "n": 20,
+          "mean_ms": 57.1918705,
+          "median_ms": 56.6985185,
+          "p95_ms": 60.03785925,
+          "min_ms": 55.945953,
+          "max_ms": 60.869836,
+          "stdev_ms": 1.2918182113720866
+        }
+      ]
+    },
+    {
+      "id": "plonk_new_substr",
+      "constraints": 3649,
+      "compile_ms": 6.313265,
+      "setup_ms": 65.90547,
+      "pk_bytes": 296592,
+      "vk_bytes": 34344,
+      "ccs_bytes": 59772,
+      "prove": {
+        "n": 60,
+        "mean_ms": 57.171780633333334,
+        "median_ms": 56.8832065,
+        "p95_ms": 59.4207305,
+        "min_ms": 55.764298,
+        "max_ms": 60.751968,
+        "stdev_ms": 1.1118811803705473
+      },
+      "verify": {
+        "n": 60,
+        "mean_ms": 1.5277227333333334,
+        "median_ms": 1.497532,
+        "p95_ms": 1.77241885,
+        "min_ms": 1.398286,
+        "max_ms": 1.907667,
+        "stdev_ms": 0.09944714525116169
+      },
+      "prove_blocks": [
+        {
+          "n": 20,
+          "mean_ms": 56.98745985,
+          "median_ms": 56.820808,
+          "p95_ms": 58.68447935,
+          "min_ms": 55.764298,
+          "max_ms": 60.379172,
+          "stdev_ms": 1.0776347772584014
+        },
+        {
+          "n": 20,
+          "mean_ms": 57.22529075,
+          "median_ms": 56.864281500000004,
+          "p95_ms": 59.4207305,
+          "min_ms": 55.780286,
+          "max_ms": 59.817403,
+          "stdev_ms": 1.1590280912174868
+        },
+        {
+          "n": 20,
+          "mean_ms": 57.3025913,
+          "median_ms": 57.087306999999996,
+          "p95_ms": 58.4733588,
+          "min_ms": 55.784488,
+          "max_ms": 60.751968,
+          "stdev_ms": 1.1302844018614862
+        }
+      ]
+    }
+  ],
+  "comparisons": [],
+  "aggregation_scope": "All 60 timed samples per configuration from three separate processes, each with 3 warmups and 20 timed samples. Mean and sample SD pooled from individual samples; no filtering.",
+  "preparation_statistics_scope": "Historical compile/setup metadata inherited from frozen preparation, not remeasured."
+}

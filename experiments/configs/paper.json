@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "inputs": {
+    "ch": "../../data/paper/ch/summary.json",
+    "ro": "../../data/paper/ro/summary.json",
+    "records": "../../data/paper/records/scaling-summary.json",
+    "fields": "../../data/paper/fields/field-summary.json",
+    "settlement": "../../data/paper/settlement/plot-data-measured.json"
+  },
+  "axes": {
+    "ch-proof-generation": {
+      "constraints": 5,
+      "time": 195,
+      "constraints_step": 2,
+      "time_step": 50
+    },
+    "ro-proof-generation": {
+      "constraints": 22,
+      "time": 500,
+      "constraints_step": 5,
+      "time_step": 100
+    },
+    "ved-subset-scaling": {
+      "time": 285
+    },
+    "ved-field-scaling": {
+      "time": 70
+    },
+    "normal-transaction-gas": {
+      "ymin": 0.4,
+      "ymax": 500
+    }
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "schema": {
+    "Config": {
+      "schema": 1,
+      "field_depth": 5,
+      "record_depth": 1,
+      "attribute_depth": 0,
+      "aggregate_depth": 0,
+      "d_max": 7
+    },
+    "Fields": [
+      {
+        "kind": 1,
+        "id": 1,
+        "position": 0,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 2,
+        "position": 1,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 3,
+        "position": 2,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 4,
+        "position": 3,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 5,
+        "position": 4,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 6,
+        "position": 5,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 7,
+        "position": 6,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 8,
+        "position": 7,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 9,
+        "position": 8,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 10,
+        "position": 9,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 11,
+        "position": 10,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 12,
+        "position": 11,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 13,
+        "position": 12,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 14,
+        "position": 13,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 15,
+        "position": 14,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 16,
+        "position": 15,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 17,
+        "position": 16,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 18,
+        "position": 17,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 19,
+        "position": 18,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 20,
+        "position": 19,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 21,
+        "position": 20,
+        "type": 1
+      },
+      {
+        "kind": 1,
+        "id": 22,
+        "position": 21,
+        "type": 1
+      }
+    ],
+    "Attributes": [
+      {
+        "kind": 2,
+        "id": 101,
+        "position": 0,
+        "type": 2,
+        "max_bytes": 4
+      }
+    ]
+  },
+  "datasets": [
+    {
+      "ID": 1,
+      "Attributes": [
+        {
+          "Bytes": "RVY="
+        }
+      ],
+      "Records": [
+        {
+          "ID": 1,
+          "Values": [
+            {
+              "Number": 0
+            },
+            {
+              "Number": 1
+            },
+            {
+              "Number": 2
+            },
+            {
+              "Number": 3
+            },
+            {
+              "Number": 123456789000
+            },
+            {
+              "Number": -123456789000
+            },
+            {
+              "Number": 3000000000000000
+            },
+            {
+              "Number": 7
+            },
+            {
+              "Number": 8
+            },
+            {
+              "Number": 9
+            },
+            {
+              "Number": 10
+            },
+            {
+              "Number": 11
+            },
+            {
+              "Number": 12
+            },
+            {
+              "Number": 13
+            },
+            {
+              "Number": 14
+            },
+            {
+              "Number": 15
+            },
+            {
+              "Number": 16
+            },
+            {
+              "Number": 17
+            },
+            {
+              "Number": 18
+            },
+            {
+              "Number": 19
+            },
+            {
+              "Number": 20
+            },
+            {
+              "Number": 21
+            }
+          ]
+        },
+        {
+          "ID": 2,
+          "Values": [
+            {
+              "Number": 1
+            },
+            {
+              "Number": 2
+            },
+            {
+              "Number": 3
+            },
+            {
+              "Number": 4
+            },
+            {
+              "Number": 123457789000
+            },
+            {
+              "Number": -123457789000
+            },
+            {
+              "Number": 3100000000000000
+            },
+            {
+              "Number": 8
+            },
+            {
+              "Number": 9
+            },
+            {
+              "Number": 10
+            },
+            {
+              "Number": 11
+            },
+            {
+              "Number": 12
+            },
+            {
+              "Number": 13
+            },
+            {
+              "Number": 14
+            },
+            {
+              "Number": 15
+            },
+            {
+              "Number": 16
+            },
+            {
+              "Number": 17
+            },
+            {
+              "Number": 18
+            },
+            {
+              "Number": 19
+            },
+            {
+              "Number": 20
+            },
+            {
+              "Number": 21
+            },
+            {
+              "Number": 22
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

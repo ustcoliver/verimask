@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "complete": true,
+  "settings": {
+    "records": 100000,
+    "repeats": 3,
+    "physical_cores": 48,
+    "logical_cpus": 96,
+    "gpu_count": 1,
+    "gpu_model": "NVIDIA RTX 4090",
+    "backend": "groth16",
+    "ch_per_record": 4,
+    "ro_per_record": 1,
+    "proofs_per_repeat": 500000,
+    "request_record_limit": 1024,
+    "candidate_roots": 13,
+    "max_imt_depth": 32,
+    "policy": "gpu1-shared-ro-1t",
+    "gpu_ro_workers": 8,
+    "gpu_ro_threads_per_worker": 2,
+    "cpu_ch_threads_per_worker": 1,
+    "request": {
+      "vehicle_types": [
+        "PHEV",
+        "EV"
+      ],
+      "speed_kmh_inclusive": [
+        20,
+        80
+      ],
+      "plaintext_outputs": [
+        "vehicle type",
+        "speed"
+      ],
+      "masked_outputs": [
+        "latitude",
+        "longitude"
+      ],
+      "coordinate_scale": 10000000000,
+      "coordinate_quantum": 1000000,
+      "coordinate_decimal_places": 4,
+      "coordinate_rounding": "floor"
+    }
+  },
+  "statistics": {
+    "generation_seconds": {
+      "n": 3,
+      "mean": 2008.969276332,
+      "sample_sd": 0.4558788916509091,
+      "min": 2008.529551615,
+      "max": 2009.439752325
+    },
+    "verification_seconds": {
+      "n": 3,
+      "mean": 38.44163520867005,
+      "sample_sd": 1.4940210459870482,
+      "min": 36.80674073798582,
+      "max": 39.73598803021014
+    },
+    "cpu_utilization_percent": {
+      "n": 3,
+      "mean": 91.43512685161458,
+      "sample_sd": 0.02156338532948498,
+      "min": 91.41067368840439,
+      "max": 91.45141689155335
+    },
+    "loading_seconds": {
+      "n": 3,
+      "mean": 14.2419739329877,
+      "sample_sd": 0.6313577076902113,
+      "min": 13.618816920090467,
+      "max": 14.88122462015599
+    },
+    "export_and_transition_seconds": {
+      "n": 3,
+      "mean": 300.03786355266664,
+      "sample_sd": 4.89602462874933,
+      "min": 295.683801095,
+      "max": 305.337820053
+    },
+    "generation_peak_rss_gib_sampled": {
+      "n": 3,
+      "mean": 28.608126322428387,
+      "sample_sd": 0.031684120056542885,
+      "min": 28.57324981689453,
+      "max": 28.635135650634766
+    }
+  },
+  "records_per_second": 49.77676920106075,
+  "proofs_per_second": 248.88384600530375,
+  "total_measured_proofs": 1500000,
+  "throughput_method": "Records or proofs per repeat divided by mean generation wall time.",
+  "scope": "proof generation after input/key loading and warmup; preparation, loading, independent verification, export, signatures, communication and on-chain steps are outside generation_wall_seconds; shared RO input reads/decoding and queue claims during generation are included"
+}

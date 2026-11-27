@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "measurement_kind": "adapted and delivery-binding-corrected implementation",
+  "measurement_date": "2026-11-06",
+  "upstream_repository": "https://github.com/jason11489/zkMarket_code",
+  "upstream_commit": "1a3ff8e5fb7c8d1248105ac260dc541f1d308354",
+  "repeat_count": 3,
+  "purchases_per_repeat": 100,
+  "payload_bytes": 960,
+  "actual_tree_depth": 32,
+  "generate_constraints": 12882,
+  "accept_constraints": 24575,
+  "measured_operations": [
+    "generateTrade",
+    "acceptTrade"
+  ],
+  "excluded_operations": [
+    "deployment",
+    "data registration",
+    "funding",
+    "redemption"
+  ],
+  "adaptations": [
+    "AcceptTrade binds its symmetric key to the ElGamal plaintext x-coordinate",
+    "Reconstructed registration, funding and redemption interfaces"
+  ],
+  "source_receipt_files": [
+    {
+      "repeat": 1,
+      "sha256": "79cb46c2661cb4bf15143cc12b3dac2def1bf9d16459baaffa9b339458969640",
+      "bytes": 1013410
+    },
+    {
+      "repeat": 2,
+      "sha256": "056c5345e874dc9d6c1d2d0b92a319867aafad17a8feb91836f0b39873bb7868",
+      "bytes": 1013410
+    },
+    {
+      "repeat": 3,
+      "sha256": "04be22d1229a3ea05fc88fdbd8bdfa86c2df55ad14cf7c6680094852509600e0",
+      "bytes": 1013410
+    }
+  ],
+  "prior_literature_estimate": {
+    "file": "plot-data.json",
+    "per_purchase_gas": 3375665,
+    "used_by_current_default": false
+  },
+  "source_sha256": {
+    "binding_before": "d758649b11b9ce100c39803e2ddbb2c474a2e8f02d927d9579a19e02bc730f46",
+    "binding_after": "8ba1b7ca5a98bc7775cc52c36311a1a9353de464e1349baa0e2e7d200b6b5e2e"
+  }
+}

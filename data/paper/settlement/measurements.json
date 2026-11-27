@@ -1,0 +1,632 @@
+[
+  {
+    "mode": "keccak256",
+    "N": 20,
+    "repeat": 1,
+    "total_gas": 546086,
+    "transactions": 6,
+    "operations": [
+      {
+        "label": "create session",
+        "gas": 315642,
+        "transaction_hash": "0xaeb59e43eaa6d31d4db74ae9bf550401ad2f7ca804285323643d07eb07695e48"
+      },
+      {
+        "label": "confirm session",
+        "gas": 38443,
+        "transaction_hash": "0xd7cc7f9e0a08f8abd0ebfc4f21e54f8f216363749c82ccf3be7339f1c34604bf"
+      },
+      {
+        "label": "record latest payment",
+        "gas": 43871,
+        "transaction_hash": "0x52f6e19c115965ffdeb6a1ec493a8782352bb8a9f29cc6c5df0ffae02c8f44aa"
+      },
+      {
+        "label": "start close",
+        "gas": 54004,
+        "transaction_hash": "0x6f4e3821c45a788e125452f465086c34d515449ac30b73beb68628e4d89da122"
+      },
+      {
+        "label": "finish close",
+        "gas": 65652,
+        "transaction_hash": "0xa0f355318bc7bf7d15b0400103fc7636abd62c0ebfbc54bcf519b50dd46daa5c"
+      },
+      {
+        "label": "withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x79dfaed96fdbb4fa188fe17c8a77ed1b84ab63403bccebcb5a05450735445625"
+      }
+    ],
+    "funds_verified": true,
+    "offchain_proofs_reexecuted": false,
+    "scope": "Reusable contract deployment and root registration excluded."
+  },
+  {
+    "mode": "keccak256",
+    "N": 20,
+    "repeat": 2,
+    "total_gas": 546014,
+    "transactions": 6,
+    "operations": [
+      {
+        "label": "create session",
+        "gas": 315654,
+        "transaction_hash": "0x3cda83960a07d01ffefeb2aebe8ebff45be8d0173136cb570184743f4851c07e"
+      },
+      {
+        "label": "confirm session",
+        "gas": 38431,
+        "transaction_hash": "0xe12c7cb19256d729053e4271b7252d1adcbdf29c4c36c938627cc3e93da99f65"
+      },
+      {
+        "label": "record latest payment",
+        "gas": 43847,
+        "transaction_hash": "0xee6df037c8c3b8c5d8f0c6be5c61b8a7eedb16fb663926d2d23a1da624bf4d81"
+      },
+      {
+        "label": "start close",
+        "gas": 53980,
+        "transaction_hash": "0xaebad61fc4e4f51c5d4fc716af76a1e0f47fc03346403f95622fcd19b79a1468"
+      },
+      {
+        "label": "finish close",
+        "gas": 65628,
+        "transaction_hash": "0x554e9b36efbc7415251c6e30f31ed0d8dc52f820099b8f4c342afea6d918c367"
+      },
+      {
+        "label": "withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0xc0234a8b6152d72507272847fa332a28d2191f5b9340b6a5e52452e6d8d59248"
+      }
+    ],
+    "funds_verified": true,
+    "offchain_proofs_reexecuted": false,
+    "scope": "Reusable contract deployment and root registration excluded."
+  },
+  {
+    "mode": "keccak256",
+    "N": 20,
+    "repeat": 3,
+    "total_gas": 546039,
+    "transactions": 6,
+    "operations": [
+      {
+        "label": "create session",
+        "gas": 315654,
+        "transaction_hash": "0x6ff514693eb05cd6ba085544c890e492cc8821370710ffad037f28012189ab62"
+      },
+      {
+        "label": "confirm session",
+        "gas": 38443,
+        "transaction_hash": "0xc98700e05cc3dd3c5b6aa6c86d14351e596cf841e60dde2827e10332ac60ab22"
+      },
+      {
+        "label": "record latest payment",
+        "gas": 43836,
+        "transaction_hash": "0x4aacf5f90c6d463537e7ee55d461c11b8db79361f69408e0025bb767665346e3"
+      },
+      {
+        "label": "start close",
+        "gas": 53992,
+        "transaction_hash": "0x95dfcaf52e48d67891dc555d3460b9ce9e31f7315befd8f4cc0473969efb4744"
+      },
+      {
+        "label": "finish close",
+        "gas": 65640,
+        "transaction_hash": "0x98f7877d4f4ff78e84789225875c783b4da9da3f6ebdd2990fe9c27aaf8fb0f0"
+      },
+      {
+        "label": "withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x6478609a0c6a99298251c1111f79958b24c4be48b997e3144499013ab5f426dc"
+      }
+    ],
+    "funds_verified": true,
+    "offchain_proofs_reexecuted": false,
+    "scope": "Reusable contract deployment and root registration excluded."
+  },
+  {
+    "mode": "keccak256",
+    "N": 40,
+    "repeat": 1,
+    "total_gas": 548254,
+    "transactions": 6,
+    "operations": [
+      {
+        "label": "create session",
+        "gas": 315678,
+        "transaction_hash": "0xd82347f08b07487ea600ad0c040b453e7a68d4a8f91406a6348574ca9928a464"
+      },
+      {
+        "label": "confirm session",
+        "gas": 38455,
+        "transaction_hash": "0x717d70fd6517f354f8679a67836702d48d3bcee002d3fd1d871c63b6340f34f8"
+      },
+      {
+        "label": "record latest payment",
+        "gas": 45991,
+        "transaction_hash": "0x0810f2d7ec35f8bf77ee60adae1ba4e1dc821f0d137ec2cd5967461a53fd4d93"
+      },
+      {
+        "label": "start close",
+        "gas": 54004,
+        "transaction_hash": "0x3d512043433b75ca8d5f356e91030e242296aafe6c53396799eff7aff9b423e4"
+      },
+      {
+        "label": "finish close",
+        "gas": 65652,
+        "transaction_hash": "0x8c476923d0eebac48f599b20c77f1bc6c75ec5674cb38ec846b6e32100e15e9f"
+      },
+      {
+        "label": "withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x713a0c4c9f37997287dba955e9d01c27b14b3b022c7be1264a787d8f89cda3ae"
+      }
+    ],
+    "funds_verified": true,
+    "offchain_proofs_reexecuted": false,
+    "scope": "Reusable contract deployment and root registration excluded."
+  },
+  {
+    "mode": "keccak256",
+    "N": 40,
+    "repeat": 2,
+    "total_gas": 548219,
+    "transactions": 6,
+    "operations": [
+      {
+        "label": "create session",
+        "gas": 315678,
+        "transaction_hash": "0x3f4f51fc8d6c468ee895889d5314d8932d30aa87582c549002c2727184605064"
+      },
+      {
+        "label": "confirm session",
+        "gas": 38455,
+        "transaction_hash": "0x510a320c79fa393a97ad6a39d27127cb64102a8c51bdb6ea22e4340444e50c7f"
+      },
+      {
+        "label": "record latest payment",
+        "gas": 45956,
+        "transaction_hash": "0x419fe4d3e246b67f730e4ed19f0e9402512d153558692a833a75573f87c6bc78"
+      },
+      {
+        "label": "start close",
+        "gas": 54004,
+        "transaction_hash": "0x82d75df02c516c4705791bbd53169730365fe0b1d21b7c6f25e5d2669f40fb3a"
+      },
+      {
+        "label": "finish close",
+        "gas": 65652,
+        "transaction_hash": "0x051c641828d4bb207fcefbeea4c18a33a4c12534bc6f13eac1f1f3815af4ad41"
+      },
+      {
+        "label": "withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x5597107ee5ee2a2d6b1874222ed958e786bf5c79196543c99f83c8ee2e7e850b"
+      }
+    ],
+    "funds_verified": true,
+    "offchain_proofs_reexecuted": false,
+    "scope": "Reusable contract deployment and root registration excluded."
+  },
+  {
+    "mode": "keccak256",
+    "N": 40,
+    "repeat": 3,
+    "total_gas": 548206,
+    "transactions": 6,
+    "operations": [
+      {
+        "label": "create session",
+        "gas": 315642,
+        "transaction_hash": "0x9405d51b2dc9b5c06891731f1d4a7ccee1c75fb6bb583ea2cdb3fd9dddbb9794"
+      },
+      {
+        "label": "confirm session",
+        "gas": 38455,
+        "transaction_hash": "0xad0fe4c0a325ba9c1f725bd67923d114de9a6166d1a95015ae558c1e696826a6"
+      },
+      {
+        "label": "record latest payment",
+        "gas": 45979,
+        "transaction_hash": "0xf7a18ef7baa4eb4b12cc1452eab88d73fadb160312b580022bf5f0a1b7670eae"
+      },
+      {
+        "label": "start close",
+        "gas": 54004,
+        "transaction_hash": "0x8f1f9566d04d71b10febaac923be99fec4ea51a4a7ac1644152f9ef3c1e08685"
+      },
+      {
+        "label": "finish close",
+        "gas": 65652,
+        "transaction_hash": "0x58e43a78f02fe8406d59716569d7a9cc80a1812f90cd59ccb0fbd078b221e104"
+      },
+      {
+        "label": "withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x2a1362188d21322cafccd45671dda7386ec013376c9d56abfbf16f52b7a19a15"
+      }
+    ],
+    "funds_verified": true,
+    "offchain_proofs_reexecuted": false,
+    "scope": "Reusable contract deployment and root registration excluded."
+  },
+  {
+    "mode": "keccak256",
+    "N": 60,
+    "repeat": 1,
+    "total_gas": 550302,
+    "transactions": 6,
+    "operations": [
+      {
+        "label": "create session",
+        "gas": 315666,
+        "transaction_hash": "0xb352592134d232ac33e34113f628bfd05648cffa267a2313a1514d0f17930839"
+      },
+      {
+        "label": "confirm session",
+        "gas": 38443,
+        "transaction_hash": "0x53204004f6f6dd31a16a3ff913857b319a9e48f93e7d88839bdbe59bda6e5e53"
+      },
+      {
+        "label": "record latest payment",
+        "gas": 48087,
+        "transaction_hash": "0xec4924088fb67c8492ca130439ad801271b5f9e574e051ef97a824c1a2592615"
+      },
+      {
+        "label": "start close",
+        "gas": 53992,
+        "transaction_hash": "0x904d71bbcfc2617d1651f8eb729ff1cad63cdf03c1d44396d2abdb02cf1f2869"
+      },
+      {
+        "label": "finish close",
+        "gas": 65640,
+        "transaction_hash": "0x4480ee0ef366a0c7e1f2b4ec82ff96a92b192a000d8c85824f0827d3f5f85cb0"
+      },
+      {
+        "label": "withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x56c5bc5e4d549df95ecef6ee7bdac60b5c311d4c5af6c82b8760c58358c50d26"
+      }
+    ],
+    "funds_verified": true,
+    "offchain_proofs_reexecuted": false,
+    "scope": "Reusable contract deployment and root registration excluded."
+  },
+  {
+    "mode": "keccak256",
+    "N": 60,
+    "repeat": 2,
+    "total_gas": 550327,
+    "transactions": 6,
+    "operations": [
+      {
+        "label": "create session",
+        "gas": 315654,
+        "transaction_hash": "0x5a0873a4076af6d2b329ccdd09dc0ea251d27b0da783c217d2d6a34231c7ee69"
+      },
+      {
+        "label": "confirm session",
+        "gas": 38455,
+        "transaction_hash": "0xf0de82dee17488fd4bc0861c1fe56acbd97fbb0f4ac51a2821be67d10bcaf451"
+      },
+      {
+        "label": "record latest payment",
+        "gas": 48088,
+        "transaction_hash": "0x6828725c45326d3fc8c34ce036424ece2459e3acc92da49e24f6e5b44fe1b386"
+      },
+      {
+        "label": "start close",
+        "gas": 54004,
+        "transaction_hash": "0x6e03c7549fe9a0b0ffd5b1accefae718ab27c070636a9d88fbadcf873f4265ce"
+      },
+      {
+        "label": "finish close",
+        "gas": 65652,
+        "transaction_hash": "0x191684c4b19539644f303d678fa6b0941a218f0bbd001e048aadcfc3dd137f50"
+      },
+      {
+        "label": "withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x388495b29b255476faeea79d8830a27d0f97b0f227fd74d739d25a2fbfad7089"
+      }
+    ],
+    "funds_verified": true,
+    "offchain_proofs_reexecuted": false,
+    "scope": "Reusable contract deployment and root registration excluded."
+  },
+  {
+    "mode": "keccak256",
+    "N": 60,
+    "repeat": 3,
+    "total_gas": 550315,
+    "transactions": 6,
+    "operations": [
+      {
+        "label": "create session",
+        "gas": 315654,
+        "transaction_hash": "0x43195721b9c1bcbb6336b1646c146c203e404d9a8e3f65a74a4bed7d435ff80b"
+      },
+      {
+        "label": "confirm session",
+        "gas": 38455,
+        "transaction_hash": "0x6640c647ac5356eb3276dd838bb5ff237e728876ae7d0acecd8c6a186a24e219"
+      },
+      {
+        "label": "record latest payment",
+        "gas": 48076,
+        "transaction_hash": "0xf44910e4116cdfa5f29e02b0df69899d772cb0ce2f740fa68cdb0645aadcee36"
+      },
+      {
+        "label": "start close",
+        "gas": 54004,
+        "transaction_hash": "0x6051a5ff5752afb79d2b483a8be19a197e6be3604a76afe85e2bb682c80fd878"
+      },
+      {
+        "label": "finish close",
+        "gas": 65652,
+        "transaction_hash": "0x81207240aeae051b7e973fdd80389da856f3b09a48a1e43b18f7bbed4609f47f"
+      },
+      {
+        "label": "withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0x9035a285da78115aff0e5eedbfa09d726425cc780773b8416fce5ce5cda036bd"
+      }
+    ],
+    "funds_verified": true,
+    "offchain_proofs_reexecuted": false,
+    "scope": "Reusable contract deployment and root registration excluded."
+  },
+  {
+    "mode": "keccak256",
+    "N": 80,
+    "repeat": 1,
+    "total_gas": 552458,
+    "transactions": 6,
+    "operations": [
+      {
+        "label": "create session",
+        "gas": 315642,
+        "transaction_hash": "0x322dfc2af3b43bb3c69c6bfc0d0461789349ed87f3f1bf09a1e5554df82e69d9"
+      },
+      {
+        "label": "confirm session",
+        "gas": 38455,
+        "transaction_hash": "0x002a26cbe65b42b528aa38726833b3d2913d491c01c4fae1e0fa09fe26228a1d"
+      },
+      {
+        "label": "record latest payment",
+        "gas": 50231,
+        "transaction_hash": "0xf48040a853f3fc66af94006bac5022c3e162d7265bcd704639e205d397b86e75"
+      },
+      {
+        "label": "start close",
+        "gas": 54004,
+        "transaction_hash": "0x31951f3601b487b57aa44c17165186b2c9deb311ecc1d67c683d4fc7dbe3f183"
+      },
+      {
+        "label": "finish close",
+        "gas": 65652,
+        "transaction_hash": "0x5c3c477c54491a2feb1714d21e6188320b867ca3133d346a59187d336824c927"
+      },
+      {
+        "label": "withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0xaffb414d53d0c0359251b25d4b2610365d7991c6948d38b1cef57f5859851bac"
+      }
+    ],
+    "funds_verified": true,
+    "offchain_proofs_reexecuted": false,
+    "scope": "Reusable contract deployment and root registration excluded."
+  },
+  {
+    "mode": "keccak256",
+    "N": 80,
+    "repeat": 2,
+    "total_gas": 552458,
+    "transactions": 6,
+    "operations": [
+      {
+        "label": "create session",
+        "gas": 315642,
+        "transaction_hash": "0x6e97c3da2f8300ab5b3e9e39ab339dee47e3c94b047bf1cc9bbcd0d357260027"
+      },
+      {
+        "label": "confirm session",
+        "gas": 38455,
+        "transaction_hash": "0xb273ff6bb04f53d40417db64deabb87e93e3d577a6cdeb922b25a6a0b1ecf6b5"
+      },
+      {
+        "label": "record latest payment",
+        "gas": 50231,
+        "transaction_hash": "0x27e7d6585cd38b4ca2cbc87f6eb270e9e200785cd196c169611a1d1de3354f0e"
+      },
+      {
+        "label": "start close",
+        "gas": 54004,
+        "transaction_hash": "0x11db541b06219a6ea96e19d30db8763e81afc9f3afbb298a6cdfecc9086d5645"
+      },
+      {
+        "label": "finish close",
+        "gas": 65652,
+        "transaction_hash": "0x315ddb2f9098c897c30b994dfef5d32abfc35f09c25385b7fc3a3ea78b76b6e0"
+      },
+      {
+        "label": "withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0xaffb414d53d0c0359251b25d4b2610365d7991c6948d38b1cef57f5859851bac"
+      }
+    ],
+    "funds_verified": true,
+    "offchain_proofs_reexecuted": false,
+    "scope": "Reusable contract deployment and root registration excluded."
+  },
+  {
+    "mode": "keccak256",
+    "N": 80,
+    "repeat": 3,
+    "total_gas": 552470,
+    "transactions": 6,
+    "operations": [
+      {
+        "label": "create session",
+        "gas": 315666,
+        "transaction_hash": "0xbe8ee5d02269143e8585ce44ef6f8527c5ea4912469367c890873a7faa344841"
+      },
+      {
+        "label": "confirm session",
+        "gas": 38455,
+        "transaction_hash": "0xd380d0920ff52f7f569bc2da1637cc967bcb2038aa3e22c47b89a183a8ef5499"
+      },
+      {
+        "label": "record latest payment",
+        "gas": 50219,
+        "transaction_hash": "0x7ea89b0fd4444bd7f0b88fc25678baae6714293e361a94755b6a7420e1c0531a"
+      },
+      {
+        "label": "start close",
+        "gas": 54004,
+        "transaction_hash": "0x69aec66dd3315f64e4405d55a54fbaf4ec5869b8baa777cdc57066289aa4ce5a"
+      },
+      {
+        "label": "finish close",
+        "gas": 65652,
+        "transaction_hash": "0xf134c9d59414f9c42352574b339b0d33c10cf7e8e856b3646f4aa12c0be13411"
+      },
+      {
+        "label": "withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0xcf25ff7038fddeaf1ca5043f8fd0ae6b3e1cf347807a3d1cdd1793a566e62605"
+      }
+    ],
+    "funds_verified": true,
+    "offchain_proofs_reexecuted": false,
+    "scope": "Reusable contract deployment and root registration excluded."
+  },
+  {
+    "mode": "keccak256",
+    "N": 100,
+    "repeat": 1,
+    "total_gas": 554579,
+    "transactions": 6,
+    "operations": [
+      {
+        "label": "create session",
+        "gas": 315678,
+        "transaction_hash": "0x97dc90d285425e0f55b220c8ef6a0695f59f0f6caa42059cb3242bc76511b188"
+      },
+      {
+        "label": "confirm session",
+        "gas": 38455,
+        "transaction_hash": "0x267f29458daaf9f6b5b63fdbe6c3e636ee8d426190ce041e91a473859101b139"
+      },
+      {
+        "label": "record latest payment",
+        "gas": 52316,
+        "transaction_hash": "0x6a1769983243be94939ac6f7c52806905cb01d8bf01381259b241ab6088f8a3a"
+      },
+      {
+        "label": "start close",
+        "gas": 54004,
+        "transaction_hash": "0x7a8b271bad1f9fb32f19c30b43a4eb69589647c691dc61a7a59e24052c33c346"
+      },
+      {
+        "label": "finish close",
+        "gas": 65652,
+        "transaction_hash": "0x6efdc0279ca7ac3338682670236f42bbd04c449243dcc42b90c05e223ce55db5"
+      },
+      {
+        "label": "withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0xb5a8449f8012980582bc98fe82b46c5916b414ac21f36c3ddb351e9300baf461"
+      }
+    ],
+    "funds_verified": true,
+    "offchain_proofs_reexecuted": false,
+    "scope": "Reusable contract deployment and root registration excluded."
+  },
+  {
+    "mode": "keccak256",
+    "N": 100,
+    "repeat": 2,
+    "total_gas": 554602,
+    "transactions": 6,
+    "operations": [
+      {
+        "label": "create session",
+        "gas": 315678,
+        "transaction_hash": "0xe6e878a13b0fd0fcaf3484d98e4fe793458b8d03b0a7a63307b95ed49737fb95"
+      },
+      {
+        "label": "confirm session",
+        "gas": 38455,
+        "transaction_hash": "0xde887134d03891e60eaeeb6d42a5b20fdcbf050860fa1f8f0338298b8c22b9d4"
+      },
+      {
+        "label": "record latest payment",
+        "gas": 52339,
+        "transaction_hash": "0xa7a8b3da13f8873c9fa88cda5651a811d2f3edceb2b2b31808f9f920ef6bd194"
+      },
+      {
+        "label": "start close",
+        "gas": 54004,
+        "transaction_hash": "0x0731d6c506df159dab6ce0efa5aa0ae19f828cec50a8a06ec0223c4b5ffd3d9a"
+      },
+      {
+        "label": "finish close",
+        "gas": 65652,
+        "transaction_hash": "0xf94cfcf2d11c0e0892b32f608d0aecad304f3de8f08babf142827f77a93b26c4"
+      },
+      {
+        "label": "withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0xa93d88cada5bc360899509b529a270bd39b78449661d11eb5a647943ffe602c3"
+      }
+    ],
+    "funds_verified": true,
+    "offchain_proofs_reexecuted": false,
+    "scope": "Reusable contract deployment and root registration excluded."
+  },
+  {
+    "mode": "keccak256",
+    "N": 100,
+    "repeat": 3,
+    "total_gas": 554590,
+    "transactions": 6,
+    "operations": [
+      {
+        "label": "create session",
+        "gas": 315654,
+        "transaction_hash": "0xe2586b2a8cc206102d22ecb9dee4e7d1544c97d018890d5ebbce2b5b76d8c9fe"
+      },
+      {
+        "label": "confirm session",
+        "gas": 38455,
+        "transaction_hash": "0x7659e6176934bfffb1b12e140b5b440663f0bce5e36b79e31ac587aaf0bd4a84"
+      },
+      {
+        "label": "record latest payment",
+        "gas": 52351,
+        "transaction_hash": "0x3fe8bf6f94476fa3a7bcfd8ecc48fdb8963fc12d510bda658c3700f26ec09d6f"
+      },
+      {
+        "label": "start close",
+        "gas": 54004,
+        "transaction_hash": "0xbe6a03e67f08b6765ef746482d698d52758e7515949ea6b63c53d57b8ffa535c"
+      },
+      {
+        "label": "finish close",
+        "gas": 65652,
+        "transaction_hash": "0xd286e0b804430f05e5c86a5661e9c80d47547052584fbabf07ef5ceea5f29080"
+      },
+      {
+        "label": "withdraw owner",
+        "gas": 28474,
+        "transaction_hash": "0xd651cacfdf27206129583fc553b2d274b12846b69244d20d95efc8033255cca6"
+      }
+    ],
+    "funds_verified": true,
+    "offchain_proofs_reexecuted": false,
+    "scope": "Reusable contract deployment and root registration excluded."
+  }
+]

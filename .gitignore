@@ -1,0 +1,24 @@
+# Local toolchains and runtime state
+.tools/
+.venv/
+results/
+output/
+cache/
+__pycache__/
+*.py[cod]
+
+# Foundry build output
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+
+# Private runtime configuration
+.env
+.env.*
+!.env.example
+
+# Editor state
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

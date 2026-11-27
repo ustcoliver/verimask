@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "export_date": "2026-11-16",
+  "measurement_started_utc": "2026-11-08T03:16:14.956561+00:00",
+  "measurement_finished_utc": "2026-11-08T05:23:39.635920+00:00",
+  "manuscript_sha256": "37214bc6f1feafec8135ab0c674acd8c7813d86bdb55fa119637292b6233af0f",
+  "campaign": {
+    "complete": true,
+    "mode": "gpu",
+    "policy": "gpu1-shared-ro-1t",
+    "repeats": 3,
+    "runs": [
+      "gpu-r1",
+      "gpu-r2",
+      "gpu-r3"
+    ],
+    "failures": [],
+    "skipped": []
+  },
+  "selection": {
+    "records": 100000,
+    "unique_record_ids": 100000,
+    "unique_dataset_positions": 100000,
+    "sha256": "50a731f31855b3d9c2f66d4e4438cf6d520d1b3761867dc44f29e45ca0f9a005"
+  },
+  "recorded_acceptance": {
+    "accepted": true,
+    "campaign_complete": true,
+    "expected_modes": [
+      "gpu"
+    ],
+    "skipped_modes": [],
+    "successful_runs_by_mode": {
+      "gpu": 3
+    },
+    "requested_repeats": 3,
+    "failures": 0,
+    "runs": 3
+  },
+  "retained_evidence_audit": {
+    "files": 931,
+    "bytes": 1257514240,
+    "missing": [],
+    "bad": []
+  },
+  "retained_evidence_scope": "proof files are not rehashed; verifier outcomes and per-proof hashes are in worker metadata; representative CH/RO proofs are retained for accepted runs",
+  "sources": [
+    {
+      "id": "campaign-100k",
+      "bytes": 26358,
+      "sha256": "791223114a470ed8a320c11333f86dbab3056c65a0f2b89957381482f3b27d8b"
+    },
+    {
+      "id": "summary",
+      "bytes": 1014,
+      "sha256": "917227e8338585633046942873364cbda76a4350ccb76c4900e396e8cec0a4fe"
+    },
+    {
+      "id": "audit",
+      "bytes": 1038,
+      "sha256": "cc84576de1e0bc0aaa2ca273c7285250329828d1b11ccd212d1ad75d47caa162"
+    },
+    {
+      "id": "evidence-manifest",
+      "bytes": 149294,
+      "sha256": "d9577063c493dc38d568490cacbe840352afd4d6e8718bf01fdedeef965e8547"
+    }
+  ],
+  "source_artifacts": {
+    "driver/driver-manifest.json": {
+      "bytes": 1254,
+      "sha256": "abccbf35a35ae0175046b581f4bc284e31e69a3e327ef9ca7e5e73b715b26aa3"
+    },
+    "plans/m100000-100k-gpu-r1.json": {
+      "bytes": 494997,
+      "sha256": "6789ab0a9fca40844849d1e5a4a650c1c3e09344f691e7455751500f74b62d06"
+    },
+    "plans/m100000-100k-gpu-r2.json": {
+      "bytes": 494985,
+      "sha256": "33e62c0e53a64f7b9ac35bc85c1388cb850b7ccf8411a0e328a857132fc93ed2"
+    },
+    "plans/m100000-100k-gpu-r3.json": {
+      "bytes": 494990,
+      "sha256": "8c835be4226d5391e17e2d8f8f71eea2488db1bbad5085ad33c0b3929e520d62"
+    },
+    "selection.json": {
+      "bytes": 42061537,
+      "sha256": "50a731f31855b3d9c2f66d4e4438cf6d520d1b3761867dc44f29e45ca0f9a005"
+    },
+    "environment-before.json": {
+      "bytes": 7001,
+      "sha256": "566c8f9ed3b5cee82ed4007e753502fc2e1ddb9fd6192960d6f6602149c3a401"
+    },
+    "runs/gpu-r1/summary.json": {
+      "bytes": 6472,
+      "sha256": "7ba5561922188424ac97ed95bf289ae693d8664bdc1e698e5f57b4e366676e1f"
+    },
+    "runs/gpu-r1/configuration.json": {
+      "bytes": 34068465,
+      "sha256": "04959f5e43127c47cc9c7e07dc9b7d4a98909cd09fce9dd28c332e2a9e34c39f"
+    },
+    "runs/gpu-r1/environment.json": {
+      "bytes": 8123,
+      "sha256": "269ece7a4556a3752ff58c3613ff3cabf94f1bcc1a7b62d75a0823f13c64f3fb"
+    },
+    "runs/gpu-r1/verification.json": {
+      "bytes": 984,
+      "sha256": "c7cd824b73531d9290af9c2bf734549847f784c85824af040152713658958621"
+    },
+    "runs/gpu-r1/resource-collection-summary.json": {
+      "bytes": 415,
+      "sha256": "8b6377776d3aca65d1b9eaba203624df6b77a9f1bc8e7596afd15386677d1a34"
+    },
+    "runs/gpu-r1/run-acceptance.json": {
+      "bytes": 64777,
+      "sha256": "6af959a3f14b64f7c0c07dc575ac0d4d096c21bf522dc9f568c0b43d179ee5f4"
+    },
+    "runs/gpu-r1/cleanup-receipt.json": {
+      "bytes": 732,
+      "sha256": "5582f45aafb4670019019f7464f9ade6a66273dff3a6204595e239ac6b137c0a"
+    },
+    "runs/gpu-r1/ro-schedule.json": {
+      "bytes": 1856,
+      "sha256": "72d8bff0fe4da99cbcfc52a1e9962c5632503f21e91285501c1ff07b10bcd368"
+    },
+    "runs/gpu-r2/summary.json": {
+      "bytes": 6468,
+      "sha256": "07409fceb72e89085f70864f2050ed7ef5145ef8dbd5a84a5013ecc686893437"
+    },
+    "runs/gpu-r2/configuration.json": {
+      "bytes": 34068465,
+      "sha256": "04959f5e43127c47cc9c7e07dc9b7d4a98909cd09fce9dd28c332e2a9e34c39f"
+    },
+    "runs/gpu-r2/environment.json": {
+      "bytes": 8123,
+      "sha256": "06ad02ab1e91464e276db02ea9d28a54197f6f5ea343ef7a3af3ae9e7f4909c9"
+    },
+    "runs/gpu-r2/verification.json": {
+      "bytes": 985,
+      "sha256": "b1cdddcf6095f7f60c9248101b1e1bd9953e303cace7027a913b9e8a4820ae61"
+    },
+    "runs/gpu-r2/resource-collection-summary.json": {
+      "bytes": 415,
+      "sha256": "67dca085c3dd9050be2c1d989e0a729a5c9f435ccc07d757af82d6101c11accf"
+    },
+    "runs/gpu-r2/run-acceptance.json": {
+      "bytes": 64777,
+      "sha256": "6115fb065a5cff3c149259322d69a52a85be86c89a3a848ce8b42b1ef32bdeef"
+    },
+    "runs/gpu-r2/cleanup-receipt.json": {
+      "bytes": 732,
+      "sha256": "2606e8d794af60e1436571d2344c798ec53c5e5f487c97d54684cc653b575e18"
+    },
+    "runs/gpu-r2/ro-schedule.json": {
+      "bytes": 1856,
+      "sha256": "6d7fe71e69cc6e8668d9cc798b1d4334ae67d3d90b1748a9a956b545183fffa8"
+    },
+    "runs/gpu-r3/summary.json": {
+      "bytes": 6477,
+      "sha256": "e6025315790ae3e18b6011764e38b7674cdfaa9105fbc702b887d4b3d2e5229f"
+    },
+    "runs/gpu-r3/configuration.json": {
+      "bytes": 34068465,
+      "sha256": "04959f5e43127c47cc9c7e07dc9b7d4a98909cd09fce9dd28c332e2a9e34c39f"
+    },
+    "runs/gpu-r3/environment.json": {
+      "bytes": 8123,
+      "sha256": "d143af0bcfd30ec627d5a43ff1626c26e4d46b01897dd0020377704a4684bc27"
+    },
+    "runs/gpu-r3/verification.json": {
+      "bytes": 992,
+      "sha256": "aee055141ac21e30ef5b2d6bea5ecdf67200bf4b7baa641dbfdd7a518c2cacfa"
+    },
+    "runs/gpu-r3/resource-collection-summary.json": {
+      "bytes": 415,
+      "sha256": "e494283083f171faba9639d2729a2e1b7db0ab35f183c4055a3208429ce62121"
+    },
+    "runs/gpu-r3/run-acceptance.json": {
+      "bytes": 64776,
+      "sha256": "aae5aaf12a208999d486a14fadb0ea9f4e9ae51f0131a917953ca7fa90ecfc06"
+    },
+    "runs/gpu-r3/cleanup-receipt.json": {
+      "bytes": 732,
+      "sha256": "49f918d4af3aa89b29a9959ec7be8dab28ac4aaa1f8cb590800584c4a74b69f7"
+    },
+    "runs/gpu-r3/ro-schedule.json": {
+      "bytes": 1855,
+      "sha256": "6f534936564cbdf867bdf3f6f9efd2288a587723c07e96f128a6ef0de66d8644"
+    }
+  },
+  "transformations": [
+    "Retain every adopted run and its measured generation, loading, verification, CPU, memory, CH/RO and scheduling results.",
+    "Omit machine-local root paths, GPU UUIDs, disk preflight data and operational directory references.",
+    "Keep original scalar measurements unchanged; aggregate statistics are recomputed from all three runs.",
+    "Do not include private inputs, salted trees, witnesses, proving keys or generated proof binaries."
+  ],
+  "validation_scope": "Offline numerical and recorded-acceptance validation; no new proof generation, cryptographic verification, source-record audit or remote evidence rehash."
+}

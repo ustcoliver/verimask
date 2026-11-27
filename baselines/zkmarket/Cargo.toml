@@ -1,0 +1,26 @@
+[package]
+name = "zkmarket-adapted-fixed-fixtures"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "zkmarket-adapted-fixed-fixtures"
+path = "src/main.rs"
+
+[[example]]
+name = "check_delivery_binding"
+path = "examples/check_delivery_binding.rs"
+
+[dependencies]
+zkrypto-circuits = { path = "author/snark", features = ["generatetrade", "accepttrade"] }
+ark-bn254 = "=0.4.0"
+ark-ed-on-bn254 = { version = "=0.4.0", features = ["r1cs"] }
+ark-ec = "=0.4.2"
+ark-ff = "=0.4.2"
+ark-std = "=0.4.0"
+ark-groth16 = "=0.4.0"
+ark-crypto-primitives = { version = "=0.4.0", features = ["snark"] }
+ark-relations = "=0.4.0"
+ark-r1cs-std = "=0.4.0"
+ark-serialize = "=0.4.2"
+serde_json = "1"
